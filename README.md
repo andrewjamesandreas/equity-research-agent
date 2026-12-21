@@ -1,18 +1,17 @@
 # Research Desk
 
-Research Desk writes an investment research memo for a US-listed company from
+Write an investment research memo for a US-listed company from
 its SEC filings and financial data. It puts a fixed set of research questions
 to the filings, grades how well the evidence answers each one, and writes a
-memo in which every claim cites the passage behind it. Code, not the model,
-performs the financial calculations, and the memo states what the evidence
-could not answer.
+memo in which every claim cites the passage behind it. Financial calculations are 
+deterministic and the memo clearly states where the evidence is thin.
 
 ![The public Apple example: the memo's investment question and headline figures](docs/images/hero.png)
 
 ## What a reader sees
 
 Each memo claim opens to its lineage: the claim, the source passage, and the
-filing excerpt it came from.
+filing excerpt it came from to give you transparency about what the agent used to make a claim.
 
 ![A memo claim opened to its SEC source passage and filing excerpt](docs/images/citation.png)
 
@@ -26,7 +25,7 @@ missing.
 
 Each analysis runs as a **ResearchJob** on a Taskiq worker. The job prepares
 SEC evidence and financial data, then writes and validates the memo. The memo
-is saved in the same transaction that marks the job complete.
+is saved in the same transaction.
 
 ```mermaid
 flowchart LR
@@ -50,7 +49,7 @@ flowchart LR
 
 [GLOSSARY.md](GLOSSARY.md) defines the project's terms.
 
-## Measured, not assumed
+## Evaluation Harnesses to track changes 
 
 Each stage that depends on a model or a heuristic has an evaluation that runs
 beside the application and records dated results.
@@ -73,21 +72,13 @@ history states its benchmark's limits next to its scores. The
   TypeScript frontend.
 - **Boundaries:** import-linter contracts enforce the layering. For example,
   production code never imports the evaluation package.
-- **Tests:** the test suite is larger than the source. Integration tests run
-  against a disposable PostgreSQL per worker, and saved records are pinned so a
-  refactor cannot silently change them.
+- **Tests:** Integration tests run against a disposable PostgreSQL. 
 - **Checks:** ruff, the ty type checker, the import contracts and a
   documentation link checker run on every change.
 - **Deployment:** a container bundle serves the frontend and API over HTTPS
-  through Caddy. See [container deployment](deploy/README.md).
+  through Caddy. Deployed this to a VPS for proof of concept and invited users.
+  See [container deployment](deploy/README.md).
 
-## How it was built
-
-I built this with AI coding agents. I set the architecture and design
-decisions, wrote the tickets, and reviewed every change. Agents implemented
-most of the code in isolated branches. Every change had to pass the tests, type
-checks and import contracts, and changes to model-facing behaviour were measured
-with the evaluations above.
 [AGENTS.md](AGENTS.md) holds the instructions the agents work from.
 
 ## Find your way around
