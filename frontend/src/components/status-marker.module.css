@@ -1,0 +1,37 @@
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.marker {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border: 1px solid transparent;
+  border-radius: 1px;
+}
+[data-tone="complete"] > .marker {
+  background: var(--cobalt);
+}
+[data-tone="partial"] > .marker {
+  background: var(--cobalt-dim);
+}
+[data-tone="active"] > .marker {
+  border-color: var(--cobalt);
+  background: var(--cobalt-dim);
+}
+[data-tone="waiting"] > .marker {
+  background: var(--line-strong);
+}
+[data-tone="attention"] > .marker {
+  border-color: var(--signal);
+}
+[data-tone="alert"] > .marker {
+  background: var(--signal);
+}
+[data-tone="empty"] > .marker {
+  border-color: var(--muted);
+}

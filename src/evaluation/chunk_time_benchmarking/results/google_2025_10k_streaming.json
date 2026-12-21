@@ -1,0 +1,29 @@
+{
+  "chunking": {
+    "chunk_count": 137,
+    "chunk_id_digest_sha256": "990cb0fad1afbf66c30f9797bef138e2327cac8a2d982488af47e35e823bc8d7",
+    "elapsed_seconds": 1.9654082980123349,
+    "status": "completed"
+  },
+  "environment": {
+    "implementation": "CPython",
+    "python": "3.12.12",
+    "tiktoken": "0.12.0"
+  },
+  "fixture": {
+    "accession_number": "0001652044-26-000018",
+    "document_name": "goog-20251231.htm",
+    "raw_bytes": 2616499,
+    "raw_sha256": "c2f6301004f35411a20611c14ff01d80a85c0bcbab6053c80d8cc7f6fc747161"
+  },
+  "parse_seconds": 0.445538145955652,
+  "policy": {
+    "max_tokens": 800,
+    "overlap_tokens": 100,
+    "policy_id": "sec_document",
+    "strategy": "document",
+    "tokenizer": "cl100k_base",
+    "version": "v1"
+  },
+  "section_count": 23
+}

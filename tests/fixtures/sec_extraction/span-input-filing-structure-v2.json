@@ -1,0 +1,130 @@
+{
+  "input": {
+    "context": {
+      "research_job_id": "00000000-0000-0000-0000-000000000001",
+      "owner_user_id": "00000000-0000-0000-0000-000000000002",
+      "ticker": "FIXTURE",
+      "packet_id": "00000000-0000-0000-0000-000000000003",
+      "assessment_batch_id": null,
+      "question_execution_id": null,
+      "attempt_id": null
+    },
+    "question": {
+      "question_id": "supported",
+      "category": "extraction-quality",
+      "research_question": "How did consolidated revenue change in 2024 versus 2023?",
+      "answer_guidance": "Answer only from supplied evidence. Preserve period, scope, units and source qualifications; identify material unanswered aspects or unresolved contradictions.",
+      "queries": [
+        {
+          "query": "How did consolidated revenue change in 2024 versus 2023?",
+          "result_limit": 10,
+          "filters": {
+            "accession_number": null,
+            "form_type": null,
+            "filing_section": null
+          },
+          "question_id": "supported",
+          "query_id": "supported-query"
+        }
+      ]
+    },
+    "question_set_id": "sec-extraction-fixture",
+    "question_set_version": "v1",
+    "question_set_digest": "1d208463b23504290a7fe35812fe93e0e57bf123f5c9a23336e0593a2fbf0ec6",
+    "processing_job_id": "00000000-0000-0000-0000-000000000004",
+    "configuration_record_id": "00000000-0000-0000-0000-000000000005",
+    "configuration_execution_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "retrieval_scope_id": null,
+    "permitted_document_ids": [
+      1
+    ],
+    "chunking_policy": {
+      "policy_id": "extraction-fixture",
+      "version": "v1",
+      "strategy": "document",
+      "tokenizer": "cl100k_base",
+      "max_tokens": 800,
+      "overlap_tokens": 0
+    },
+    "selection_k": 10,
+    "evidence": [
+      {
+        "evidence_ref": "E1",
+        "source": {
+          "chunk_id": "supported-0",
+          "operation_id": "00000000-0000-0000-0000-000000000006",
+          "content": "Consolidated revenue was $120 million in 2024 and $100 million in 2023, an increase of 20%.",
+          "chunk_content_sha256": "841b7d4ee86a377baa53cc1e983675b40e73e767e0cfaf781e739c4773ebbc36",
+          "document_id": 1,
+          "document_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "source_url": "https://example.invalid/synthetic-sec-fixture.htm",
+          "cik": "0000000001",
+          "accession_number": "0000000001-25-000001",
+          "document_name": "synthetic-sec-fixture.htm",
+          "form_type": "10-K",
+          "filing_date": "2025-02-01",
+          "reporting_period": "2024-12-31",
+          "filing_section": "financial_statements",
+          "section_path": "item_8",
+          "section_heading": "Synthetic evidence",
+          "source_anchor": null,
+          "part": null,
+          "item": "8",
+          "document_pages": [],
+          "start_offset": 0,
+          "end_offset": 91,
+          "chunk_index": 0,
+          "chunking_policy": {
+            "policy_id": "extraction-fixture",
+            "version": "v1",
+            "strategy": "document",
+            "tokenizer": "cl100k_base",
+            "max_tokens": 800,
+            "overlap_tokens": 0
+          },
+          "coordinate_space": "section_text_unicode_code_points"
+        },
+        "rrf_score": 0.1
+      }
+    ],
+    "content_digest": "e1cb93426a27abde41b7713db5800eb16047608d6e04b70b83d98d67d4ce012f"
+  },
+  "prepared": {
+    "model_visible_input": "{\"chunking_policy\":{\"max_tokens\":800,\"overlap_tokens\":0,\"policy_id\":\"extraction-fixture\",\"strategy\":\"document\",\"tokenizer\":\"cl100k_base\",\"version\":\"v1\"},\"configuration_execution_digest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"configuration_record_id\":\"00000000-0000-0000-0000-000000000005\",\"context\":{\"assessment_batch_id\":null,\"attempt_id\":null,\"owner_user_id\":\"00000000-0000-0000-0000-000000000002\",\"packet_id\":\"00000000-0000-0000-0000-000000000003\",\"question_execution_id\":null,\"research_job_id\":\"00000000-0000-0000-0000-000000000001\",\"ticker\":\"FIXTURE\"},\"evidence\":[{\"evidence_ref\":\"E1\",\"rrf_score\":0.1,\"segments\":[{\"context_span_ids\":[],\"kind\":\"sentence\",\"selectable\":true,\"span_id\":\"E1-S1\",\"text\":\"Consolidated revenue was $120 million in 2024 and $100 million in 2023, an increase of 20%.\"}],\"source\":{\"accession_number\":\"0000000001-25-000001\",\"chunk_content_sha256\":\"841b7d4ee86a377baa53cc1e983675b40e73e767e0cfaf781e739c4773ebbc36\",\"chunk_id\":\"supported-0\",\"chunk_index\":0,\"chunking_policy\":{\"max_tokens\":800,\"overlap_tokens\":0,\"policy_id\":\"extraction-fixture\",\"strategy\":\"document\",\"tokenizer\":\"cl100k_base\",\"version\":\"v1\"},\"cik\":\"0000000001\",\"coordinate_space\":\"section_text_unicode_code_points\",\"document_id\":1,\"document_name\":\"synthetic-sec-fixture.htm\",\"document_pages\":[],\"document_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"end_offset\":91,\"filing_date\":\"2025-02-01\",\"filing_section\":\"financial_statements\",\"form_type\":\"10-K\",\"item\":\"8\",\"operation_id\":\"00000000-0000-0000-0000-000000000006\",\"part\":null,\"reporting_period\":\"2024-12-31\",\"section_heading\":\"Synthetic evidence\",\"section_path\":\"item_8\",\"source_anchor\":null,\"source_url\":\"https://example.invalid/synthetic-sec-fixture.htm\",\"start_offset\":0}}],\"permitted_document_ids\":[1],\"processing_job_id\":\"00000000-0000-0000-0000-000000000004\",\"question\":{\"answer_guidance\":\"Answer only from supplied evidence. Preserve period, scope, units and source qualifications; identify material unanswered aspects or unresolved contradictions.\",\"category\":\"extraction-quality\",\"queries\":[{\"filters\":{\"accession_number\":null,\"filing_section\":null,\"form_type\":null},\"query\":\"How did consolidated revenue change in 2024 versus 2023?\",\"query_id\":\"supported-query\",\"question_id\":\"supported\",\"result_limit\":10}],\"question_id\":\"supported\",\"research_question\":\"How did consolidated revenue change in 2024 versus 2023?\"},\"question_set_digest\":\"1d208463b23504290a7fe35812fe93e0e57bf123f5c9a23336e0593a2fbf0ec6\",\"question_set_id\":\"sec-extraction-fixture\",\"question_set_version\":\"v1\",\"retrieval_scope_id\":null,\"selection_k\":10}",
+    "model_visible_digest": "fdddd5d11daf70842c34841a4779d1bfb8ce0c5416070cfa1f4793da87d0ec7b",
+    "source_snapshot_digest": "e1cb93426a27abde41b7713db5800eb16047608d6e04b70b83d98d67d4ce012f",
+    "manifest": {
+      "segmentation_version": "span-segmentation/v1",
+      "source_snapshot_digest": "e1cb93426a27abde41b7713db5800eb16047608d6e04b70b83d98d67d4ce012f",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "chunk_id": "supported-0",
+          "operation_id": "00000000-0000-0000-0000-000000000006",
+          "document_id": 1,
+          "document_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "chunk_sha256": "841b7d4ee86a377baa53cc1e983675b40e73e767e0cfaf781e739c4773ebbc36",
+          "section_path": "item_8",
+          "start_offset": 0,
+          "end_offset": 91,
+          "structural_version": "filing-structure/v2"
+        }
+      ],
+      "spans": [
+        {
+          "span_id": "E1-S1",
+          "evidence_ref": "E1",
+          "start_offset": 0,
+          "end_offset": 91,
+          "text": "Consolidated revenue was $120 million in 2024 and $100 million in 2023, an increase of 20%.",
+          "kind": "sentence",
+          "selectable": true,
+          "table_indexes": [],
+          "row_index": null,
+          "context_span_ids": []
+        }
+      ],
+      "digest": "39346037099f6d20ebea4b997f4985d64a81fc056f3a7bba22f519370b638dc6"
+    }
+  }
+}

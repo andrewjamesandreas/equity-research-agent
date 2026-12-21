@@ -1,0 +1,108 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Local databases and SQL dumps
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+/*.sql
+
+# Tool caches and coverage output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.import_linter_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Markdowns
+architecture-review.md
+commit_messages.md
+
+# Local Output Reports
+reports/
+
+# Local Issue Tracking
+docs/issues/
+/docs/agents/*
+!/docs/agents/README.md
+!/docs/agents/issue-tracker.md
+
+#
+.test_user_id
+
+# Scratch work
+.scratch/
+.doc-review-state/
+
+# Docs
+docs/frontend-design.md
+/docs/deployment-plan-gcloud.md
+docs/adr/
+docs/issues/
+docs/research/
+docs/litellm-issue.md
+
+
+.claude/settings.local.json
+commit_messages.md
+
+
+# Scripts
+scripts/*
+!scripts/check_docs.py
+!scripts/run_dev.py
+!scripts/README.md
+
+# Data
+data/
+
+# Keep raw SEC filing HTML local. Portable parser excerpts live beside the manifests.
+/tests/fixtures/sec_edgar/**/*.htm
+/tests/fixtures/sec_edgar/**/*.html
+!/tests/fixtures/sec_edgar/**/parser-excerpt.htm
+/src/evaluation/**/*.htm
+/src/evaluation/**/*.html
+
+# Golden sets for retrieval evaluation
+src/evaluation/sec_retrieval/document_sets/aapl-2026-sec-v1.yaml
+src/evaluation/sec_retrieval/golden_sets/*
+
+# Local extraction evaluation outputs
+src/evaluation/sec_extraction/results/*
+
+# Questions
+src/app/services/research_jobs/sec_evidence/question_sets/*
+!src/app/services/research_jobs/sec_evidence/question_sets/sec-core-v3.yaml
+
+# Scenario
+src/evaluation/sec_retrieval/scenarios/*
+
+# MacOS
+deploy/*.conf
+.DS_Store*
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*

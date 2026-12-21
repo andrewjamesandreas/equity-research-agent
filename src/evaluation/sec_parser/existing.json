@@ -1,0 +1,5929 @@
+[
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-15-273023",
+    "document": "d12789d8k.htm",
+    "form": "8-K",
+    "filing_date": "2015-07-31",
+    "sha256": "75f6837c46343a9a2921ea3e829abefc34d53aa75193d0a59dd422ad6c31a11f",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-15-322466",
+    "document": "d31615d8k.htm",
+    "form": "8-K",
+    "filing_date": "2015-09-17",
+    "sha256": "f434043039b12a57e06aff412f8995b15268c5a25cf816a52ac84667ba9d37c9",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-15-336615",
+    "document": "d10101d8k.htm",
+    "form": "8-K",
+    "filing_date": "2015-10-02",
+    "sha256": "877c31eb31292cd5948326c2829ce2142eebd976a7097bfc8ce86fb5ec1ec2e9",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-15-354756",
+    "document": "d74332d8k.htm",
+    "form": "8-K",
+    "filing_date": "2015-10-27",
+    "sha256": "68fab343ab60a54417b17d41026c5ec69d7e51477537bf088522490e94de7637",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-15-356351",
+    "document": "d17062d10k.htm",
+    "form": "10-K",
+    "filing_date": "2015-10-28",
+    "sha256": "4f76907e0c3345d73523581081f44f9ab4d9e9de6af4c343c350efc9879fe5ef",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-15-406279",
+    "document": "d107635d8k.htm",
+    "form": "8-K",
+    "filing_date": "2015-12-17",
+    "sha256": "057cd327aa3fdf8b81b673fbf15ef5fff602610918a2d5ab51c4a4dd5e7b9458",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-15-410853",
+    "document": "d55543d8k.htm",
+    "form": "8-K",
+    "filing_date": "2015-12-22",
+    "sha256": "6d80c49b11f4bcf497b3c745dad6b67fda3ccc5c1264e1c4b75427750e72a5b1",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-16-438421",
+    "document": "d22806d8k.htm",
+    "form": "8-K",
+    "filing_date": "2016-01-26",
+    "sha256": "526fb6a497e3a622fa927126634ae9629e7a7308173e95325b2388af88e6dbd2",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-16-439878",
+    "document": "d66145d10q.htm",
+    "form": "10-Q",
+    "filing_date": "2016-01-27",
+    "sha256": "a26b37d3cbb5932da0ba165c408e006b05d4a0fe8c85ff95bb29fe11b177bd14",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-16-473562",
+    "document": "d143184d8k.htm",
+    "form": "8-K",
+    "filing_date": "2016-02-23",
+    "sha256": "2c67e46c3d154a2efbf5146af55818a790e93a80859eec9c99d874a751bbc02e",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-16-488223",
+    "document": "d150918d8k.htm",
+    "form": "8-K",
+    "filing_date": "2016-03-01",
+    "sha256": "dcd2a407eadb816ad4c9a3791cd017f1676aae8b42ba8906b24407ef27d36c3e",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "5.07",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-16-516891",
+    "document": "d161597d8k.htm",
+    "form": "8-K",
+    "filing_date": "2016-03-24",
+    "sha256": "ed710785acf6f1e155e74ea244a0e08a7f2bca91680abe020361230c107fcbee",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-16-556520",
+    "document": "d325078d8k.htm",
+    "form": "8-K",
+    "filing_date": "2016-04-26",
+    "sha256": "7ac0bc449bdc60ca8d656d38bd772fd32a14154787041726ce43603cc5663b99",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-16-559625",
+    "document": "d165350d10q.htm",
+    "form": "10-Q",
+    "filing_date": "2016-04-27",
+    "sha256": "0f3e27fa07dd982fbc9d7f07e25ae517a8e959f53347356c192d49dcc99d0a66",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-16-628957",
+    "document": "d209946d8k.htm",
+    "form": "8-K",
+    "filing_date": "2016-06-22",
+    "sha256": "bd8960c220bbbf804aa01fb0e364f873a80beb70ee4aeaa8bff4ff0b932ffc51",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001628280-16-017762",
+    "document": "a8-kq320166252016.htm",
+    "form": "8-K",
+    "filing_date": "2016-07-26",
+    "sha256": "4b1e37a5d4ab2ad5d678a01bda80f65ccb303b3eaa6c63023827f02c3574585a",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001628280-16-017809",
+    "document": "a10-qq320166252016.htm",
+    "form": "10-Q",
+    "filing_date": "2016-07-27",
+    "sha256": "12f7d20ddb13a77481137e583374343d1daedf15dfeb68aac56e547fcce3ec81",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-16-672044",
+    "document": "d234980d8k.htm",
+    "form": "8-K",
+    "filing_date": "2016-08-04",
+    "sha256": "4fe4c5f21293bd44102021a9442f1b50f1f082b290cac6f82e46f480ffb6d293",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001628280-16-020258",
+    "document": "a8-kq420169242016.htm",
+    "form": "8-K",
+    "filing_date": "2016-10-25",
+    "sha256": "5996c9821dafcb000207c671c8e407cd8fb4034b7f70885768dbe9768029e5af",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001628280-16-020309",
+    "document": "a201610-k9242016.htm",
+    "form": "10-K",
+    "filing_date": "2016-10-26",
+    "sha256": "cae70bd3259e85f9e495b80f8e08ad0dfcad9456aed5843c7cd3ef1d009f2c00",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001628280-16-022047",
+    "document": "form8-k121316.htm",
+    "form": "8-K",
+    "filing_date": "2016-12-15",
+    "sha256": "8ab8a5137c759a1574b7c687556d2b6889f5fff5e10ed11fc047968ec1b0a2d5",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001628280-17-000663",
+    "document": "a8-kq1201712312016.htm",
+    "form": "8-K",
+    "filing_date": "2017-01-31",
+    "sha256": "03bd84f323efb19f3074c82ff165747b944ce570c9b6da7488a9844f13e938b7",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001628280-17-000717",
+    "document": "a10-qq1201712312016.htm",
+    "form": "10-Q",
+    "filing_date": "2017-02-01",
+    "sha256": "27519a2c6db564501ed3d223c7d8040893eb4b1260e62222791d695685274b49",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-036283",
+    "document": "d340350d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-02-09",
+    "sha256": "31b8240a23be29cc85df7f3b683baa4084e08ed78bcfea734764b72ab288165a",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-064019",
+    "document": "d342218d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-03-01",
+    "sha256": "3e762b0db41fa3b33a200475184604732445fc2673f6114625730d9b7a628c35",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-069853",
+    "document": "d348450d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-03-03",
+    "sha256": "6781e00d5ce93feeb11c646793323d3c605bb62c876531040577844c6adf365a",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001628280-17-004663",
+    "document": "a8-kq22017412017.htm",
+    "form": "8-K",
+    "filing_date": "2017-05-02",
+    "sha256": "053f93f710c999ad42b87bdb91cfb7b9bcb5359a8c711e9e413b4849f16e17cd",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001628280-17-004790",
+    "document": "a10-qq22017412017.htm",
+    "form": "10-Q",
+    "filing_date": "2017-05-03",
+    "sha256": "0629d30451ffce05b06d9f988bd694c07968a66e26745f17a93faebad98bfd09",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-167400",
+    "document": "d388721d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-05-11",
+    "sha256": "13e15d9002adc38fc8670bac478538d795f99b8fb4dde64a7fc722b2fc15699e",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-181867",
+    "document": "d583637d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-05-24",
+    "sha256": "d2c2ce12ae83b57919a8aa74354acbb9b9f4f6439c31c7564cc6aa21f71a008a",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-208226",
+    "document": "d413980d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-06-20",
+    "sha256": "e06bb39c8fd25074b300674e7d8ceb0f6f1cd906a1d3c721271a30e0a8441f4b",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-17-000006",
+    "document": "a8-kq32017712017.htm",
+    "form": "8-K",
+    "filing_date": "2017-08-01",
+    "sha256": "da9c3635227c2c52bbfa4aaa17440a966a4789ffc6cf9f1600402cb8877d898e",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-17-000009",
+    "document": "a10-qq32017712017.htm",
+    "form": "10-Q",
+    "filing_date": "2017-08-02",
+    "sha256": "742e9fc5707ae83d4395095bb8c205c8d8538375b4df5608871af917df066459",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-262261",
+    "document": "d593893d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-08-18",
+    "sha256": "db0bd498cbeda3a302621747731860041cb53a6f9d137c34a9ecc5519edfaaf9",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-282809",
+    "document": "d434478d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-09-12",
+    "sha256": "1b0b124dd6839747547d802e14f16a98b4001a66cd09f52be6d2171694e9a3c3",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-308859",
+    "document": "d386231d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-10-12",
+    "sha256": "e448d1d714528ff951d912907ce6c92fa2081ad987c08797c4d1af785bb5bf35",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-17-000067",
+    "document": "a8-kq420179302017.htm",
+    "form": "8-K",
+    "filing_date": "2017-11-02",
+    "sha256": "83b2a68a4512484652a197a8c325d9277d0719332c6315ce496e69a146ae2ff7",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-17-000070",
+    "document": "a10-k20179302017.htm",
+    "form": "10-K",
+    "filing_date": "2017-11-03",
+    "sha256": "d7e354c2c4b690014f9741d59eeebad5fa068c56f0eb7120fab84e5fecafb8f6",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-17-341015",
+    "document": "d478060d8k.htm",
+    "form": "8-K",
+    "filing_date": "2017-11-13",
+    "sha256": "f8b7ed5c9c591474894923d1f167ab07c001a5577d4d2673992b1f9a9834ed87",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-18-000005",
+    "document": "a8-kq1201812302017.htm",
+    "form": "8-K",
+    "filing_date": "2018-02-01",
+    "sha256": "3ba67bdef5b7be71931ccbb8a4aab1e20bfa7fff7062d065040994bb8a56db6c",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-18-000007",
+    "document": "a10-qq1201812302017.htm",
+    "form": "10-Q",
+    "filing_date": "2018-02-02",
+    "sha256": "aba241f75091f1b6f04cfd85f8f08b8dc01ccb57b9d758a8dfab0a6189087462",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-18-045761",
+    "document": "d374908d8k.htm",
+    "form": "8-K",
+    "filing_date": "2018-02-14",
+    "sha256": "2d975ea54c3633eaa5b4267a04a56215ba89d666322e6dce24ce0e24bcfeec6c",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.07",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-18-000067",
+    "document": "a8-kq220183312018.htm",
+    "form": "8-K",
+    "filing_date": "2018-05-01",
+    "sha256": "9d3915fce550ef9e345a40da86f87d4caf4edc3be278235e227a2fd71ca60e5e",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-18-000070",
+    "document": "a10-qq220183312018.htm",
+    "form": "10-Q",
+    "filing_date": "2018-05-02",
+    "sha256": "afe226e6829aa3446acd6de6307d2ea68cef5beca441e36710722fb7099ec904",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-18-154515",
+    "document": "d563832d8k.htm",
+    "form": "8-K",
+    "filing_date": "2018-05-07",
+    "sha256": "1902b4c3ac758fe5eeb61943409cfa0d8d971c831062bd62c5cbb1ca9a2c4288",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-18-000098",
+    "document": "a8-kq320186302018.htm",
+    "form": "8-K",
+    "filing_date": "2018-07-31",
+    "sha256": "81d71dfd5664ff831021eee94ef4876f12bd3e9c3a99bcd2e79c898b75c6156c",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-18-000100",
+    "document": "a10-qq320186302018.htm",
+    "form": "10-Q",
+    "filing_date": "2018-08-01",
+    "sha256": "cb55580b9e5005b8badc39c0d31225d227c8beb412c17ff11f5125596b00e84b",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-18-000142",
+    "document": "a8-kq420189292018.htm",
+    "form": "8-K",
+    "filing_date": "2018-11-01",
+    "sha256": "1fe73ec490e7ff1af13dd5478f294a9c1d5b267a599c0f2c8ff44b39e74eb0d1",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-18-000145",
+    "document": "a10-k20189292018.htm",
+    "form": "10-K",
+    "filing_date": "2018-11-05",
+    "sha256": "57f8862631cf1a8ac2fe4fe59cc1a1d730ef37d39eeb90c45451575ff82a810c",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000002",
+    "document": "a8-kjanuary2019122019.htm",
+    "form": "8-K",
+    "filing_date": "2019-01-02",
+    "sha256": "344c56e51f7e723e25943d59aaf1d555864986355c6afb2f0a6787c7f008f97a",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000007",
+    "document": "a8-kq1201912292018.htm",
+    "form": "8-K",
+    "filing_date": "2019-01-29",
+    "sha256": "4b6e8d872a7eee54641beeb9bbbcdbc88637a2c392306348331dcaad68f8945d",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000010",
+    "document": "a10-qq1201912292018.htm",
+    "form": "10-Q",
+    "filing_date": "2019-01-30",
+    "sha256": "7f8eaacd22ee5828e3d69e1f12fcebe703a6e9f83b28d151bbf23f4e7f29d668",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000026",
+    "document": "a8-kfebruary2019252019.htm",
+    "form": "8-K",
+    "filing_date": "2019-02-06",
+    "sha256": "5d427989b347c1873999a1482cd15ec123c79833ca0e2867590f31847d42f40d",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000032",
+    "document": "copyofreference8-kform8xkq.htm",
+    "form": "8-K",
+    "filing_date": "2019-03-04",
+    "sha256": "540235e64382f44a11a1a7ae31e037e7578e1d7ee87d7f10745baa7baf90d32e",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000063",
+    "document": "a8-kq220193302019.htm",
+    "form": "8-K",
+    "filing_date": "2019-04-30",
+    "sha256": "7381edc30eeab54a84ce7baec1abe073d8e7457b23acb827567e8b58179c6f7d",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000066",
+    "document": "a10-qq220193302019.htm",
+    "form": "10-Q",
+    "filing_date": "2019-05-01",
+    "sha256": "72ff0713dd6c86d527398bb35cf8bafe643ee41800af0dd73b133d45b51eadd7",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000073",
+    "document": "a8-kq320196292019.htm",
+    "form": "8-K",
+    "filing_date": "2019-07-30",
+    "sha256": "9090cc1925507931be247efb2a4a5a9b5ab1fbaa04882a1dfc07f41d66018524",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000076",
+    "document": "a10-qq320196292019.htm",
+    "form": "10-Q",
+    "filing_date": "2019-07-31",
+    "sha256": "3ea185da330136ae353fbd27370bd481ce64bb0cba76894bc05f7606f670cece",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-19-242975",
+    "document": "d777124d8k.htm",
+    "form": "8-K",
+    "filing_date": "2019-09-11",
+    "sha256": "6653cfa05ce720feecbd74139339942576edf92bd8e8cc6d35514b78d8bf65d5",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000093",
+    "document": "a8-kseptember201991019.htm",
+    "form": "8-K",
+    "filing_date": "2019-09-13",
+    "sha256": "4989dec9d7e7d7899b554d2bf5b8e3ae57fed40126d1c112d58272a58d87ed9e",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000117",
+    "document": "a8-kq420199282019.htm",
+    "form": "8-K",
+    "filing_date": "2019-10-30",
+    "sha256": "b8406914c4dac68dca09f4f69d1ae3a515ba008078c456427d3c5e3fb76a1522",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-19-000119",
+    "document": "a10-k20199282019.htm",
+    "form": "10-K",
+    "filing_date": "2019-10-31",
+    "sha256": "a2487afe96715888d064128fbfc7589ed91308d1aebdc2fa6f2ae5ef3fa2b487",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-19-292676",
+    "document": "d828969d8k.htm",
+    "form": "8-K",
+    "filing_date": "2019-11-15",
+    "sha256": "ac9c0c16fccc4b2c1fb9f9da1ae53242dd2bba1f541cac5f73abecd834b1b2a6",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-20-000008",
+    "document": "a8-kq1202012282019.htm",
+    "form": "8-K",
+    "filing_date": "2020-01-28",
+    "sha256": "2512f6c0d00dc0db0c738037ed340e7f9a4adb552eeec3c47f16023e5b0dc339",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-20-000010",
+    "document": "a10-qq1202012282019.htm",
+    "form": "10-Q",
+    "filing_date": "2020-01-29",
+    "sha256": "b14eb68db9035fb0ac417a563d8555f6e67169e045c8d49585aba5b8cc2ad735",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-20-039203",
+    "document": "d845033d8k.htm",
+    "form": "8-K",
+    "filing_date": "2020-02-18",
+    "sha256": "36da90a0be1688b2a7d2f1146b1de036a94207735f84a7a1d4ea0b296cbe5578",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-20-050884",
+    "document": "d865740d8k.htm",
+    "form": "8-K",
+    "filing_date": "2020-02-27",
+    "sha256": "dba00a3fb07a5b2d44a7dbe7d33a11ff05b0953c3ec3539af3d3462014373fa9",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-20-000050",
+    "document": "a8-kq220203282020.htm",
+    "form": "8-K",
+    "filing_date": "2020-04-30",
+    "sha256": "45947ee0619105d036b4c302e0a3e86600710107663748f9cacbe6743e03e2e3",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-20-000052",
+    "document": "a10-qq220203282020.htm",
+    "form": "10-Q",
+    "filing_date": "2020-05-01",
+    "sha256": "deece6917d3f20af8396a8dc9f92bb0259ea6de4411c178c886c5d170aa0f453",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-20-139112",
+    "document": "d926511d8k.htm",
+    "form": "8-K",
+    "filing_date": "2020-05-11",
+    "sha256": "b0398a43e410b2254732ca18d66c63ebe5f1c8cac8a4d44a774a787d7796153b",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-20-000060",
+    "document": "aapl-20200730.htm",
+    "form": "8-K",
+    "filing_date": "2020-07-30",
+    "sha256": "c982fb7f496b4a2ca4476f03194df5b9f58dcb63d268718debc4a969d66028b6",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-20-000062",
+    "document": "aapl-20200627.htm",
+    "form": "10-Q",
+    "filing_date": "2020-07-31",
+    "sha256": "d75efa556219694f6e9ef65e2a8ece9ac023405127285360f7edd4b809d1b0e0",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-20-213158",
+    "document": "d49399d8k.htm",
+    "form": "8-K",
+    "filing_date": "2020-08-07",
+    "sha256": "10d7f4a47dfa4c01c94aec51a80eaf77cc71f99fdba66ec4a0df04535bf31a52",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-20-225672",
+    "document": "d937363d8k.htm",
+    "form": "8-K",
+    "filing_date": "2020-08-20",
+    "sha256": "342043d1f41b7c17596f32013549602ce4ca1ec238476950bc7820281284f051",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-20-000094",
+    "document": "aapl-20201029.htm",
+    "form": "8-K",
+    "filing_date": "2020-10-29",
+    "sha256": "91f8b679589437c4fc5df264d2acce4430aded05a784ad34f938c904b852bc7d",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-20-000096",
+    "document": "aapl-20200926.htm",
+    "form": "10-K",
+    "filing_date": "2020-10-30",
+    "sha256": "7c9918e4a5babcbda9a9e492249c8951c00447727dad09426a1ea9f2afa11bec",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-21-001982",
+    "document": "d29637d8k.htm",
+    "form": "8-K",
+    "filing_date": "2021-01-05",
+    "sha256": "526d4f39c4f574080c1d7c9622c54037987e7178c88cfbe4217698ffbba27027",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-21-000009",
+    "document": "aapl-20210127.htm",
+    "form": "8-K",
+    "filing_date": "2021-01-27",
+    "sha256": "9672eda89a760e0847447a8ee70f8f6b2087b17470d5e07e36fc9df330709755",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-21-000010",
+    "document": "aapl-20201226.htm",
+    "form": "10-Q",
+    "filing_date": "2021-01-28",
+    "sha256": "130bde76c44ba971d2df0343e271b326899d804f17068627fbf994010984e858",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-21-032394",
+    "document": "d70217d8k.htm",
+    "form": "8-K",
+    "filing_date": "2021-02-08",
+    "sha256": "b95dba01e2826b6a3c41391e13e9aa268a2146ab7f514f464a786288aa282158",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-21-054710",
+    "document": "d101693d8k.htm",
+    "form": "8-K",
+    "filing_date": "2021-02-24",
+    "sha256": "8463254c6cf14e76e950c94419b2b079aa8f9aafe174a9977609ac25f26ddadb",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-21-000055",
+    "document": "aapl-20210428.htm",
+    "form": "8-K",
+    "filing_date": "2021-04-28",
+    "sha256": "b0598dda205799ef9e1319f14e1f6d043a999a3ef6893c697e3bd289a59b86e0",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-21-000056",
+    "document": "aapl-20210327.htm",
+    "form": "10-Q",
+    "filing_date": "2021-04-29",
+    "sha256": "cada99094671a76b908159bf1a6f08454cc942f7e8eb75f039305381a6c77338",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-21-000063",
+    "document": "aapl-20210727.htm",
+    "form": "8-K",
+    "filing_date": "2021-07-27",
+    "sha256": "adb2dc47e330d919262cf7c5ac9f9a91a683f802fff0e45b32ec229b8d8da302",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-21-000065",
+    "document": "aapl-20210626.htm",
+    "form": "10-Q",
+    "filing_date": "2021-07-28",
+    "sha256": "12d04c25eeae1da7b93f313737465b669d6272b25a90cabdcbe7a7a270ab2971",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-21-237787",
+    "document": "d199884d8k.htm",
+    "form": "8-K",
+    "filing_date": "2021-08-05",
+    "sha256": "2392715cc6d990de09316f7cda49328196a6f52c526361e9f2ce2443506dd6c7",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-21-000104",
+    "document": "aapl-20211028.htm",
+    "form": "8-K",
+    "filing_date": "2021-10-28",
+    "sha256": "5a25b0e9b78271679a4b3786e22a0e4f6a1855f5b445cca5ff7e2d60dc164f84",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-21-000105",
+    "document": "aapl-20210925.htm",
+    "form": "10-K",
+    "filing_date": "2021-10-29",
+    "sha256": "e6203457396ccce17897f513be4a72a8ecd40e35e746cee31608dd5b875453dd",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-21-328151",
+    "document": "d259993d8k.htm",
+    "form": "8-K",
+    "filing_date": "2021-11-12",
+    "sha256": "38665bd52284a66e3ffc4bf46ac64afd258e334804ed169add1b261e6c092ec6",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-22-000006",
+    "document": "aapl-20220127.htm",
+    "form": "8-K",
+    "filing_date": "2022-01-27",
+    "sha256": "654452a48d22056cbaeb6255fd29161e5e9edaaa972f27cee3f50a4315150672",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-22-000007",
+    "document": "aapl-20211225.htm",
+    "form": "10-Q",
+    "filing_date": "2022-01-28",
+    "sha256": "e89b3767a80115c23ea74d7b3ddf84d8f7b7bec89dd0790533b1ebe8625a77a4",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-22-066169",
+    "document": "d294699d8k.htm",
+    "form": "8-K",
+    "filing_date": "2022-03-04",
+    "sha256": "db0b73d44ce72f14607a8e89c7555ba275754c296593c26b6ffa563bd3ef7187",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "5.07",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-22-000058",
+    "document": "aapl-20220428.htm",
+    "form": "8-K",
+    "filing_date": "2022-04-28",
+    "sha256": "a72dedddf0dc014d97a8fff2b78882567a3d8201172c6da98d750bb38d6b10f1",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-22-000059",
+    "document": "aapl-20220326.htm",
+    "form": "10-Q",
+    "filing_date": "2022-04-29",
+    "sha256": "0f58066a2671e7a7a7cb024ab3714f61c49fe1c926cbf0042cdc3d7b2a4b3268",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-22-000069",
+    "document": "aapl-20220728.htm",
+    "form": "8-K",
+    "filing_date": "2022-07-28",
+    "sha256": "c21d4045e60c52ca2e9c7a87d61c5eb433fbd4386d4cf5591291a4273ad30da2",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-22-000070",
+    "document": "aapl-20220625.htm",
+    "form": "10-Q",
+    "filing_date": "2022-07-29",
+    "sha256": "312063de17b089b6f4ce9ad9b9731c02a854b3c873b5d22247cb837da75edafe",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-22-214914",
+    "document": "d297151d8k.htm",
+    "form": "8-K",
+    "filing_date": "2022-08-08",
+    "sha256": "0fe39ef8f193aa856214f58947e51a23da9e490c9c8128237777fdf26dcf6ceb",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-22-225365",
+    "document": "d366128d8k.htm",
+    "form": "8-K",
+    "filing_date": "2022-08-19",
+    "sha256": "d6e7c9a33695b01bbe1da7587362b2d5a0ce911cb6c811ca1b7134ebd5215d41",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-22-000107",
+    "document": "aapl-20221027.htm",
+    "form": "8-K",
+    "filing_date": "2022-10-27",
+    "sha256": "10ee8fb0adc44b14678051b55f713296ecd84b63268706f8ed91b624f4cfc5b0",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-22-000108",
+    "document": "aapl-20220924.htm",
+    "form": "10-K",
+    "filing_date": "2022-10-28",
+    "sha256": "0f806344c22b70a0582a0ea9c21e5e9f3d7bba1e5fe7d451c0f6034706ab5552",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001193125-22-278435",
+    "document": "d400465d8k.htm",
+    "form": "8-K",
+    "filing_date": "2022-11-07",
+    "sha256": "6dc128ce3ab677e6256406398268c7389c00d3b8a9e6c2e41c2d1c4a0a269ed9",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-23-000005",
+    "document": "aapl-20230202.htm",
+    "form": "8-K",
+    "filing_date": "2023-02-02",
+    "sha256": "e0456e325c5c2d39cbc9caa864606d87de2235d0984a7b02087901cc42bb8839",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-23-000006",
+    "document": "aapl-20221231.htm",
+    "form": "10-Q",
+    "filing_date": "2023-02-03",
+    "sha256": "b61c493bd42f44ab75a463d4ff2f22a6bb2ddf2ec7ddf0748b62dca8b5045b91",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-23-011192",
+    "document": "brhc10049413_8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-03-10",
+    "sha256": "9df15e05c4ed916d951fa266a8bdfa28f260f33282bc2a399107f11a8cc20ad3",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-23-000063",
+    "document": "aapl-20230504.htm",
+    "form": "8-K",
+    "filing_date": "2023-05-04",
+    "sha256": "afb49a97088198a44d8c8684ebcfac0427b4b424794530e2babca1365cc5a4c2",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-23-000064",
+    "document": "aapl-20230401.htm",
+    "form": "10-Q",
+    "filing_date": "2023-05-05",
+    "sha256": "e3db316e89327f75bd470e86c78915d63492244ee20e9c3c1cd9e33472b45adc",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-23-023909",
+    "document": "ny20007635x4_8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-05-10",
+    "sha256": "58acae96bf5d8793906b2c1724d49bf1667604001e521dea80e988fbee3aa5c1",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-23-000075",
+    "document": "aapl-20230803.htm",
+    "form": "8-K",
+    "filing_date": "2023-08-03",
+    "sha256": "736455f86f242192df6287b8ad466fc29477890a5a762da2dfdcdbb2224c6b00",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-23-000077",
+    "document": "aapl-20230701.htm",
+    "form": "10-Q",
+    "filing_date": "2023-08-04",
+    "sha256": "183fb491f83d9367bb89319548a2a7e85449639dce5ee686b524c3bdea0b0906",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-23-000104",
+    "document": "aapl-20231102.htm",
+    "form": "8-K",
+    "filing_date": "2023-11-02",
+    "sha256": "d21c5460b665f8af11fa194a20ae38e32d13203dc4ea76fa65abdc5d23ba18f3",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-23-000106",
+    "document": "aapl-20230930.htm",
+    "form": "10-K",
+    "filing_date": "2023-11-03",
+    "sha256": "eeb0414d6fe09ce0f9de6164aafe408b5d4bb7f71f60214573ce531244b8cf4b",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-24-000005",
+    "document": "aapl-20240201.htm",
+    "form": "8-K",
+    "filing_date": "2024-02-01",
+    "sha256": "d72ecaa1198c273a03c10825621e3ca049eae0ba32427054e3673c37b2261a99",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-24-000006",
+    "document": "aapl-20231230.htm",
+    "form": "10-Q",
+    "filing_date": "2024-02-02",
+    "sha256": "6a9f37ebfa4b7eaeec729f0a1e184d08a6a450fd6223a12c2edb691aae44da6c",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-24-010155",
+    "document": "ny20022580x1_8k.htm",
+    "form": "8-K",
+    "filing_date": "2024-02-28",
+    "sha256": "4bf46ca318b35604b7cbe5a893f4b94c5d96291312c9f041d9dccd79e27cc992",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-24-000067",
+    "document": "aapl-20240502.htm",
+    "form": "8-K",
+    "filing_date": "2024-05-02",
+    "sha256": "242d10c06f2281d06109489473c9a916e99d926bed4173cf397a69d9508911ef",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-24-000069",
+    "document": "aapl-20240330.htm",
+    "form": "10-Q",
+    "filing_date": "2024-05-03",
+    "sha256": "b20f6c5ad24ad865540a2a74c80c0b2c6a933b2fe0a142e3e2c3571551ac8da7",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-24-024352",
+    "document": "ef20028273_8k.htm",
+    "form": "8-K",
+    "filing_date": "2024-05-03",
+    "sha256": "69c5577d6f7350dac495678f112b54960ea30d4a3a9435d4f3d09ead22b3af74",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-24-000080",
+    "document": "aapl-20240801.htm",
+    "form": "8-K",
+    "filing_date": "2024-08-01",
+    "sha256": "5c2fd2e1801795548374c588715bdd6c88811980d650efba260061188c7bf953",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-24-000081",
+    "document": "aapl-20240629.htm",
+    "form": "10-Q",
+    "filing_date": "2024-08-02",
+    "sha256": "91c604aea7306969b1825c2e8dfbb2eb903d5eaa1f6302d1e4e07289e0a9b96f",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-24-038403",
+    "document": "ny20033611x2_8k.htm",
+    "form": "8-K",
+    "filing_date": "2024-08-23",
+    "sha256": "f9788119c84f41253f4f404d2342307d69dae609227be0bd40e4396b64d541bd",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-24-038601",
+    "document": "ny20033611x3_8k.htm",
+    "form": "8-K",
+    "filing_date": "2024-08-26",
+    "sha256": "8ce34144d6794d642d5f08656e6168320953f7a218dea1ec82869acdc558d33b",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-24-040659",
+    "document": "ef20035718_8k.htm",
+    "form": "8-K",
+    "filing_date": "2024-09-10",
+    "sha256": "6af7b75d847a463577240495d05739fd045a1ec4d479d79d909caf1f5ca36820",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "7.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-24-000120",
+    "document": "aapl-20241031.htm",
+    "form": "8-K",
+    "filing_date": "2024-10-31",
+    "sha256": "801cf990c8b9c56702a1b7ac043a482ae1259d52e1355f893bde2910fc5b5962",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-24-000123",
+    "document": "aapl-20240928.htm",
+    "form": "10-K",
+    "filing_date": "2024-11-01",
+    "sha256": "ded0b14dfd08873253f45a8e08d4fce496b5d02ee05097601bb7ce529015b090",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-25-000228",
+    "document": "ef20040370_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-01-03",
+    "sha256": "51f87919170cffafeace3aef1bbd80b73ca28e1c4e2a232849411ccc3a45d2d8",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-25-000007",
+    "document": "aapl-20250130.htm",
+    "form": "8-K",
+    "filing_date": "2025-01-30",
+    "sha256": "973bb07adbee59acc38cdb5c185bf39bda470f8a88cbce7bd1324e01f9940b3a",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-25-000008",
+    "document": "aapl-20241228.htm",
+    "form": "10-Q",
+    "filing_date": "2025-01-31",
+    "sha256": "50f88188247b07d520675bf806cc18e968f86aa0c65d35f09e61f6c634413b17",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-25-005876",
+    "document": "ef20044022_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-02-25",
+    "sha256": "16604f06d56fb2660b522f1e0a9ae6479042b154dc1cb735ebbfa2579bde3ffc",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-25-000055",
+    "document": "aapl-20250501.htm",
+    "form": "8-K",
+    "filing_date": "2025-05-01",
+    "sha256": "54e786d83b78cb20036a2bd0c462d0956409b585224fe87fb833f2b2a844c135",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-25-000057",
+    "document": "aapl-20250329.htm",
+    "form": "10-Q",
+    "filing_date": "2025-05-02",
+    "sha256": "e3c3d8d2b4906d67dbcd167ab292b16d35979ae0517a32bf09f253d37357842d",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-25-018400",
+    "document": "ef20048691_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-05-12",
+    "sha256": "2b87da937a514994bf1230692e654051458e47a6b28b3185a749bffea0bc36d8",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-25-025275",
+    "document": "ef20051741_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-07-09",
+    "sha256": "066f2fcf13d5f1755f9f984f498f4e9a7724fa0dc29a8cd072f9a57063d23bd9",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-25-027340",
+    "document": "ef20052355_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-07-25",
+    "sha256": "6611570bdbf1950e41ba6e738ff3c2c3647faa3d7ea5ad461a6d619187d355cd",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-25-000071",
+    "document": "aapl-20250731.htm",
+    "form": "8-K",
+    "filing_date": "2025-07-31",
+    "sha256": "401582084ce671fe12ec81cf9513b8f3487bfe03c7ebdc5be11f554acf9c784c",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-25-000073",
+    "document": "aapl-20250628.htm",
+    "form": "10-Q",
+    "filing_date": "2025-08-01",
+    "sha256": "fa5ff0b97030a0c3772413e8c98a24403958fddef71ef5d1692094ec83b8545d",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-25-000077",
+    "document": "aapl-20251030.htm",
+    "form": "8-K",
+    "filing_date": "2025-10-30",
+    "sha256": "cfbc79f48c065826c1f5693bed245850229088b22e1b8a8099e3ded33a6b136a",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-25-000079",
+    "document": "aapl-20250927.htm",
+    "form": "10-K",
+    "filing_date": "2025-10-31",
+    "sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-25-044561",
+    "document": "ef20060722_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-12-05",
+    "sha256": "1b5f6f3e3ce13f5d5657614825469ef8ecb927143a0830ec020bf92e7f99461d",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-26-000199",
+    "document": "ef20060722_8k.htm",
+    "form": "8-K",
+    "filing_date": "2026-01-02",
+    "sha256": "3c8fd8c53553e8e2d8d089c4a5c112f58f2e8c364ea3dc326933a800b63cfacd",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-26-000005",
+    "document": "aapl-20260129.htm",
+    "form": "8-K",
+    "filing_date": "2026-01-29",
+    "sha256": "80f45e96b845640daab176b63d65f99f0ac77e9d63f44a90e4e21dbf54f06be6",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-26-000006",
+    "document": "aapl-20251227.htm",
+    "form": "10-Q",
+    "filing_date": "2026-01-30",
+    "sha256": "7b42ade6a42e2f01ee7a46f08a3e6b0c014f05a1d72f96a7c49c0c7a77451260",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-26-006577",
+    "document": "ef20060722_8k.htm",
+    "form": "8-K",
+    "filing_date": "2026-02-24",
+    "sha256": "b28231f8684f9d4d4e2f648f383b9c302f2f6c2510c81f5740d2c96b718f99e0",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.07",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-26-015711",
+    "document": "ef20071035_8k.htm",
+    "form": "8-K",
+    "filing_date": "2026-04-20",
+    "sha256": "d661195d9be14bcc0d29d3939795fc347554ad15f2a661938206403b1f1bff24",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-26-000011",
+    "document": "aapl-20260430.htm",
+    "form": "8-K",
+    "filing_date": "2026-04-30",
+    "sha256": "82d4495a1657823dc5275530b0791032cf0041e4b261ef5098aa1954f0ce00d4",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-26-000013",
+    "document": "aapl-20260328.htm",
+    "form": "10-Q",
+    "filing_date": "2026-05-01",
+    "sha256": "d838294ac7a2a745ade51142d1490b22dd06add4fffda4b5952149d0b9c79c56",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-26-000018",
+    "document": "aapl-20260730.htm",
+    "form": "8-K",
+    "filing_date": "2026-07-30",
+    "sha256": "1b740c29c575c76041590deca26760616e37a16e9d76fe0d2417c64020ecccf5",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-26-000020",
+    "document": "aapl-20260627.htm",
+    "form": "10-Q",
+    "filing_date": "2026-07-31",
+    "sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-26-000024",
+    "document": "aapl-20261102.htm",
+    "form": "8-K",
+    "filing_date": "2026-11-02",
+    "sha256": "464a60d46fc2eb29f697a856bf7e4598665ce7606a17b6a82b7194c288ec950f",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0000320193-26-000026",
+    "document": "aapl-20260926.htm",
+    "form": "10-K",
+    "filing_date": "2026-11-03",
+    "sha256": "ce861d597700a0dd1d11eaa87724e7af557beb5c818dbe703c10328e589fa231",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0000320193",
+    "accession": "0001140361-26-042798",
+    "document": "ef20085077_8k.htm",
+    "form": "8-K",
+    "filing_date": "2026-11-09",
+    "sha256": "22b02cdc9761a6dfc570dd6a471a915c9f9f219acaa9a7c608882e6881d3f58f",
+    "issuer": "Apple",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-016465",
+    "document": "tsla-8k_20180702.htm",
+    "form": "8-K",
+    "filing_date": "2018-07-02",
+    "sha256": "8c3439f6857e3e03ce380da8712e09b592e1697e40345a5291de0edff7496852",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-016494",
+    "document": "tsla-8k_20180702.htm",
+    "form": "8-K",
+    "filing_date": "2018-07-02",
+    "sha256": "807004838f592d8c70a53cfc080e20de600f87281adf17fbe8b2db69ec2c4cf8",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-017908",
+    "document": "tsla-8k_20180730.htm",
+    "form": "8-K",
+    "filing_date": "2018-07-30",
+    "sha256": "58434a78c9e7d388168693eab8e067178f7067ac9ed97e4cdc90af2749ba17d0",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-018490",
+    "document": "tsla-8k_20180801.htm",
+    "form": "8-K",
+    "filing_date": "2018-08-01",
+    "sha256": "8668211bfc56ceea01399bd8ac3a4efbc8589b582b8219f8191f6c3e84941129",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-019254",
+    "document": "tsla-10q_20180630.htm",
+    "form": "10-Q",
+    "filing_date": "2018-08-06",
+    "sha256": "c71dbbc056e32875feed6aa0f4a7121d225aed4eda4429b79bcda1d786bb5167",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-021585",
+    "document": "tsla-8k_20180814.htm",
+    "form": "8-K",
+    "filing_date": "2018-08-14",
+    "sha256": "4765385db185417e53b026f9eab24a36b146079d532bbd5e9c17ea6c336380f9",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-022131",
+    "document": "tsla-8k_20180816.htm",
+    "form": "8-K",
+    "filing_date": "2018-08-21",
+    "sha256": "2b03a4b4e6cac58644c4f09267e6d7ddcf6cd5ac7cea5d7ba11ade2f6a792d19",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-022798",
+    "document": "tsla-8k_20180904.htm",
+    "form": "8-K",
+    "filing_date": "2018-09-07",
+    "sha256": "c6f5f8e20611f8e2f7babf8dfcff4cb979d1fb312cd9ffd5b51b5619c69c6cba",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-023716",
+    "document": "tsla-8k_20180930.htm",
+    "form": "8-K",
+    "filing_date": "2018-10-01",
+    "sha256": "86a39de89a7fecc17400ada45b1de1bd295f9c92934d4671ab9b14024782b8f7",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-023815",
+    "document": "tsla-8k_20181002.htm",
+    "form": "8-K",
+    "filing_date": "2018-10-02",
+    "sha256": "a4ff7b4301a72b8e9754a8d85dc20054774aa1dfc575b2fced69b4093b4b8f47",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-024373",
+    "document": "tsla-8k_20181016.htm",
+    "form": "8-K",
+    "filing_date": "2018-10-17",
+    "sha256": "44f8b732277159ea4220a41f2b9aaa4aa81e0bed34f8d756b2135a3120dbed14",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-024902",
+    "document": "tsla-8k_20181024.htm",
+    "form": "8-K",
+    "filing_date": "2018-10-24",
+    "sha256": "e3cfafbbfff33fe15087eaf7c88addd78c6a51eb4700973ebf0e33e424511552",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-026353",
+    "document": "tsla-10q_20180930.htm",
+    "form": "10-Q",
+    "filing_date": "2018-11-02",
+    "sha256": "2e7ed03506db43d6f2b0873c8e924e481532ebd66089523cf5b86ae24b1ee74e",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-028241",
+    "document": "tsla-8k_20181107.htm",
+    "form": "8-K",
+    "filing_date": "2018-11-08",
+    "sha256": "349cb4d409e72b216a6b5e644bc8c0fcbc9cf4a02714ef4354bfb69d8d4a90ab",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-18-031477",
+    "document": "tsla-8k_20181227.htm",
+    "form": "8-K",
+    "filing_date": "2018-12-28",
+    "sha256": "da35c6f9ea02b71b318cda33fa4a6a14e8a1c75213bbf290df980f338c137916",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-000013",
+    "document": "tsla-8k_20190102.htm",
+    "form": "8-K",
+    "filing_date": "2019-01-02",
+    "sha256": "4034ffc9929acbd72f36076aac4af64408208515298f039cbc342d54b5b39207",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-000190",
+    "document": "tsla-8k_20181228.htm",
+    "form": "8-K",
+    "filing_date": "2019-01-04",
+    "sha256": "ec52962eb4069747b2ffda0cdf8353f305b0b36bc7ad7bb83953bfbb72a2c9f9",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "1.02",
+      "2.03"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-000740",
+    "document": "tsla-8k_20190118.htm",
+    "form": "8-K",
+    "filing_date": "2019-01-18",
+    "sha256": "b5b28205c709a91f6735c72049d989b46d860b04ae977433e07f4c7c626b2f98",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-001399",
+    "document": "tsla-8k_20190130.htm",
+    "form": "8-K",
+    "filing_date": "2019-01-30",
+    "sha256": "d3e2e7f9db7acd7b281da5111a57ce839ae88a7965819a464b49ab8061c1b6c1",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-001597",
+    "document": "tsla-8k_20190129.htm",
+    "form": "8-K",
+    "filing_date": "2019-02-01",
+    "sha256": "7831a684b2ba85102d3e60903d3f52b965faa189a5d4e46dd79913f4bb6bb5dc",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-003165",
+    "document": "tsla-10k_20181231.htm",
+    "form": "10-K",
+    "filing_date": "2019-02-19",
+    "sha256": "c2fd9ef0f076e522284f820dad697536f759327e75da04b8d9dec60f6ac45365",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-005560",
+    "document": "tsla-8k_20190228.htm",
+    "form": "8-K",
+    "filing_date": "2019-03-01",
+    "sha256": "cf4f822dca07bebc61fd366751c2ce7ecfd770f318477a761364fc7ec9d978b5",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "7.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-006788",
+    "document": "tsla-8k_20190301.htm",
+    "form": "8-K",
+    "filing_date": "2019-03-07",
+    "sha256": "c585c3a1f89d96d5ec5644022d320079b41afc2c933f2cba94129a2d5ac24088",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-007080",
+    "document": "tsla-8k_20190310.htm",
+    "form": "8-K",
+    "filing_date": "2019-03-11",
+    "sha256": "9c8d002b7aa878f679fb316ab1cdafb463890c256ba909e243303a5a44dc5dc5",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-007669",
+    "document": "tsla-8k_20190313.htm",
+    "form": "8-K",
+    "filing_date": "2019-03-14",
+    "sha256": "03b5d1a09c4642dec4483c62dd4028a997c8927f23545641800bcbab2e37ced2",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-010743",
+    "document": "tsla-8k_20190403.htm",
+    "form": "8-K",
+    "filing_date": "2019-04-04",
+    "sha256": "0b9a77f392e135132b17b23f23d26ae37ccb328c4c6cb4babbf26df547c004da",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-012122",
+    "document": "tsla-8k_20190418.htm",
+    "form": "8-K",
+    "filing_date": "2019-04-19",
+    "sha256": "79594c31dc491b0d53a649e680a2d35bbeb1250804da8434777f818dade1ef55",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-012758",
+    "document": "tsla-8k_20190424.htm",
+    "form": "8-K",
+    "filing_date": "2019-04-24",
+    "sha256": "b892c35b23ec81da4a8896ac5ca87363445b13e46329c83a11915f17f4e25573",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-013462",
+    "document": "tsla-10q_20190331.htm",
+    "form": "10-Q",
+    "filing_date": "2019-04-29",
+    "sha256": "9c4ae74f0de140a6fdb4ca0dfa53465e77a2d925c846be1abd9d64eb937fa734",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001193125-19-135910",
+    "document": "d730491d8k.htm",
+    "form": "8-K",
+    "filing_date": "2019-05-03",
+    "sha256": "3d3ae172eac403658a31e75fdeeced6baddb2d76e02edb0edd1737705029997a",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "3.03",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-016764",
+    "document": "tsla-8k_20190503.htm",
+    "form": "8-K",
+    "filing_date": "2019-05-08",
+    "sha256": "255c1c5e046ed9d6c59c0784a32656e583794f274c76995a3d719394e82b1e77",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03",
+      "3.02",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-018876",
+    "document": "tsla-8k_20190513.htm",
+    "form": "8-K",
+    "filing_date": "2019-05-13",
+    "sha256": "58c06c2b89392496066fd5536ca13e0d491b6f273989fc96185976512f7907e4",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-022354",
+    "document": "tsla-8k_20190611.htm",
+    "form": "8-K",
+    "filing_date": "2019-06-12",
+    "sha256": "368f0caa4eecf7093bfe402748c84028238a0fb82988f53068727e1d9360cc28",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "5.07",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-024414",
+    "document": "tsla-8k_20190702.htm",
+    "form": "8-K",
+    "filing_date": "2019-07-02",
+    "sha256": "05ee72655ac2d7f53b5f5818007e82aa51709c46212daac17e1b4db6a5ec6877",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-025855",
+    "document": "tsla-8k_20190724.htm",
+    "form": "8-K",
+    "filing_date": "2019-07-24",
+    "sha256": "8b231d888df30e958ac35241294d232f35f234beac1cc3ee1bf9bf9bb272a392",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-026445",
+    "document": "tsla-10q_20190630.htm",
+    "form": "10-Q",
+    "filing_date": "2019-07-29",
+    "sha256": "15e6a7fecd94c14e200bee2a6131946348e42ae128824e6d48b9e9d6831d1586",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-032484",
+    "document": "tsla-8k_20190816.htm",
+    "form": "8-K",
+    "filing_date": "2019-08-16",
+    "sha256": "f9d4a14a6425a5fead0e6a8c4d006608d595be312e0419d6b7465308f852956b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-036274",
+    "document": "tsla-8k_20190926.htm",
+    "form": "8-K",
+    "filing_date": "2019-10-02",
+    "sha256": "c3126e7a473522d696bda60590c83c33c0481a280e7ab08d1f2438546bb3f761",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.02",
+      "2.03",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-037581",
+    "document": "tsla-8k_20191023.htm",
+    "form": "8-K",
+    "filing_date": "2019-10-23",
+    "sha256": "cad7876ccb9d0a16e48e1162b9e345dc10bc2564b586a01a299dae9574673052",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-038256",
+    "document": "tsla-10q_20190930.htm",
+    "form": "10-Q",
+    "filing_date": "2019-10-29",
+    "sha256": "3e0ea99452d64f05d4187ab1434b4b09604c89ba6913da9af96041e06f5d0015",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-19-046961",
+    "document": "tsla-8k_20191218.htm",
+    "form": "8-K",
+    "filing_date": "2019-12-26",
+    "sha256": "271b5e83a79919e5c62ddce34c083b6be1732c9133846b9e5ec22aae3e54686a",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "1.02",
+      "2.03"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-000161",
+    "document": "tsla-8k_20200103.htm",
+    "form": "8-K",
+    "filing_date": "2020-01-03",
+    "sha256": "bd85acb28c9bc8529a35c8d7c377a50ad44d668e3b86b80660ceb037df185364",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-002489",
+    "document": "tsla-8k_20200129.htm",
+    "form": "8-K",
+    "filing_date": "2020-01-29",
+    "sha256": "03bb22cc7c39c7ebdf7a7cc9bd345301557a7f0141dd544ab2a0c5713dd8efc2",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-004475",
+    "document": "tsla-10k_20191231.htm",
+    "form": "10-K",
+    "filing_date": "2020-02-13",
+    "sha256": "15dabd79869d6349a2de7335d572c9e9d8ed96436afa4f8c490be14b3318bdc6",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-005288",
+    "document": "tsla-8k_20200213.htm",
+    "form": "8-K",
+    "filing_date": "2020-02-19",
+    "sha256": "7bf49a0bd5fbbe00b08cab6d01e34e8d2672395d7298adbac32af7348fe594ca",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "3.03",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-011823",
+    "document": "tsla-8k_20200319.htm",
+    "form": "8-K",
+    "filing_date": "2020-03-19",
+    "sha256": "02165c3fe4086a0305643bd0f2805f2ab339a2beb86ede3c315614e528088f30",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-014992",
+    "document": "tsla-8k_20200402.htm",
+    "form": "8-K",
+    "filing_date": "2020-04-02",
+    "sha256": "9d3e797fe030570996b978c163b559576a910c5a27665a8f9fd761cf61d529f4",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-018196",
+    "document": "tsla-8k_20200423.htm",
+    "form": "8-K",
+    "filing_date": "2020-04-23",
+    "sha256": "fde3175b2654d6474a565267bf0d34f2b939883511406202ce8758db7f4a1a1b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-019776",
+    "document": "tsla-8k_20200429.htm",
+    "form": "8-K",
+    "filing_date": "2020-04-29",
+    "sha256": "e8a284b409096bed02b88b5cb0fddf950d4155b6e6e25b3589cc2e410ffbe8ab",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-019931",
+    "document": "tsla-10q_20200331.htm",
+    "form": "10-Q",
+    "filing_date": "2020-04-30",
+    "sha256": "81492d093dfc51785b4dce37ea28af79908416e498b9c786a05eb9112f16c749",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-022062",
+    "document": "tsla-8k_20200430.htm",
+    "form": "8-K",
+    "filing_date": "2020-05-06",
+    "sha256": "370239e84fb25c504807900ff3c193fe067656db9bc6a7af60c3fe27d8d371dd",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-023655",
+    "document": "tsla-8k_20200507.htm",
+    "form": "8-K",
+    "filing_date": "2020-05-08",
+    "sha256": "5691cfb9458e8f8d8b1d9d9b6d24aeb617975f39ee0e235a57fc02c44bb3be58",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-029536",
+    "document": "tsla-8k_20200610.htm",
+    "form": "8-K",
+    "filing_date": "2020-06-16",
+    "sha256": "4cb4756416c254d30bfafc21b4130859a53aeb4b78fec196d2d276edc19a2702",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-031314",
+    "document": "tsla-8k_20200624.htm",
+    "form": "8-K",
+    "filing_date": "2020-06-30",
+    "sha256": "08b1052f69eda30f9e25a8f992f1aca59d62a3f86ed0e8049ae7bd5bcdc11d20",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-031568",
+    "document": "tsla-8k_20200702.htm",
+    "form": "8-K",
+    "filing_date": "2020-07-02",
+    "sha256": "5a0a7307f95371ff50c677e3a2b23bb9bdd50970f6baebcdccbea2d4df180d7b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-033069",
+    "document": "tsla-8k_20200722.htm",
+    "form": "8-K",
+    "filing_date": "2020-07-22",
+    "sha256": "f74c283245ed0e7688ad20d43cdfc0f5342e645acc0025a08e539ae2a72e37d1",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-033670",
+    "document": "tsla-10q_20200630.htm",
+    "form": "10-Q",
+    "filing_date": "2020-07-28",
+    "sha256": "8f3631cbd54e4622eee273172bce9213958b1823c53addadf96c189b1abdc964",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-039353",
+    "document": "tsla-8k_20200811.htm",
+    "form": "8-K",
+    "filing_date": "2020-08-11",
+    "sha256": "ba3f0cd4e6e11a57644847604f379bdcce59bac086b79be33efd4c404f899d3b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001193125-20-236678",
+    "document": "d21598d8k.htm",
+    "form": "8-K",
+    "filing_date": "2020-09-01",
+    "sha256": "b3f9d03633df60d85960b59767eedcdab73a2a286a19e6d33a840c38e99f63bb",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "1.02",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-042696",
+    "document": "tsla-8k_20200904.htm",
+    "form": "8-K",
+    "filing_date": "2020-09-08",
+    "sha256": "8388b48d726b400553d00ddd515e5a15666cab2919df657ea90210ced0ab91d6",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-044548",
+    "document": "tsla-8k_20200922.htm",
+    "form": "8-K",
+    "filing_date": "2020-09-24",
+    "sha256": "4761a3b6dae78f659b53c5e6c8c4e2ae03cbd1b81a748cd401ebc0abdf0041ef",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-045592",
+    "document": "tsla-8k_20201002.htm",
+    "form": "8-K",
+    "filing_date": "2020-10-02",
+    "sha256": "4d3b540dad54b5abcba3782fdd477bcb6111d1a7e1f7608a30b4716f0829159e",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-047108",
+    "document": "tsla-8k_20201021.htm",
+    "form": "8-K",
+    "filing_date": "2020-10-21",
+    "sha256": "ae151f23fa77b925b8ec7798446ef4782633ea3aa9e6f9c2c6d3cc8b8249905d",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-047486",
+    "document": "tsla-10q_20200930.htm",
+    "form": "10-Q",
+    "filing_date": "2020-10-26",
+    "sha256": "7ba64ea09ccad086050423d5ef72740cf42f71f9407b8e0b732b03879b43323b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001193125-20-312194",
+    "document": "d60067d8k.htm",
+    "form": "8-K",
+    "filing_date": "2020-12-08",
+    "sha256": "af374e673444552ed5df1f45ac633bc9e571c5bf831fca75b9c31c16476d5dca",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-20-056725",
+    "document": "tsla-8k_20201209.htm",
+    "form": "8-K",
+    "filing_date": "2020-12-10",
+    "sha256": "29123ca057ee6cb6c500034f5b0394dda7e489290e241cd4c0455401098b5f2d",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-000008",
+    "document": "tsla-8k_20210102.htm",
+    "form": "8-K",
+    "filing_date": "2021-01-04",
+    "sha256": "a375503c00c65d4b3b77e4c3c2f89dd5caa7b6cfae86950202a19b251121a17e",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-000010",
+    "document": "tsla-8k_20201229.htm",
+    "form": "8-K",
+    "filing_date": "2021-01-04",
+    "sha256": "7ecb5d7b7321d6989a31359059a354b80290b6ee99fdcf56d35709780e3f78d3",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-002645",
+    "document": "tsla-8k_20210127.htm",
+    "form": "8-K",
+    "filing_date": "2021-01-27",
+    "sha256": "8ae285ca5e8bb0a2b3a073bd1fd5c43e305286f4253410601602c2ecc2a7b341",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-004599",
+    "document": "tsla-10k_20201231.htm",
+    "form": "10-K",
+    "filing_date": "2021-02-08",
+    "sha256": "27d3daee121b54300bc544133a6bcddedf43ec9678ca99cc42c3dcc2f60b83c5",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-012962",
+    "document": "tsla-8k_20210311.htm",
+    "form": "8-K",
+    "filing_date": "2021-03-15",
+    "sha256": "101de7e84618cf5b47e5000ad78474b96010d6c9feb73789b0f8f4736a21904d",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-012981",
+    "document": "tsla-8k_20210315.htm",
+    "form": "8-K",
+    "filing_date": "2021-03-15",
+    "sha256": "6e732a526c15879efb0eaab798eaa9b910c7b2d0d47817f81dea3103a9979a92",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-017443",
+    "document": "tsla-8k_20210402.htm",
+    "form": "8-K",
+    "filing_date": "2021-04-02",
+    "sha256": "7ab0f03513f5a7dd600973fc88b4cdf63700070de7a60a85b84b151feb232fc1",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-020558",
+    "document": "tsla-8k_20210426.htm",
+    "form": "8-K",
+    "filing_date": "2021-04-26",
+    "sha256": "b734512f71f119672724455012437981cc73b373d4cb273e0d5d8d835d823686",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-21-000046",
+    "document": "tsla-20210331.htm",
+    "form": "10-Q",
+    "filing_date": "2021-04-28",
+    "sha256": "1f79ced2663b64a8c03d5ff8c493ebbe2135df15e5afb5323e8f802f9d6de82d",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-031976",
+    "document": "tsla-8k_20210603.htm",
+    "form": "8-K",
+    "filing_date": "2021-06-07",
+    "sha256": "23551303d24a409d54349149efb0b73dcdc06eb068932be391b6b29651be00d0",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-21-000423",
+    "document": "tsla-20210702.htm",
+    "form": "8-K",
+    "filing_date": "2021-07-02",
+    "sha256": "629d5638fa5506e9a2716208001c0c879ce658d73ce9c12376285a2671a6c5e3",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-037953",
+    "document": "tsla-8k_20210726.htm",
+    "form": "8-K",
+    "filing_date": "2021-07-26",
+    "sha256": "62bf141c9a1b828e2bc322643c9fdcee12e5e23bbf99a266ece607ead125b8c7",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-21-000524",
+    "document": "tsla-20210630.htm",
+    "form": "10-Q",
+    "filing_date": "2021-07-27",
+    "sha256": "cd5f4eb9fde6c145198380f288eb00f061debfce87ad686fbf5cbc50f8f5031b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-046390",
+    "document": "tsla-8k_20210827.htm",
+    "form": "8-K",
+    "filing_date": "2021-08-30",
+    "sha256": "430e1eaca5640f138b146324a29b44fd82ad2307a3dae2b8ef3b934ad58e29fa",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-049874",
+    "document": "tsla-8k_20211002.htm",
+    "form": "8-K",
+    "filing_date": "2021-10-04",
+    "sha256": "a70533019c001a25ad4214a6273e17c3164b7a956563783171ac7639cb310315",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-050737",
+    "document": "tsla-8k_20211007.htm",
+    "form": "8-K",
+    "filing_date": "2021-10-13",
+    "sha256": "116951a325d008ac1919ccd1fab49ad73046bf8c33ae49e238a98888a3a072dc",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-051307",
+    "document": "tsla-8k_20211020.htm",
+    "form": "8-K",
+    "filing_date": "2021-10-20",
+    "sha256": "836530a11277c32e03e895e20ceefed3608190e7201465f6c55585a4ee12505f",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-21-002253",
+    "document": "tsla-20210930.htm",
+    "form": "10-Q",
+    "filing_date": "2021-10-25",
+    "sha256": "8b1c1fedbbebfa7e19a98ddf8a90f1341794c8af189bfba88d19a617ac57bb02",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-21-058953",
+    "document": "tsla-8k_20211201.htm",
+    "form": "8-K",
+    "filing_date": "2021-12-01",
+    "sha256": "0280318f446df6371e112ccf32172255adb0c94b04bb08985aef270f9e918cc4",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-000009",
+    "document": "tsla-8k_20220102.htm",
+    "form": "8-K",
+    "filing_date": "2022-01-03",
+    "sha256": "429f3e09b7390c24037dc0455d4cb9477fda3c0df28e71de4de0a5deb130e0f1",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-002476",
+    "document": "tsla-8k_20220126.htm",
+    "form": "8-K",
+    "filing_date": "2022-01-26",
+    "sha256": "e8e076210a5e1c00e10598d863a2ba22ff5cae3d047716340f02538f6472df95",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-22-000796",
+    "document": "tsla-20211231.htm",
+    "form": "10-K",
+    "filing_date": "2022-02-07",
+    "sha256": "f5a38cceefafd47b537c0642124a48635dc467589363e95c9050862ba3c9adb1",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-011875",
+    "document": "tsla-8k_20220328.htm",
+    "form": "8-K",
+    "filing_date": "2022-03-28",
+    "sha256": "af21d23f4d77b4e080adc4ed023b6550aa1fd38bc710404230484b6043a4fb09",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-013264",
+    "document": "tsla-8k_20220402.htm",
+    "form": "8-K",
+    "filing_date": "2022-04-04",
+    "sha256": "b7262e3a486d4bfa4f444e94bfaa90c3e7988d99c57664f03671e64aee3595b9",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-014917",
+    "document": "tsla-8k_20220420.htm",
+    "form": "8-K",
+    "filing_date": "2022-04-20",
+    "sha256": "05cc6247fa651e29ebb1bd003ba313eccf2a7c0f6094501937a35d76a6d007cc",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-22-006034",
+    "document": "tsla-20220331.htm",
+    "form": "10-Q",
+    "filing_date": "2022-04-25",
+    "sha256": "d772d6ad0c8e504e1618e73ee5e7f52452aab66df025b38693405f660b46381a",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-017214",
+    "document": "tsla-8k_20220502.htm",
+    "form": "8-K",
+    "filing_date": "2022-05-03",
+    "sha256": "abc1958b3ab98b4b9e0ff68806b042adf7c312fc032c6aba076bed16692260cb",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-025153",
+    "document": "tsla-8k_20220702.htm",
+    "form": "8-K",
+    "filing_date": "2022-07-05",
+    "sha256": "462e7965c064976fd3cd234b1bb6530aab3972a52fa2c4c6e6a527f57e89a0ad",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-026048",
+    "document": "tsla-8k_20220720.htm",
+    "form": "8-K",
+    "filing_date": "2022-07-20",
+    "sha256": "a4e0badf6e7818b97b5fea72ab8de9cc37ceb4ff25e03210d75748205bda6925",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-22-012936",
+    "document": "tsla-20220630.htm",
+    "form": "10-Q",
+    "filing_date": "2022-07-25",
+    "sha256": "b110beef32cd0565d951c7f598b7226c39df7c564269b79b0ea05383586ed831",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-028207",
+    "document": "tsla-8k_20220804.htm",
+    "form": "8-K",
+    "filing_date": "2022-08-05",
+    "sha256": "ee35df470f6b84e51ee1b09bb83748f92217820a1c6a2d297fb27670bf7a2b9a",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.07",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-032575",
+    "document": "tsla-8k_20220925.htm",
+    "form": "8-K",
+    "filing_date": "2022-09-28",
+    "sha256": "84c7d39a7d02eaa27f62c61dcc93a9633af63c1feb82d249a263cf9203f828ad",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-033053",
+    "document": "tsla-8k_20221002.htm",
+    "form": "8-K",
+    "filing_date": "2022-10-03",
+    "sha256": "219c53f408a6971e874274c752b2a2fd19867bf1817873af93fe7792bddb1952",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-22-034639",
+    "document": "tsla-8k_20221019.htm",
+    "form": "8-K",
+    "filing_date": "2022-10-19",
+    "sha256": "76c6589e4fd620b688955bccf82ade1105fad091319b9589e4bc38a1b4447974",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-22-019867",
+    "document": "tsla-20220930.htm",
+    "form": "10-Q",
+    "filing_date": "2022-10-24",
+    "sha256": "f29dc14722254e619c578c1d86d36184c3bf1a9dc679639ae540e55580154a3e",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-23-000002",
+    "document": "tsla-8k_20230102.htm",
+    "form": "8-K",
+    "filing_date": "2023-01-03",
+    "sha256": "d66b8ccd819f3487a1aeca9b373a41b282b3b689325a3221e9775ad16930358e",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-23-000799",
+    "document": "tsla-8k_20230120.htm",
+    "form": "8-K",
+    "filing_date": "2023-01-25",
+    "sha256": "745f4abfeb4b67c0bf0d91e2f78291ff758d5533e2b89059f86de5bca76bbbc9",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "1.02",
+      "2.02",
+      "2.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-23-001409",
+    "document": "tsla-20221231.htm",
+    "form": "10-K",
+    "filing_date": "2023-01-31",
+    "sha256": "77ba32802ea8370432b1cf3ebe7f0e35a4f815ba6e1aa6b89178fbc96e18fd86",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-23-005126",
+    "document": "tsla-8k_20230402.htm",
+    "form": "8-K",
+    "filing_date": "2023-04-03",
+    "sha256": "99b7416746199edbc9fc960e553dc0b67fc47076659792f525ecec5e0e09810a",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-23-005462",
+    "document": "tsla-8k_20230330.htm",
+    "form": "8-K",
+    "filing_date": "2023-04-05",
+    "sha256": "42c16233ed18ab22758ace9b205a82e1464531e58c626949a6e907720edecf10",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-23-005959",
+    "document": "tsla-8k_20230419.htm",
+    "form": "8-K",
+    "filing_date": "2023-04-19",
+    "sha256": "f6b02859b4441f475544ac79ddfacb76247f2fafd594e033551b53434217559c",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-23-013890",
+    "document": "tsla-20230331.htm",
+    "form": "10-Q",
+    "filing_date": "2023-04-24",
+    "sha256": "751f6d04c7f0b4ca46792a5f3b62bb6f209a22c41e489c2b0683865ea3d2447b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001564590-23-007379",
+    "document": "tsla-8k_20230516.htm",
+    "form": "8-K",
+    "filing_date": "2023-05-22",
+    "sha256": "650632d31cf81fe5bc4aa1ba97f9c815370971337cfc7ea349e7c9d21351fa7a",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-23-031241",
+    "document": "tsla-20230702.htm",
+    "form": "8-K",
+    "filing_date": "2023-07-03",
+    "sha256": "026f307f0b4bcc90e13ac2b97b84c13c26c9ea9bf39c9fe0657c700844033333",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-23-033544",
+    "document": "tsla-20230719.htm",
+    "form": "8-K",
+    "filing_date": "2023-07-19",
+    "sha256": "455aadc3cc3f869853c5229e055e322a26f5ba9d1130476e1d380ccf97339a6a",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-23-033695",
+    "document": "tsla-20230719.htm",
+    "form": "8-K",
+    "filing_date": "2023-07-20",
+    "sha256": "432cdf62130440ae1f21f10a4e4d9d9583a1b8092c479b65af77fdfaf2196b1b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-23-033872",
+    "document": "tsla-20230630.htm",
+    "form": "10-Q",
+    "filing_date": "2023-07-24",
+    "sha256": "98c6821422bfd34ec440b349c39b404a73ce86de1684d922459c7d3f01fbbaf3",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-23-038779",
+    "document": "tsla-20230804.htm",
+    "form": "8-K",
+    "filing_date": "2023-08-07",
+    "sha256": "57bb3e04a543264fb0b98cde0961c90a33f6c0bb80ab27d656f2d4f259e09286",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-23-050938",
+    "document": "tsla-20231002.htm",
+    "form": "8-K",
+    "filing_date": "2023-10-02",
+    "sha256": "272554cacf54976a4130de36079f52053ad605c012b04bc91463f90362ec6c31",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-23-034588",
+    "document": "tsla-20231018.htm",
+    "form": "8-K",
+    "filing_date": "2023-10-18",
+    "sha256": "cd7e0deaaa1be132975242f7b368cc36b0674762c01e6d4ee4a494b44dd11044",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-23-034847",
+    "document": "tsla-20230930.htm",
+    "form": "10-Q",
+    "filing_date": "2023-10-23",
+    "sha256": "23a49350e7680f30866bdc4791425f162a721f91d0be422a87d169ec68bc74be",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-24-000282",
+    "document": "tsla-20240102.htm",
+    "form": "8-K",
+    "filing_date": "2024-01-02",
+    "sha256": "54f41d050402fe3fd7f36a34186a4546083dca0d8175295df79d5da516eb4bbe",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-24-007073",
+    "document": "tsla-20240124.htm",
+    "form": "8-K",
+    "filing_date": "2024-01-24",
+    "sha256": "65e5b90887a244d8b9a09d520ee425236d6234844c68113bc9db57ec3449d7d7",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-24-002390",
+    "document": "tsla-20231231.htm",
+    "form": "10-K",
+    "filing_date": "2024-01-29",
+    "sha256": "ddc37329b324b4bcd7fa335d0708551b0f16b925366e19d9048bfded5dae44c2",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-24-040274",
+    "document": "tsla-20240402.htm",
+    "form": "8-K",
+    "filing_date": "2024-04-02",
+    "sha256": "252a17ccfc74fbeb4cc1b8d7b388619ffac0c9f556dd3b02cc863a3d346d9e0f",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-24-044588",
+    "document": "tsla-20240414.htm",
+    "form": "8-K",
+    "filing_date": "2024-04-16",
+    "sha256": "da8b3dd3a430c10821e30350fba26af575add8ba74ecc2277209a7284896345e",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0000950170-24-046895",
+    "document": "tsla-20240423.htm",
+    "form": "8-K",
+    "filing_date": "2024-04-23",
+    "sha256": "73f5b6fd456e12ce9d3261b28ae51f3c509e73fd0727014aa98db9036283c57d",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-24-017503",
+    "document": "tsla-20240331.htm",
+    "form": "10-Q",
+    "filing_date": "2024-04-24",
+    "sha256": "3ff9e3e28ac3c97dbf05136b85b4a0590b190464983a8fe2ad0d426df8593120",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001104659-24-071439",
+    "document": "tm2413800d31_8k.htm",
+    "form": "8-K",
+    "filing_date": "2024-06-14",
+    "sha256": "5687ca9d8eb01d1a93d0cddc1a2795f08b6729f31fbe23bcdcfab0024b9a362a",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-24-030714",
+    "document": "tsla-20240702.htm",
+    "form": "8-K",
+    "filing_date": "2024-07-02",
+    "sha256": "e18d8323ef443b3bfefac36f6c2b5658930054f1b6f787accf5640b97280842d",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-24-032603",
+    "document": "tsla-20240723.htm",
+    "form": "8-K",
+    "filing_date": "2024-07-23",
+    "sha256": "004be71e6ec2aa408016cc852f80e2821fd00b55880e8438fa15d60662164e3e",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-24-032662",
+    "document": "tsla-20240630.htm",
+    "form": "10-Q",
+    "filing_date": "2024-07-24",
+    "sha256": "671e71670c2e34b78c23602c3d10f7aaf5d7156385b5760fd13fac33f5ffcc9f",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-24-041816",
+    "document": "tsla-20241002.htm",
+    "form": "8-K",
+    "filing_date": "2024-10-02",
+    "sha256": "2faa69be3175d35c9f5f3ab8ec15a13887e5f53670027c8e3106c8e76954d59b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-24-043432",
+    "document": "tsla-20241023.htm",
+    "form": "8-K",
+    "filing_date": "2024-10-23",
+    "sha256": "bcb07540d89eb167e69064a00531aa53ddf4148db1350be51017a4761861c588",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-24-043486",
+    "document": "tsla-20240930.htm",
+    "form": "10-Q",
+    "filing_date": "2024-10-24",
+    "sha256": "14ccf5ff1c743ae995d90e88d5c7287f641bdeb5e9f4212b342b2d5954d26fa2",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-000007",
+    "document": "tsla-20250102.htm",
+    "form": "8-K",
+    "filing_date": "2025-01-02",
+    "sha256": "07ebbbe3383073916576f599457c3a2a78fc19ec7d6d5a7b8091090e57bb6294",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-002993",
+    "document": "tsla-20250129.htm",
+    "form": "8-K",
+    "filing_date": "2025-01-29",
+    "sha256": "93d03299fb01998d4fa16f7028d2e5571337ab2f46487b67d712d2e2b1195bca",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-003063",
+    "document": "tsla-20241231.htm",
+    "form": "10-K",
+    "filing_date": "2025-01-30",
+    "sha256": "8e09df0c8eee46e50e111160f826410cd52eaa404336eb1fe6f67dcba00a6102",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-016070",
+    "document": "tsla-20250402.htm",
+    "form": "8-K",
+    "filing_date": "2025-04-02",
+    "sha256": "9dc1be86646f583bf782e9b51f5b194b240416bc098a2eeb3d57110c2e40b8b6",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-018851",
+    "document": "tsla-20250422.htm",
+    "form": "8-K",
+    "filing_date": "2025-04-22",
+    "sha256": "e747dbb969c668d85729c63cb6124a89225c9f6b3f0449d4b1757d1b78e7a101",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-018911",
+    "document": "tsla-20250331.htm",
+    "form": "10-Q",
+    "filing_date": "2025-04-23",
+    "sha256": "7e1616ad40cb9e5c58f3d41a882715995b188d9df0bbdc4871d3885dea432883",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001104659-25-050072",
+    "document": "tm2515421d1_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-05-16",
+    "sha256": "96a0476bc60baf7abf1a176d72040f671ac1257041a4a4d4b9c6f2cbe464e35e",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-026148",
+    "document": "tsla-20250515.htm",
+    "form": "8-K",
+    "filing_date": "2025-05-16",
+    "sha256": "34b681cd7ec90015061d15ecbf326fb340d8aa7ad7b953820a7cddc108c611f3",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-033842",
+    "document": "tsla-20250702.htm",
+    "form": "8-K",
+    "filing_date": "2025-07-02",
+    "sha256": "8be41ec49d883436f0bcb21f51d051ad680c5d7b0a31eea01ac1eb3398c72344",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-034692",
+    "document": "tsla-20250709.htm",
+    "form": "8-K",
+    "filing_date": "2025-07-10",
+    "sha256": "1262ae05895720f1b6ae0928fc1fd081bcb0a656edd1070b0865adfe3325cbb4",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.08"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-035738",
+    "document": "tsla-20250723.htm",
+    "form": "8-K",
+    "filing_date": "2025-07-23",
+    "sha256": "0f0318a8a9aebd58350f1ff3bdbae7e489a49949f0c09532db522bf3db04a2dd",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-035806",
+    "document": "tsla-20250630.htm",
+    "form": "10-Q",
+    "filing_date": "2025-07-24",
+    "sha256": "a67b4f70598e56bba6952f409d44d1d94b18618eb904510fcd9428df59ae74ec",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001104659-25-073263",
+    "document": "tm2522385d1_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-08-04",
+    "sha256": "104fc62e4eeff1e27dfbf3aff945809e8d739330f4d892f95b9de58701830777",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001104659-25-087862",
+    "document": "tm2525337d1_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-09-05",
+    "sha256": "0a992fa4eeab169d8f39a8cbd5ed513fc07ffc5fd4de0aed8c5db3578997ec2d",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-043530",
+    "document": "tsla-20251002.htm",
+    "form": "8-K",
+    "filing_date": "2025-10-02",
+    "sha256": "69be7c3f1fe971b63026b09bd875b3cc474ce16c29f804fa038c12592ae208e4",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-045861",
+    "document": "tsla-20251022.htm",
+    "form": "8-K",
+    "filing_date": "2025-10-22",
+    "sha256": "dbc1876b5c991d89def1f4d289f13a396427797eea0018ec3da84a763c035ae8",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-25-045968",
+    "document": "tsla-20250930.htm",
+    "form": "10-Q",
+    "filing_date": "2025-10-23",
+    "sha256": "28a48fcca620abe558713598b0f05d37f29c2b21d4e67cc21db409f171f0f76f",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001104659-25-108507",
+    "document": "tm2530590d1_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-11-07",
+    "sha256": "35887f6dfa99a94f6d5dad3fc0337a25af7f6149e666ba247b878e27aab72ccd",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "5.07",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-000016",
+    "document": "tsla-20260102.htm",
+    "form": "8-K",
+    "filing_date": "2026-01-02",
+    "sha256": "c72114852fa25d02d6fbeec82599d8129ebcf48840c16f74364e7437a53ff3a1",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-003837",
+    "document": "tsla-20260128.htm",
+    "form": "8-K",
+    "filing_date": "2026-01-28",
+    "sha256": "8b2802e1c24739f1622db83a9427ebc08c342a1a630fa5cb0658b619ff024425",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-003952",
+    "document": "tsla-20251231.htm",
+    "form": "10-K",
+    "filing_date": "2026-01-29",
+    "sha256": "12c7bd9b4d60b5db6cb33194aef349298d49321ac85f0ab5c9ba7844d39a6f10",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-022956",
+    "document": "tsla-20260402.htm",
+    "form": "8-K",
+    "filing_date": "2026-04-02",
+    "sha256": "da33b0ce4a21a7fc1aac3dd61864b86c972de58437df648f3f49c3406785a563",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-026551",
+    "document": "tsla-20260422.htm",
+    "form": "8-K",
+    "filing_date": "2026-04-22",
+    "sha256": "c68112dbbfe06cf875e9ef6794e28ff82c82e61607a11dc164e137bed3ded0db",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-026673",
+    "document": "tsla-20260331.htm",
+    "form": "10-Q",
+    "filing_date": "2026-04-23",
+    "sha256": "bb11eaebc1218fbc76bb31d832b7c1bcd002e05966b932899f0612323e3847a8",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-046717",
+    "document": "tsla-20260702.htm",
+    "form": "8-K",
+    "filing_date": "2026-07-02",
+    "sha256": "6824ab8a2c7da48392a8e957a2c16e2656c72f27eafa8b366ab88aca21e13b32",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-049213",
+    "document": "tsla-20260722.htm",
+    "form": "8-K",
+    "filing_date": "2026-07-22",
+    "sha256": "ac3a52b02443694ae3e9abd19765227a878181006f291b74a76c1f4b72eabdf7",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-049270",
+    "document": "tsla-20260630.htm",
+    "form": "10-Q",
+    "filing_date": "2026-07-23",
+    "sha256": "78a7864ae703fd25294a4cbd741eafdf226de6c171feaa7404d3097000749b1b",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-063820",
+    "document": "tsla-20260929.htm",
+    "form": "8-K",
+    "filing_date": "2026-09-29",
+    "sha256": "709988219287fdade535f3b7bf1ac93db583cf4d3a6255eaff604a686bd69456",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "1.02",
+      "2.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-064366",
+    "document": "tsla-20261002.htm",
+    "form": "8-K",
+    "filing_date": "2026-10-02",
+    "sha256": "b186041a218cb185a7ffe8450b26453ab5304bc4cb79fe1bc69d92c462344d9c",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-066738",
+    "document": "tsla-20261021.htm",
+    "form": "8-K",
+    "filing_date": "2026-10-21",
+    "sha256": "d022fbc7bee46af105e4ac9dcb7d0a1ed2477d9722dd4e7ae6d43ba0cb479412",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001318605",
+    "accession": "0001628280-26-066775",
+    "document": "tsla-20260930.htm",
+    "form": "10-Q",
+    "filing_date": "2026-10-22",
+    "sha256": "eecfdcda3928a9c4d331dc66c7cc332db5b003be97157253cd08d3fc6ed59f69",
+    "issuer": "Tesla",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000003",
+    "document": "a8-kxq4andye2018earningsan.htm",
+    "form": "8-K",
+    "filing_date": "2019-02-06",
+    "sha256": "2add80dad6958a276c95a961365c87824c78eb6739f9ef182ab80e2dbbb5a9c8",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000008",
+    "document": "a2018q410kbloomenergycorp.htm",
+    "form": "10-K",
+    "filing_date": "2019-03-22",
+    "sha256": "6ff7f4365f28a67c100c7590c58495037198b0c39a41433e0054b075dbc2bfea",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000010",
+    "document": "a8-kxq12019earningsannounc.htm",
+    "form": "8-K",
+    "filing_date": "2019-05-09",
+    "sha256": "55715955cdd26b92f26f101ff7a19e782d7556f9ca3c2079b7e4958f7d2ffeb8",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000014",
+    "document": "a2019q110qbloomenergycorp.htm",
+    "form": "10-Q",
+    "filing_date": "2019-05-14",
+    "sha256": "fa747ef384c2a88ac5dd73834cde97512f1c34cc9db503c2db295fffd3370613",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000015",
+    "document": "beform8-k6x14x2019_final.htm",
+    "form": "8-K",
+    "filing_date": "2019-06-20",
+    "sha256": "eca8299810852509154dc18c15207884b37989258e097fd5568153c80a220ea7",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000017",
+    "document": "beform8-k7x1x2019dukeenergy.htm",
+    "form": "8-K",
+    "filing_date": "2019-07-01",
+    "sha256": "f13eaaf557a285e2a6e5e4d4d446920f6ce466686b97ee1c83f9b1381dad165c",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000020",
+    "document": "a8-kxq22019earningsannounc.htm",
+    "form": "8-K",
+    "filing_date": "2019-08-12",
+    "sha256": "b3c3a6c20d2e21509f66946607cc91065ed39e5762ac557e0da6e99b11f4f54f",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000025",
+    "document": "a2019_q2x10qxbloomenergyv4.htm",
+    "form": "10-Q",
+    "filing_date": "2019-08-14",
+    "sha256": "4cac68fd11c23b285e17ea1f28e852bb3fbb83001b3e25217fa739d769f052a8",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000028",
+    "document": "beform8-k9x18x19hindenburg.htm",
+    "form": "8-K",
+    "filing_date": "2019-09-18",
+    "sha256": "60975ceffb8f1e8883fbdc782436c44dfc18d8caf0cbbc49219e727e6592d6e4",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000030",
+    "document": "beform8-kkoreanjv.htm",
+    "form": "8-K",
+    "filing_date": "2019-09-25",
+    "sha256": "3b9d411dc14bbbaeb42d5d12786bac6991d0b3d97766477fbc6c2387d66ba468",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000035",
+    "document": "a8-kxq32019earningsannounc.htm",
+    "form": "8-K",
+    "filing_date": "2019-11-08",
+    "sha256": "04db4ae2b575af98dc4b5a43e7f3f9280d92abd326af97d74f54dd1e04e37493",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000037",
+    "document": "a8-k_q319technicalnotes.htm",
+    "form": "8-K",
+    "filing_date": "2019-11-08",
+    "sha256": "1f893adf25acfe6e3fec81d74a33665894f9f24c45cc9cfadf66a3ab2a1dc427",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000040",
+    "document": "a2019_q3x10qxbloomenergy.htm",
+    "form": "10-Q",
+    "filing_date": "2019-11-14",
+    "sha256": "45988cec08c74774d3f33d61dadd56e0539fd91e35183e2b81735d79a25d123e",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000042",
+    "document": "a8-kitem8x01ppaiiib.htm",
+    "form": "8-K",
+    "filing_date": "2019-12-05",
+    "sha256": "91c514cd99f4d440c615a41437cc519e5108acf71de687f437e96de1cbce05a9",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-19-000043",
+    "document": "a8-kitem1x01ppaii.htm",
+    "form": "8-K",
+    "filing_date": "2019-12-27",
+    "sha256": "5748994d9a1f5d469d0fc9fa1ead425056de4fb5f70c01d06a68bc6d939fa1b4",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000003",
+    "document": "bloom_8-kxmsa2x12x20.htm",
+    "form": "8-K",
+    "filing_date": "2020-02-12",
+    "sha256": "427189cdd827be1ae259b7671ba22308ccd47601da4cd54007d4a4fe768d7760",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "4.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000009",
+    "document": "a8-kxq42019earningsannounc.htm",
+    "form": "8-K",
+    "filing_date": "2020-03-16",
+    "sha256": "e60dec05116ca6b5a23387be2d4e5b11b6d5f4bdb3d3f612a1e7b998bddd0a98",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000013",
+    "document": "a2019q410kbloom.htm",
+    "form": "10-K",
+    "filing_date": "2020-03-31",
+    "sha256": "8bb3639a34b56c235e640c9c7b9c6e361ba07b5567b708a7ddb36736d5c2c24b",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000020",
+    "document": "a8-kcfoannouncement502.htm",
+    "form": "8-K",
+    "filing_date": "2020-04-02",
+    "sha256": "4ea9f804036aecfdd03c01319014049ca1e54761639525355799ad2670c092c6",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000022",
+    "document": "a8krefinancing4-2x2020.htm",
+    "form": "8-K",
+    "filing_date": "2020-04-02",
+    "sha256": "8f6086bfd2393b528dca73780a0c2d563ee1d4d03615696e425d9e389ebcd432",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000026",
+    "document": "a8k_2020proxystatement2545.htm",
+    "form": "8-K",
+    "filing_date": "2020-04-09",
+    "sha256": "cc6340687ac9f4da00d8245ae78cc9116f7179d62f3cf1a5cb8105c6452988bf",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000036",
+    "document": "a8-kxq12020earningsannounc.htm",
+    "form": "8-K",
+    "filing_date": "2020-05-11",
+    "sha256": "2109614270678597cdac84b20994b907ea45859ba13f072a8b5cbc27af73d530",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000037",
+    "document": "a2020q110qbloomd47.htm",
+    "form": "10-Q",
+    "filing_date": "2020-05-11",
+    "sha256": "bd93331bc5bbb2405ff10ba55921b5230c74c6c84696ff40093a081944333468",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000039",
+    "document": "be20208-kannualmeeting.htm",
+    "form": "8-K",
+    "filing_date": "2020-05-14",
+    "sha256": "b84f88af387b7fd2fe8d5ea7a28fed0295485ce52bce6510a193dca53b7c6d5d",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000045",
+    "document": "be8-krejune2020special.htm",
+    "form": "8-K",
+    "filing_date": "2020-06-18",
+    "sha256": "c84d022965bec8692b62cd7ef482bdb63a3b1e7b48b2defbbf611de72f4183ff",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0000905148-20-000764",
+    "document": "efc20-528_8k.htm",
+    "form": "8-K",
+    "filing_date": "2020-07-06",
+    "sha256": "dbf5b4e1e05895934558f0b7d683cb1bf7321a3b3b2f6c87802eab65e5ced434",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000051",
+    "document": "be8-kpressreleasedated.htm",
+    "form": "8-K",
+    "filing_date": "2020-07-09",
+    "sha256": "1ce51c525c35423dfaa3220c182eff8f690db761aea8b40ffc8cdc3de18238eb",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000053",
+    "document": "beq22020earnings8-k.htm",
+    "form": "8-K",
+    "filing_date": "2020-07-28",
+    "sha256": "9482d06afc0b8e577a9c6f2ba7c953d23ce06df8d0aa067b3cbec7c4d1f91c2a",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000057",
+    "document": "be-20200630.htm",
+    "form": "10-Q",
+    "filing_date": "2020-08-04",
+    "sha256": "46e8a3581ccd0e0892b16a5bb07aa131c161f1cca7bcfe4b85419ce306144944",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-20-216305",
+    "document": "d74238d8k.htm",
+    "form": "8-K",
+    "filing_date": "2020-08-11",
+    "sha256": "e85e540e7f26d3d668dae08c06b4eca078554b6bc2963f4a655c846c546c7f37",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03",
+      "3.02",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000065",
+    "document": "be-20200903.htm",
+    "form": "8-K",
+    "filing_date": "2020-09-04",
+    "sha256": "f9a3c69ce737c684456d0c5ba97f074a3e6dae3c547c602c67d95437dc61f37e",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "4.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000071",
+    "document": "be-20201008.htm",
+    "form": "8-K",
+    "filing_date": "2020-10-08",
+    "sha256": "5f71fb7aa88245b6c446cfb16c509644c9ea68cd163fddc04f85f23e06e8e57e",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000074",
+    "document": "be-20201029.htm",
+    "form": "8-K",
+    "filing_date": "2020-10-29",
+    "sha256": "17c16aa03a91a189aa18e32e1e84c529f2a2bb5e7a2d8906deafcb4069704f31",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000080",
+    "document": "be-20200930.htm",
+    "form": "10-Q",
+    "filing_date": "2020-11-06",
+    "sha256": "a6936e9ede010da3022f2a96a8583badd76a52188072c00c451b703c94b70ad5",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000083",
+    "document": "be-20201105.htm",
+    "form": "8-K",
+    "filing_date": "2020-11-12",
+    "sha256": "3cf4c7fb5501bf28b00ead83e35553ea1d67614079ac26970ce069682e2c5dab",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-20-000093",
+    "document": "be-20201216.htm",
+    "form": "8-K",
+    "filing_date": "2020-12-16",
+    "sha256": "db557e60724ff8cea07f6751dd7976d0c4695456519efb72e3ec4121cce827f7",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000003",
+    "document": "be-20210105.htm",
+    "form": "8-K",
+    "filing_date": "2021-01-05",
+    "sha256": "4d742bc360d67581ed070cd15c8f6981c166428bab4717791a59aad02284ad25",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000010",
+    "document": "be-20210210.htm",
+    "form": "8-K",
+    "filing_date": "2021-02-10",
+    "sha256": "5468b26e046361e97a6d49180c4a22b66a5f1c986a2effaa2e0b883d08c8ffa5",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-21-051189",
+    "document": "d24355d8k.htm",
+    "form": "8-K",
+    "filing_date": "2021-02-23",
+    "sha256": "9e98d4189a582dc6b7e3f7fc854b441ca757b34e253dc4ba8a2716b5d3d235a6",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000017",
+    "document": "be-20201231.htm",
+    "form": "10-K",
+    "filing_date": "2021-02-26",
+    "sha256": "4e387e1cafe0d42e931f776f71f7d9559bdec4a290f58212588a64e1585dda6f",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000023",
+    "document": "be-20210302.htm",
+    "form": "8-K",
+    "filing_date": "2021-03-05",
+    "sha256": "af28d69e2dd29329a56019cf89e28d83863cfe879833ba61d3b6f8eb8b674da9",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000041",
+    "document": "be-20210505.htm",
+    "form": "8-K",
+    "filing_date": "2021-05-05",
+    "sha256": "9fb4c523fccef02064d709dfe494ad5c521126dea72dcaf000d62f4ec1f73187",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000046",
+    "document": "be-20210331.htm",
+    "form": "10-Q",
+    "filing_date": "2021-05-06",
+    "sha256": "6fc70abe5408e4bf2df47478f8828de0c8b7a0d82079828f940de51cd32e16f1",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000057",
+    "document": "be-20210512.htm",
+    "form": "8-K",
+    "filing_date": "2021-05-14",
+    "sha256": "fe1b2cb898305b801a4c6cf436e59ab9fd9f5b88d50bc957791365b4ccd477b8",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000079",
+    "document": "be-20210512.htm",
+    "form": "8-K",
+    "filing_date": "2021-05-17",
+    "sha256": "f2b2db480db91049304faa285e08f5e046ff679e1ac8a89e1ace81642e58e637",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.07",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000119",
+    "document": "be-20210625.htm",
+    "form": "8-K",
+    "filing_date": "2021-06-30",
+    "sha256": "b25260df0d4a004dd6c6bff5446bb00276f1780a39acc3c759a08179d6e8b7a5",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000130",
+    "document": "be-20210804.htm",
+    "form": "8-K",
+    "filing_date": "2021-08-04",
+    "sha256": "ef57655d869b52e090c95a0faab15d2bf4ff59ba57bc2a70bce99ed408f36104",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-21-238732",
+    "document": "d160301d8k.htm",
+    "form": "8-K",
+    "filing_date": "2021-08-06",
+    "sha256": "257286831571a15a130171008263f6016abed771b5e3cbfdda9e31500f6477e7",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000135",
+    "document": "be-20210630.htm",
+    "form": "10-Q",
+    "filing_date": "2021-08-06",
+    "sha256": "1912090f00ceac7ec2ab0fb59d235ca68af93af112c91a57279e5b6aae96d152",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-21-306073",
+    "document": "d164689d8k.htm",
+    "form": "8-K",
+    "filing_date": "2021-10-25",
+    "sha256": "0c7fe8f30c3d51478d0771a2f95944bafb4561e686cc7e90f7de80593317adce",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "3.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000167",
+    "document": "be-20211104.htm",
+    "form": "8-K",
+    "filing_date": "2021-11-04",
+    "sha256": "26444405d0a3111168bd7430552d681c8dbd5f3d96defa88c9a3bd9cc10a7128",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-21-000172",
+    "document": "be-20210930.htm",
+    "form": "10-Q",
+    "filing_date": "2021-11-05",
+    "sha256": "470afeeee40c15972c9408e1e50f397f6d7c043dac14588a6c1a96d6cddb82a8",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-21-369821",
+    "document": "d273303d8k.htm",
+    "form": "8-K",
+    "filing_date": "2021-12-30",
+    "sha256": "d2b874f80831ac0ff99e76b0dbcb2517ee336d72c9f0b739d85bd07e149f1482",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "5.03",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-22-000015",
+    "document": "be-20220207.htm",
+    "form": "8-K",
+    "filing_date": "2022-02-10",
+    "sha256": "cb64fed42a41319e32fdb98ccf6ee9a92ea3dfced7e6bf00fe0030e9d6bee4c0",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-22-000034",
+    "document": "be-20211231.htm",
+    "form": "10-K",
+    "filing_date": "2022-02-25",
+    "sha256": "a8ec1144d35556a22d55f2fa43b88532f684c33e597f4d2f9d7f39f35ecb4d32",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-22-000056",
+    "document": "be-20220505.htm",
+    "form": "8-K",
+    "filing_date": "2022-05-05",
+    "sha256": "aab53b2e07f23e883fdff931411d7c2f8e546b17bc30f6f6eec1381cd485fae6",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-22-000059",
+    "document": "be-20220331.htm",
+    "form": "10-Q",
+    "filing_date": "2022-05-06",
+    "sha256": "98677f7921200d355e342872041a7d86e0127394c81090d0cf2d3333b27eb6c3",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-22-152044",
+    "document": "d326469d8k.htm",
+    "form": "8-K",
+    "filing_date": "2022-05-16",
+    "sha256": "91fbed4c8aaf9abec32c8f94562743a5a60c177a38b41933e37585d6911a92fe",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "5.07",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-22-159844",
+    "document": "d278706d8k.htm",
+    "form": "8-K",
+    "filing_date": "2022-05-25",
+    "sha256": "4de017621e17160578650256f060440751a6b8b37aca083b3ed3b5e328f22210",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-22-000067",
+    "document": "be-20220809.htm",
+    "form": "8-K",
+    "filing_date": "2022-08-09",
+    "sha256": "1082599c1eb86d104919d774678d334971c16728f416cb48f1c509a9739bf668",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001664703-22-000068",
+    "document": "be-20220630.htm",
+    "form": "10-Q",
+    "filing_date": "2022-08-09",
+    "sha256": "28be586ed300a1e794e8250c03d767a8ad5b7fc22fdc8113cec5f6aee7b7c1dd",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-22-220667",
+    "document": "d394129d8k.htm",
+    "form": "8-K",
+    "filing_date": "2022-08-15",
+    "sha256": "0eb8f72f6c28c17b4e918f2a5849bdb0f6222043fa8003907c7d7907258630b1",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-22-221752",
+    "document": "d393348d8k.htm",
+    "form": "8-K",
+    "filing_date": "2022-08-16",
+    "sha256": "8260e3feb88c261c63402daf0ffd29800e8f511eee188264ff1d875c2c478439",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-22-225262",
+    "document": "d278617d8k.htm",
+    "form": "8-K",
+    "filing_date": "2022-08-19",
+    "sha256": "c47779817051ce47c9fb5887683d0d6cb1ccc00e6ef3b41deeee5ec796f0fe6f",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-22-028185",
+    "document": "be-20221103.htm",
+    "form": "8-K",
+    "filing_date": "2022-11-03",
+    "sha256": "8f47c47ec1a39e0631ce8eb3d00fb4a512fa9f8d598c141b284d195d6a16649d",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-22-028193",
+    "document": "be-20220930.htm",
+    "form": "10-Q",
+    "filing_date": "2022-11-03",
+    "sha256": "6f76e32e9e22b6e22af4d7d0f19a7e32ed0cc63e7de4189312dd63e6cf1cbd1d",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-23-002960",
+    "document": "be-20230209.htm",
+    "form": "8-K",
+    "filing_date": "2023-02-09",
+    "sha256": "1f651684c3cde985e7ea61f5775a3f0b7c370f11781a8b41910597d32bef2ee0",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-041456",
+    "document": "d455669d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-02-17",
+    "sha256": "eb9801671d5806a78cc4b95473c25de582c75816e443ebd76710f5122ddb5a33",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-23-004301",
+    "document": "be-20221231.htm",
+    "form": "10-K",
+    "filing_date": "2023-02-21",
+    "sha256": "379c52938be1125df84446dcb282a1fe608ff3552b7bffae571799f2547d4539",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-077383",
+    "document": "d464373d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-03-23",
+    "sha256": "3e4952af4fc045f34644ca032d48644df09844d590fce3179f35b77ecbe1599d",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "3.02",
+      "5.03",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-105103",
+    "document": "d501277d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-04-18",
+    "sha256": "c60cbedd60c971bfda2a1ed9f839fda65a2c4aac0cee2cb2590273a77f29c0b5",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-23-016807",
+    "document": "be-20230509.htm",
+    "form": "8-K",
+    "filing_date": "2023-05-09",
+    "sha256": "d385b443cc7c0da538b605efbe147207090de8c2a5c7a506fccd1b98673c6699",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-23-016818",
+    "document": "be-20230331.htm",
+    "form": "10-Q",
+    "filing_date": "2023-05-09",
+    "sha256": "b5f3b1e8a6ed86a4ca4e4fe1e1e9ee54d3c6eddb7afd9ec32afc25d84da5a77b",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-141384",
+    "document": "d442384d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-05-11",
+    "sha256": "eae0f8f67b75e35edb58340c79131b7597882aa9219a4ddc014ca6dbda102404",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-146110",
+    "document": "d455741d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-05-16",
+    "sha256": "fa5e711e3846b6472e35b8b201118893a2b7c90212c791e9f5f337f10c672cbd",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03",
+      "3.02",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-149286",
+    "document": "d478872d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-05-19",
+    "sha256": "0589f8ae579ae8b7a04711174ad55b4b29d01ff441c101311118b0cfa9c0f609",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.04"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-151800",
+    "document": "d506890d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-05-23",
+    "sha256": "4bbb72c39a0f868442ab8d66b78159e850bebe94252e74f6a6d0f0a2404dadbb",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-163979",
+    "document": "d434944d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-06-09",
+    "sha256": "f0a7b8787b95a5d53bf327ef98ca95bd9945d0e07e1e96ab556e86617420d612",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.02",
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-170208",
+    "document": "d500549d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-06-20",
+    "sha256": "797ae9344d7b330cf697f97b664a8e2814f9097a8e9e0cdac883b0c4f2254434",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-23-027206",
+    "document": "be-20230803.htm",
+    "form": "8-K",
+    "filing_date": "2023-08-03",
+    "sha256": "ac64ed6076df111baff14c51a57d5a0f99fdabe3a0fef0419759a62e6a13b670",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-23-027213",
+    "document": "be-20230630.htm",
+    "form": "10-Q",
+    "filing_date": "2023-08-03",
+    "sha256": "0dfec29814c11e64e851cfdd70b6386c508dc358a1b4b2206d6fa215bea7980b",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-210728",
+    "document": "d496260d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-08-11",
+    "sha256": "824b9b408e23f5c0e1aceff1b6aea01d4d49c7a462555cf9b73816164862b5a2",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-222633",
+    "document": "d546335d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-08-28",
+    "sha256": "1609f8c8d399762ff9ba7df8ea38ccb4e3827f80926e5db754d378cea1900a1f",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-23-247403",
+    "document": "d416911d8k.htm",
+    "form": "8-K",
+    "filing_date": "2023-09-29",
+    "sha256": "5efdb88275de21fef0305b27493271f8894477ea37bf2a9fd5795096b2cea245",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-23-037826",
+    "document": "be-20231108.htm",
+    "form": "8-K",
+    "filing_date": "2023-11-08",
+    "sha256": "838a07257ba1913fd89fcda1dbcd7a88346ab73ac81ffd3febacb9f3daef746e",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-23-037836",
+    "document": "be-20230930.htm",
+    "form": "10-Q",
+    "filing_date": "2023-11-08",
+    "sha256": "c0bda9245b820fe0eb2bf1667900959e0572540fb8eb2740a8b9bcd88adb7176",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-23-042553",
+    "document": "be-20231221.htm",
+    "form": "8-K",
+    "filing_date": "2023-12-22",
+    "sha256": "8d970af7f5d8987ab08f6385c1478817e2bbffd02e2422d09c4c0519609eceb0",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-000894",
+    "document": "be-20240105.htm",
+    "form": "8-K",
+    "filing_date": "2024-01-09",
+    "sha256": "fdc61d2d6a5fca7132146971476cf4d6ab761f8ce4351618ea17e7d0fe5cb2c8",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-005031",
+    "document": "be-20240215.htm",
+    "form": "8-K",
+    "filing_date": "2024-02-15",
+    "sha256": "8015c76e46602d588791d04da0d15e60c8ee1d2427f0074c0d35f8af6a6ef901",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-005035",
+    "document": "be-20231231.htm",
+    "form": "10-K",
+    "filing_date": "2024-02-15",
+    "sha256": "1b731f3adc9f273272866338aa08fc34e9ff5f1bcfb2f1995843191797b6fb67",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-016501",
+    "document": "be-20240415.htm",
+    "form": "8-K",
+    "filing_date": "2024-04-17",
+    "sha256": "a93fc6a4e146aa2e8acba2bfa849adb6ccb4bd185d423d1e296571b28603fcfc",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-022195",
+    "document": "be-20240509.htm",
+    "form": "8-K",
+    "filing_date": "2024-05-09",
+    "sha256": "fbacb670aa0576a93070781aeb8784e68f1e8fa3b18bac87d346d17d1e3bab86",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-022309",
+    "document": "be-20240331.htm",
+    "form": "10-Q",
+    "filing_date": "2024-05-09",
+    "sha256": "0f301668a3a14a9e8d60add20c6018487e9208b84aec5983790b1872fe0958b3",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-022613",
+    "document": "be-20240507.htm",
+    "form": "8-K",
+    "filing_date": "2024-05-10",
+    "sha256": "a04e1519dfb05c8b944c26352c22e428dbcd5a459b65478e38ec7a5c1ed1f016",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-024744",
+    "document": "be-20240522.htm",
+    "form": "8-K",
+    "filing_date": "2024-05-22",
+    "sha256": "eab1799216acddb6d9d475ecd1b5dba636ebb5347789fc0b4fbb2392926e068c",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-025635",
+    "document": "be-20240523.htm",
+    "form": "8-K",
+    "filing_date": "2024-05-29",
+    "sha256": "9f339ac2f0d1a2bc087d3a39afc6ce5ca9a067a755499e6689afb81aee67b86a",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03",
+      "3.02",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-027812",
+    "document": "be-20240610.htm",
+    "form": "8-K",
+    "filing_date": "2024-06-12",
+    "sha256": "57d327cc1f8cc5e4246853239fb9820b2984f5884dd40e10e222762c2045da63",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-033001",
+    "document": "be-20240724.htm",
+    "form": "8-K",
+    "filing_date": "2024-07-25",
+    "sha256": "7ac8fa87aa0cbb300e56a411d51bb527ef782bc1e7f5681feb5a068010ccd99a",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-036108",
+    "document": "be-20240808.htm",
+    "form": "8-K",
+    "filing_date": "2024-08-08",
+    "sha256": "eb23641ee2b288f6ea3c29ea1d59988f2f5ce20c4f8ad3db419daa8f749fb271",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-036219",
+    "document": "be-20240630.htm",
+    "form": "10-Q",
+    "filing_date": "2024-08-08",
+    "sha256": "8cbfca45a7d26041cbc0f6ec3931d64301ae38b451cddd0b363485aea8d5b4c7",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-038968",
+    "document": "be-20240829.htm",
+    "form": "8-K",
+    "filing_date": "2024-08-30",
+    "sha256": "6f012293f40539927f5ce851c210f73f29c3a30ea909badd65a06cae3a44ea43",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-046303",
+    "document": "be-20241107.htm",
+    "form": "8-K",
+    "filing_date": "2024-11-07",
+    "sha256": "170aa3d62d75eba4aec4319b92a50f00dd56376104f063c55fc5c297cf133b27",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-046411",
+    "document": "be-20240930.htm",
+    "form": "10-Q",
+    "filing_date": "2024-11-07",
+    "sha256": "3c64f847fdc7fa587df2145bac155dd6ab4215c814a181d8f7e4a7cefde8195c",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-24-052234",
+    "document": "be-20241216.htm",
+    "form": "8-K",
+    "filing_date": "2024-12-20",
+    "sha256": "d5e89c942a4d277857474eceb7be03a7151f656df1e53e5cffb0ac1e3c15be8f",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-008626",
+    "document": "be-20250226.htm",
+    "form": "8-K",
+    "filing_date": "2025-02-27",
+    "sha256": "33e883395e2a29d3c0c61e829c8cdf4d26242b4bab38c8bb26de6ae96a563dbe",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-008747",
+    "document": "be-20241231.htm",
+    "form": "10-K",
+    "filing_date": "2025-02-27",
+    "sha256": "33569f0cee16a0e3e7151b9956d625c8de0784cd0904720f9f9e487cf4fbe8f6",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-021092",
+    "document": "be-20250430.htm",
+    "form": "8-K",
+    "filing_date": "2025-04-30",
+    "sha256": "f17a3f49b96e3845657dbdc623e04bb0069d526382e1841e43df7940bcbc72da",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-021160",
+    "document": "be-20250331.htm",
+    "form": "10-Q",
+    "filing_date": "2025-04-30",
+    "sha256": "4f3b8ee38c5ffe5c3f329c3f258ec8cc318782067af99a61964c655a80519ec3",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-025162",
+    "document": "be-20250507.htm",
+    "form": "8-K",
+    "filing_date": "2025-05-13",
+    "sha256": "48b86655193397b0e4d27533919c00a3f42fd130c424f28d3591673c08c938bd",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03",
+      "3.02",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-026358",
+    "document": "be-20250514.htm",
+    "form": "8-K",
+    "filing_date": "2025-05-19",
+    "sha256": "a44833cd56e9370ed63f6076bb34c92445ca9d58720d22ce8158143c79aa8f0e",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.07"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-036998",
+    "document": "be-20250731.htm",
+    "form": "8-K",
+    "filing_date": "2025-07-31",
+    "sha256": "5506b24a1fba3156f0157b6beb237d7173b588f4d2837ca629ea2cea69574570",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-037074",
+    "document": "be-20250630.htm",
+    "form": "10-Q",
+    "filing_date": "2025-07-31",
+    "sha256": "76cea2fae567ef0bfdc803c92a43a6374b78949996db8d35fe85a994a1f21b6f",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001104659-25-074738",
+    "document": "tm2522712d1_8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-08-06",
+    "sha256": "a63b3fd406cb3b158707c3de72832af4c1dd87b377023a6783c2a368e74ac0ed",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-046745",
+    "document": "be-20251028.htm",
+    "form": "8-K",
+    "filing_date": "2025-10-28",
+    "sha256": "55a0b476c67510fe6c0a5d0e176404150142ac3fca8e0bdd28247f38138c1dbc",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-046844",
+    "document": "be-20250930.htm",
+    "form": "10-Q",
+    "filing_date": "2025-10-28",
+    "sha256": "b1e2843238deaec551fd0e167d723761c1e8c2301ac6897d3e01daafe399a209",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-25-257353",
+    "document": "d80130d8k.htm",
+    "form": "8-K",
+    "filing_date": "2025-10-30",
+    "sha256": "778107b4d03e7d7bd6891f800b7da379f27a84ca55df6a97590981f8c9ef51a9",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-047228",
+    "document": "be-20251028.htm",
+    "form": "8-K",
+    "filing_date": "2025-10-30",
+    "sha256": "652c7fe5d2e4171b3419d27f0f955315245a480cb307806cd28f1774464ff387",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "3.02"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-049016",
+    "document": "be-20251030.htm",
+    "form": "8-K",
+    "filing_date": "2025-11-04",
+    "sha256": "05d4ead58c1c4ab0182a4d994b60eee43878b953af404619c775881f244a194e",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03",
+      "3.02",
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-25-058618",
+    "document": "be-20251219.htm",
+    "form": "8-K",
+    "filing_date": "2025-12-23",
+    "sha256": "b07918fb9f1a1eb90a1c3204701accaa643ed782bf883ae15b153c417def4ab8",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "2.03",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-005798",
+    "document": "be-20260205.htm",
+    "form": "8-K",
+    "filing_date": "2026-02-05",
+    "sha256": "c3846a010e6c978d07aa65ab05c61131c58c4c9c1e35d164e27e388a163ee9bb",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-006516",
+    "document": "be-20251231.htm",
+    "form": "10-K",
+    "filing_date": "2026-02-09",
+    "sha256": "d12214617336aab646080f0a3578084ae0165cc20e5e5624727579f2e395aaf8",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-26-126402",
+    "document": "d104322d8k.htm",
+    "form": "8-K",
+    "filing_date": "2026-03-26",
+    "sha256": "7a74669c50f37a2f47a9954f3027e18996c8cf9fcffc06151c183dbec7fce499",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-024896",
+    "document": "be-20260413.htm",
+    "form": "8-K",
+    "filing_date": "2026-04-13",
+    "sha256": "0ca18f43fe99071291cf74ef7ffbbbe6815187d5f98b7224e8bc2287609c7f3d",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "1.01",
+      "3.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-26-179381",
+    "document": "d133915d8k.htm",
+    "form": "8-K",
+    "filing_date": "2026-04-27",
+    "sha256": "e76da23896e552c40ffa29890e69df561da01179d0027091b2447fa2b47a99cd",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-027913",
+    "document": "be-20260428.htm",
+    "form": "8-K",
+    "filing_date": "2026-04-28",
+    "sha256": "51c211ec0e662ddc9cd2e04a98f45ab7d2228fa1469c477af4656f538a57826a",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-028021",
+    "document": "be-20260331.htm",
+    "form": "10-Q",
+    "filing_date": "2026-04-29",
+    "sha256": "1ce884d92ebb3ad4884535c041a081d3ce0a97f0c0ae5e3e1f8c39f33c0aab69",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-038451",
+    "document": "be-20260521.htm",
+    "form": "8-K",
+    "filing_date": "2026-05-27",
+    "sha256": "562de830954e3aa2ac42edef5b26ed16a166dd461cbe966eeb33ba61e60c9671",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.03",
+      "5.07",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001193125-26-274388",
+    "document": "d100413d8k.htm",
+    "form": "8-K",
+    "filing_date": "2026-06-17",
+    "sha256": "3667d317285bab674db0010ac2239804f894b50d33fa42fa7b7e4619cc7b9933",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-047734",
+    "document": "be-20260709.htm",
+    "form": "8-K",
+    "filing_date": "2026-07-09",
+    "sha256": "192d0224b8ce166a0c4fa3ffa565055700e6daf09efe29767ccac74ede06cc82",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "7.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-050150",
+    "document": "be-20260728.htm",
+    "form": "8-K",
+    "filing_date": "2026-07-28",
+    "sha256": "1f20b5c3ec7145ad6d80d8495809df128654a00a15aaaa682ca94d7c4c79b01b",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-050247",
+    "document": "be-20260630.htm",
+    "form": "10-Q",
+    "filing_date": "2026-07-28",
+    "sha256": "e169504ab70f0c9a72fe52f50611584267b5fb67fdd33ffb8e76013dc3145b14",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-066890",
+    "document": "be-20261022.htm",
+    "form": "8-K",
+    "filing_date": "2026-10-22",
+    "sha256": "b6153f40068ddac5f38ecbc23fd1368240f0f3af5b5c9022a034ccd87fa5a6fe",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001664703",
+    "accession": "0001628280-26-066931",
+    "document": "be-20260930.htm",
+    "form": "10-Q",
+    "filing_date": "2026-10-22",
+    "sha256": "2335dc4cb01687cf12928224a4edc6fd6deefa0ea826ed5bd195bcfa3902485a",
+    "issuer": "Bloom Energy",
+    "split": "existing",
+    "declared_items": []
+  }
+]

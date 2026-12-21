@@ -1,0 +1,72 @@
+---
+name: lint-and-test
+
+on:
+  # deploy-production calls this for each release tag before deploying it.
+  workflow_call:
+    inputs:
+      ref:
+        description: Git ref to check out and test
+        required: true
+        type: string
+  pull_request:
+    # Title, description and base edits do not trigger a run. GitHub shows only the
+    # newest run for a commit, so a skipped edit run would hide that commit's result.
+    types: [opened, reopened, synchronize, ready_for_review, converted_to_draft]
+
+# A newer push or a return to draft cancels the PR's obsolete run.
+concurrency:
+  group: >-
+    ${{ github.workflow }}-${{ github.event.pull_request.number &&
+      format('pr-{0}', github.event.pull_request.number) || format('run-{0}', github.run_id) }}
+  cancel-in-progress: true
+
+jobs:
+  lint-and-test:
+    # Static, so a deferred run reads "lint-and-test (3.12) skipped" in the PR.
+    # GitHub counts a skipped check as passing if it is ever made required.
+    name: lint-and-test (3.12)
+    if: >-
+      ${{ !github.event.pull_request.draft && !startsWith(github.event.pull_request.title, 'Draft:') }}
+    runs-on: ubuntu-latest
+    env:
+      # Keep Just's uv run commands on the locked CPU environment installed below.
+      UV_NO_SYNC: "1"
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v6
+      with:
+        # Empty for pull requests, which check out their merge commit.
+        ref: ${{ inputs.ref }}
+    - name: Install uv and Python
+      uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9
+      with:
+        enable-cache: true
+        python-version: "3.12"
+        version: "0.12.5"
+    - name: Install just
+      uses: taiki-e/install-action@v2
+      with:
+        tool: just
+    - name: Install locked dependencies
+      run: uv sync --locked --all-groups --extra ci-cpu
+    - name: Install test locale
+      run: sudo locale-gen en_GB.UTF-8
+    - name: Quality checks
+      run: just quality
+    - name: Run full suite with two workers
+      id: tests
+      env:
+        TEST_OUTPUT_DIR: ${{ runner.temp }}/pytest-results
+      run: just test 2
+    - name: Upload test reports
+      if: ${{ !cancelled() && steps.tests.outcome != 'skipped' }}
+      uses: actions/upload-artifact@v7
+      with:
+        name: pytest-3.12
+        path: |
+          ${{ runner.temp }}/pytest-results/*.log
+          ${{ runner.temp }}/pytest-results/*.xml
+          ${{ runner.temp }}/pytest-results/*.json
+        if-no-files-found: error
+        retention-days: 7

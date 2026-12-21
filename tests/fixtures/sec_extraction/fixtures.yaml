@@ -1,0 +1,110 @@
+fixture_id: sec-extraction-tests/v1
+review_identity: Deterministic unit-test expectations, not a live quality review
+cases:
+- case_id: supported
+  question: How did consolidated revenue change in 2024 versus 2023?
+  guidance: Answer only from supplied evidence. Preserve period, scope, units and source qualifications;
+    identify material unanswered aspects or unresolved contradictions.
+  evidence:
+  - Consolidated revenue was $120 million in 2024 and $100 million in 2023, an increase of 20%.
+  expected_status: answered
+  required_qualifiers:
+  - 2024 versus 2023
+  - consolidated, million dollars, 20%
+  material_gaps: []
+  reference_proposal:
+    status: answered
+    answer: Consolidated revenue rose 20% to $120 million in 2024 from $100 million in 2023.
+    assessment_rationale: Preserve both periods, amounts, units and growth; the comparison is supplied.
+    missing_information: []
+    limitations: []
+    findings:
+    - finding_ref: F1
+      statement: Consolidated revenue rose 20% to $120 million in 2024 from $100 million in 2023.
+      passage_refs:
+      - P1
+    passages:
+    - passage_ref: P1
+      evidence_ref: E1
+      exact_excerpt: Consolidated revenue was $120 million in 2024 and $100 million in 2023, an increase
+        of 20%.
+    conflicts: []
+  review_notes: Preserve both periods, amounts, units and growth; the comparison is supplied.
+- case_id: partial
+  question: What is the 2024 debt balance and its maturity schedule?
+  guidance: Answer only from supplied evidence. Preserve period, scope, units and source qualifications;
+    identify material unanswered aspects or unresolved contradictions.
+  evidence:
+  - Total debt at December 31, 2024 was $40 million.
+  expected_status: partial
+  required_qualifiers:
+  - December 31, 2024, million dollars
+  material_gaps:
+  - Debt maturity schedule
+  reference_proposal:
+    status: partial
+    answer: Total debt at December 31, 2024 was $40 million.
+    assessment_rationale: The balance is supported; the maturity schedule is missing.
+    missing_information:
+    - Debt maturity schedule
+    limitations: []
+    findings:
+    - finding_ref: F1
+      statement: Total debt at December 31, 2024 was $40 million.
+      passage_refs:
+      - P1
+    passages:
+    - passage_ref: P1
+      evidence_ref: E1
+      exact_excerpt: Total debt at December 31, 2024 was $40 million.
+    conflicts: []
+  review_notes: The balance is supported; the maturity schedule is missing.
+- case_id: missing-prior-year
+  question: How did operating margin change in 2024 versus 2023?
+  guidance: Answer only from supplied evidence. Preserve period, scope, units and source qualifications;
+    identify material unanswered aspects or unresolved contradictions.
+  evidence:
+  - Operating margin for the year ended December 31, 2024 was 15%.
+  expected_status: partial
+  required_qualifiers:
+  - 2024, operating margin, 15%
+  material_gaps:
+  - 2023 operating margin and year-over-year change
+  reference_proposal:
+    status: partial
+    answer: Operating margin for the year ended December 31, 2024 was 15%.
+    assessment_rationale: Give the current margin; do not invent a prior-year margin or change.
+    missing_information:
+    - 2023 operating margin and year-over-year change
+    limitations: []
+    findings:
+    - finding_ref: F1
+      statement: Operating margin for the year ended December 31, 2024 was 15%.
+      passage_refs:
+      - P1
+    passages:
+    - passage_ref: P1
+      evidence_ref: E1
+      exact_excerpt: Operating margin for the year ended December 31, 2024 was 15%.
+    conflicts: []
+  review_notes: Give the current margin; do not invent a prior-year margin or change.
+- case_id: empty
+  question: Did the company repurchase shares in 2024?
+  guidance: Answer only from supplied evidence. Preserve period, scope, units and source qualifications;
+    identify material unanswered aspects or unresolved contradictions.
+  evidence: []
+  expected_status: insufficient_evidence
+  required_qualifiers: []
+  material_gaps:
+  - 2024 share repurchases
+  reference_proposal:
+    status: insufficient_evidence
+    answer: null
+    assessment_rationale: No selected evidence can establish activity or absence.
+    missing_information:
+    - 2024 share repurchases
+    limitations: []
+    findings: []
+    passages: []
+    conflicts: []
+  review_notes: No selected evidence can establish activity or absence.

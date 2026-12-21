@@ -1,0 +1,60 @@
+{
+  "hooks": {
+    "SessionStart": [
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "command": "\"$CLAUDE_PROJECT_DIR/.agents/hooks/documentation_review.sh\"",
+            "statusMessage": "Recording documentation review",
+            "timeout": 10,
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "command": "\"$CLAUDE_PROJECT_DIR/.agents/hooks/documentation_review.sh\"",
+            "statusMessage": "Checking documentation before staging",
+            "timeout": 10,
+            "type": "command"
+          }
+        ],
+        "matcher": "Bash"
+      },
+      {
+        "hooks": [
+          {
+            "command": "\"$CLAUDE_PROJECT_DIR/.agents/hooks/secret_file_policy.sh\"",
+            "statusMessage": "Protecting secret files",
+            "timeout": 10,
+            "type": "command"
+          }
+        ],
+        "matcher": "Bash|Read|Edit|Write|NotebookEdit|Grep|Glob"
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "command": "\"$CLAUDE_PROJECT_DIR/.agents/hooks/documentation_review.sh\"",
+            "statusMessage": "Checking documentation coverage",
+            "timeout": 10,
+            "type": "command"
+          },
+          {
+            "command": "uv run python \"$CLAUDE_PROJECT_DIR/.agents/hooks/quality_gate.py\"",
+            "statusMessage": "Running quality checks",
+            "timeout": 180,
+            "type": "command"
+          }
+        ]
+      }
+    ]
+  }
+}

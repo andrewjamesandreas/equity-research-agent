@@ -1,0 +1,79 @@
+services:
+  db:
+    image: ${DB_IMAGE:-pgvector/pgvector:1.0.0-pg16}
+    restart: always
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: ${DB_NAME:-investment_db}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  litellm_db:
+    image: ${DB_IMAGE:-postgres:16.16}
+    restart: always
+    environment:
+      POSTGRES_USER: ${LITELLM_DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${LITELLM_DB_PASSWORD:-postgres}
+      POSTGRES_DB: ${LITELLM_DB_NAME:-litellm}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - litellm_db_data:/var/lib/postgresql/data
+
+  prometheus:
+    image: prom/prometheus:v3.17.0
+    restart: always
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    ports:
+      - "127.0.0.1:9090:9090"
+
+  storage:
+    image: rustfs/rustfs:1.0.7
+    restart: always
+    environment:
+      - RUSTFS_ROOT_USER=${STORAGE_KEY:-admin}
+      - RUSTFS_ROOT_PASSWORD=${STORAGE_SECRET:-password123}
+    ports:
+      - "127.0.0.1:9000:9000" # API
+      - "127.0.0.1:9001:9001" # Web Console
+    volumes:
+      - storage_data:/data
+
+  redis:
+    image: redis:7.4.12-alpine
+    restart: always
+    # Provider admission must survive restarts and must not be evicted early.
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "always", "--maxmemory-policy", "noeviction"]
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis_data:/data
+
+  litellm:
+    image: ghcr.io/berriai/litellm-database:main-v1.83.14-stable
+    restart: always
+    environment:
+      - LITELLM_MASTER_KEY=${LITELLM_MASTER_KEY:-TEST}
+      - DATABASE_URL=${LITELLM_DATABASE_URL}
+      - UI_USERNAME=${UI_USERNAME}
+      - UI_PASSWORD=${UI_PASSWORD}
+      - PROXY_ADMIN_ID=${UI_USERNAME}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    ports:
+      - "127.0.0.1:4000:4000"
+    volumes:
+      - ./litellm_config.yaml:/app/config.yaml
+    command: [ "--config", "/app/config.yaml", "--port", "4000" ]
+    depends_on:
+      - litellm_db
+
+volumes:
+  postgres_data:
+  storage_data:
+  redis_data:
+  litellm_db_data:

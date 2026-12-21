@@ -1,0 +1,1155 @@
+# Curated keyword wording for the full sec-core-v2 evaluation set.
+# Semantic queries, question IDs, filters, ordering and result limits are retained.
+# PostgreSQL plainto_tsquery requires all non-stopword terms in each keyword_query.
+set_id: sec-core
+version: v3
+questions:
+- question_id: q01-products-services-10k
+  category: business_and_economics
+  research_question: What are the company's principal products and services?
+  queries:
+  - question_id: q01-products-services-10k
+    query_id: q01-products-services-10k-query-01
+    query: Principal products and services sold by the company
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: smartphones personal computers
+- question_id: q01-annual-product-revenue-mix-10k
+  category: business_and_economics
+  research_question: How did annual revenue by product and service category compare with the prior year?
+  queries:
+  - question_id: q01-annual-product-revenue-mix-10k
+    query_id: q01-annual-product-revenue-mix-10k-query-01
+    query: Annual current and prior-year revenue by product and service category, with units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: net sales category
+- question_id: q01-distribution-channels-10k
+  category: business_and_economics
+  research_question: Through which channels does the company sell its products and services?
+  queries:
+  - question_id: q01-distribution-channels-10k
+    query_id: q01-distribution-channels-10k-query-01
+    query: Direct and indirect sales channels, retail, online, carriers, wholesalers and resellers
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: markets distribution
+- question_id: q01-distribution-share-10k
+  category: business_and_economics
+  research_question: What share of annual sales comes from each distribution channel?
+  queries:
+  - question_id: q01-distribution-share-10k
+    query_id: q01-distribution-share-10k-query-01
+    query: Direct versus indirect distribution percentage of annual net sales
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: direct indirect distribution
+- question_id: q01-geographic-segments-10k
+  category: business_and_economics
+  research_question: Which geographic markets are reportable segments, and how are they defined?
+  queries:
+  - question_id: q01-geographic-segments-10k
+    query_id: q01-geographic-segments-10k-query-01
+    query: Geographic reportable segments and basis of customer location or allocation
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: reportable segments geographic
+- question_id: q01-segment-performance-measure-10k
+  category: business_and_economics
+  research_question: Which measure does management use to assess segment performance?
+  queries:
+  - question_id: q01-segment-performance-measure-10k
+    query_id: q01-segment-performance-measure-10k-query-01
+    query: Segment profit or operating income measure reviewed by the chief operating decision maker
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: CODM operating income
+- question_id: q01-quarterly-product-revenue-mix-10q
+  category: business_and_economics
+  research_question: How did quarterly revenue by product and service category compare with the prior-year
+    quarter?
+  queries:
+  - question_id: q01-quarterly-product-revenue-mix-10q
+    query_id: q01-quarterly-product-revenue-mix-10q-query-01
+    query: Current and prior-year quarter revenue by product and service category, with units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: disaggregated net sales
+- question_id: q02-annual-product-revenue-drivers-10k
+  category: business_and_economics
+  research_question: What did management identify as the drivers of annual product and service revenue
+    changes?
+  queries:
+  - question_id: q02-annual-product-revenue-drivers-10k
+    query_id: q02-annual-product-revenue-drivers-10k-query-01
+    query: Annual product and service revenue changes and management's stated drivers
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: net sales increased
+- question_id: q02-annual-geographic-revenue-drivers-10k
+  category: business_and_economics
+  research_question: What drove annual revenue changes across geographic segments?
+  queries:
+  - question_id: q02-annual-geographic-revenue-drivers-10k
+    query_id: q02-annual-geographic-revenue-drivers-10k-query-01
+    query: Annual geographic segment sales changes, product mix and foreign exchange explanations
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: Americas net sales
+- question_id: q02-seasonality-10k
+  category: business_and_economics
+  research_question: What seasonal pattern does the company disclose for revenue?
+  queries:
+  - question_id: q02-seasonality-10k
+    query_id: q02-seasonality-10k-query-01
+    query: Seasonal net sales pattern, fiscal quarter concentration and holidays
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: seasonal holiday demand
+- question_id: q02-product-launch-timing-10k
+  category: business_and_economics
+  research_question: How do product introductions or channel inventory timing affect revenue?
+  queries:
+  - question_id: q02-product-launch-timing-10k
+    query_id: q02-product-launch-timing-10k-query-01
+    query: Product introductions, channel inventory changes and timing effects on net sales
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: product introductions inventory
+- question_id: q02-quarterly-product-revenue-drivers-10q
+  category: business_and_economics
+  research_question: What drove changes in product and service revenue in the latest quarter?
+  queries:
+  - question_id: q02-quarterly-product-revenue-drivers-10q
+    query_id: q02-quarterly-product-revenue-drivers-10q-query-01
+    query: Current-quarter product and service revenue changes and management explanations
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: net sales increased
+- question_id: q02-quarterly-geographic-revenue-drivers-10q
+  category: business_and_economics
+  research_question: What drove geographic segment revenue changes in the latest quarter?
+  queries:
+  - question_id: q02-quarterly-geographic-revenue-drivers-10q
+    query_id: q02-quarterly-geographic-revenue-drivers-10q-query-01
+    query: Latest-quarter geographic segment revenue drivers, including foreign exchange effects
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: Americas net sales
+- question_id: q03-annual-segment-revenue-10k
+  category: business_and_economics
+  research_question: How did annual revenue by reportable segment compare with the prior year?
+  queries:
+  - question_id: q03-annual-segment-revenue-10k
+    query_id: q03-annual-segment-revenue-10k-query-01
+    query: Annual reportable segment net sales, current and prior years with units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: net sales reportable segment
+- question_id: q03-annual-segment-operating-income-10k
+  category: business_and_economics
+  research_question: What was annual operating income for each reportable segment?
+  queries:
+  - question_id: q03-annual-segment-operating-income-10k
+    query_id: q03-annual-segment-operating-income-10k-query-01
+    query: Annual segment operating income by reportable segment, fiscal year and units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: operating income
+- question_id: q03-quarterly-segment-revenue-10q
+  category: business_and_economics
+  research_question: What was revenue for each reportable segment in the latest quarter?
+  queries:
+  - question_id: q03-quarterly-segment-revenue-10q
+    query_id: q03-quarterly-segment-revenue-10q-query-01
+    query: Latest-quarter segment net sales by reportable segment, dates and units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: segment net sales
+- question_id: q03-quarterly-segment-operating-income-10q
+  category: business_and_economics
+  research_question: What was operating income for each reportable segment in the latest quarter?
+  queries:
+  - question_id: q03-quarterly-segment-operating-income-10q
+    query_id: q03-quarterly-segment-operating-income-10q-query-01
+    query: Latest-quarter segment operating income by reportable segment, dates and units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: operating income
+- question_id: q04-customer-groups-10k
+  category: business_and_economics
+  research_question: Which customer groups does the company serve?
+  queries:
+  - question_id: q04-customer-groups-10k
+    query_id: q04-customer-groups-10k-query-01
+    query: Principal customer groups and end markets
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: customers consumer education
+- question_id: q04-customer-concentration-10k
+  category: business_and_economics
+  research_question: What concentration among major customers is disclosed?
+  queries:
+  - question_id: q04-customer-concentration-10k
+    query_id: q04-customer-concentration-10k-query-01
+    query: Major customer concentration and percentage of revenue or receivables
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: customer trade receivables
+- question_id: q04-receivables-concentration-10k
+  category: business_and_economics
+  research_question: How concentrated are trade receivables?
+  queries:
+  - question_id: q04-receivables-concentration-10k
+    query_id: q04-receivables-concentration-10k-query-01
+    query: Trade receivables concentration by customer or intermediary
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: trade receivables carriers
+- question_id: q04-vendor-receivables-concentration-10k
+  category: business_and_economics
+  research_question: What concentration of receivables from suppliers or vendors is disclosed?
+  queries:
+  - question_id: q04-vendor-receivables-concentration-10k
+    query_id: q04-vendor-receivables-concentration-10k-query-01
+    query: Vendor non-trade receivables concentration and basis
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: vendor non-trade receivables
+- question_id: q04-supplier-dependency-10k
+  category: business_and_economics
+  research_question: Which components or suppliers are single-source or limited-source dependencies?
+  queries:
+  - question_id: q04-supplier-dependency-10k
+    query_id: q04-supplier-dependency-10k-query-01
+    query: Single-source and limited-source components and supplier dependencies
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: single limited sources
+- question_id: q04-quarterly-customer-concentration-10q
+  category: business_and_economics
+  research_question: What customer concentration is disclosed in the latest quarter?
+  queries:
+  - question_id: q04-quarterly-customer-concentration-10q
+    query_id: q04-quarterly-customer-concentration-10q-query-01
+    query: Latest-quarter major customer receivables concentration with date and units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: customer trade receivables
+- question_id: q04-quarterly-vendor-concentration-10q
+  category: business_and_economics
+  research_question: What vendor receivables concentration is disclosed in the latest quarter?
+  queries:
+  - question_id: q04-quarterly-vendor-concentration-10q
+    query_id: q04-quarterly-vendor-concentration-10q-query-01
+    query: Latest-quarter vendor non-trade receivables concentration with date and units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: vendor non-trade receivables
+- question_id: q05-competitive-factors-10k
+  category: business_and_economics
+  research_question: On which factors does the company say it competes?
+  queries:
+  - question_id: q05-competitive-factors-10k
+    query_id: q05-competitive-factors-10k-query-01
+    query: Competitive factors such as price, innovation, ecosystem, quality and service
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: principal competitive factors
+- question_id: q05-competitive-position-10k
+  category: business_and_economics
+  research_question: What does the company disclose about its market position?
+  queries:
+  - question_id: q05-competitive-position-10k
+    query_id: q05-competitive-position-10k-query-01
+    query: Market share, competitive position and scale in principal product markets
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: minority market share
+- question_id: q05-quarterly-platform-competition-10q
+  category: business_and_economics
+  research_question: What platform competition risk does the latest quarterly filing describe?
+  queries:
+  - question_id: q05-quarterly-platform-competition-10q
+    query_id: q05-quarterly-platform-competition-10q-query-01
+    query: Competing platforms, third-party ecosystem support and platform economics
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: third-party developer support
+- question_id: q06-quarterly-revenue-change-10q
+  category: financial_performance
+  research_question: How did total revenue change from the comparable quarter a year earlier?
+  queries:
+  - question_id: q06-quarterly-revenue-change-10q
+    query_id: q06-quarterly-revenue-change-10q-query-01
+    query: Total net sales latest quarter versus prior-year quarter, with period and units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: net sales
+- question_id: q07-annual-gross-margin-10k
+  category: financial_performance
+  research_question: What were the annual gross margins for products and services?
+  queries:
+  - question_id: q07-annual-gross-margin-10k
+    query_id: q07-annual-gross-margin-10k-query-01
+    query: Annual Products and Services gross margin, fiscal year and comparative values
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: Products Services gross margin
+- question_id: q07-annual-gross-margin-drivers-10k
+  category: financial_performance
+  research_question: What drove changes in annual gross margin?
+  queries:
+  - question_id: q07-annual-gross-margin-drivers-10k
+    query_id: q07-annual-gross-margin-drivers-10k-query-01
+    query: Management's annual Products or Services gross margin change explanation
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: gross margin costs
+- question_id: q07-annual-operating-margin-10k
+  category: financial_performance
+  research_question: What was the company's annual operating margin?
+  queries:
+  - question_id: q07-annual-operating-margin-10k
+    query_id: q07-annual-operating-margin-10k-query-01
+    query: Annual operating income and net sales for the same fiscal year and units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: operating income
+- question_id: q07-quarterly-gross-margin-10q
+  category: financial_performance
+  research_question: What were the product and service gross margins in the latest quarter?
+  queries:
+  - question_id: q07-quarterly-gross-margin-10q
+    query_id: q07-quarterly-gross-margin-10q-query-01
+    query: Current-quarter Products and Services gross margin with prior-year comparison
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: Products Services gross margin
+- question_id: q07-quarterly-gross-margin-drivers-10q
+  category: financial_performance
+  research_question: What drove gross margin changes in the latest quarter?
+  queries:
+  - question_id: q07-quarterly-gross-margin-drivers-10q
+    query_id: q07-quarterly-gross-margin-drivers-10q-query-01
+    query: Current-quarter Products and Services gross margin drivers
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: gross margin refunds
+- question_id: q07-quarterly-operating-expense-drivers-10q
+  category: financial_performance
+  research_question: What drove changes in operating expenses in the latest quarter?
+  queries:
+  - question_id: q07-quarterly-operating-expense-drivers-10q
+    query_id: q07-quarterly-operating-expense-drivers-10q-query-01
+    query: Current-quarter research and development or selling general and administrative expense changes
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: research development expense increased
+- question_id: q07-quarterly-operating-margin-10q
+  category: financial_performance
+  research_question: What was the company's operating margin in the latest quarter?
+  queries:
+  - question_id: q07-quarterly-operating-margin-10q
+    query_id: q07-quarterly-operating-margin-10q-query-01
+    query: Current-quarter operating income and net sales with period and units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: operating income
+- question_id: q08-annual-cash-conversion-10k
+  category: financial_performance
+  research_question: How did annual operating cash flow compare with net income?
+  queries:
+  - question_id: q08-annual-cash-conversion-10k
+    query_id: q08-annual-cash-conversion-10k-query-01
+    query: Annual net income and net cash from operating activities, same fiscal period
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: cash operating activities
+- question_id: q08-annual-noncash-adjustments-10k
+  category: financial_performance
+  research_question: Which noncash adjustments reconcile annual net income to operating cash flow?
+  queries:
+  - question_id: q08-annual-noncash-adjustments-10k
+    query_id: q08-annual-noncash-adjustments-10k-query-01
+    query: Annual operating cash flow reconciliation depreciation and share-based compensation
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: depreciation share-based compensation
+- question_id: q08-annual-working-capital-adjustments-10k
+  category: financial_performance
+  research_question: Which working-capital movements reconcile annual net income to operating cash flow?
+  queries:
+  - question_id: q08-annual-working-capital-adjustments-10k
+    query_id: q08-annual-working-capital-adjustments-10k-query-01
+    query: Annual operating cash flow reconciliation changes in operating assets and liabilities
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: changes operating assets liabilities
+- question_id: q08-quarterly-cash-conversion-10q
+  category: financial_performance
+  research_question: How did operating cash flow compare with net income for the latest reported year-to-date
+    period?
+  queries:
+  - question_id: q08-quarterly-cash-conversion-10q
+    query_id: q08-quarterly-cash-conversion-10q-query-01
+    query: Year-to-date net income and net cash from operating activities with dates and units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: cash operating activities
+- question_id: q08-quarterly-noncash-adjustments-10q
+  category: financial_performance
+  research_question: Which noncash adjustments reconcile year-to-date net income to operating cash flow?
+  queries:
+  - question_id: q08-quarterly-noncash-adjustments-10q
+    query_id: q08-quarterly-noncash-adjustments-10q-query-01
+    query: Year-to-date operating cash flow reconciliation noncash adjustments
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: depreciation share-based compensation
+- question_id: q08-quarterly-working-capital-adjustments-10q
+  category: financial_performance
+  research_question: Which working-capital movements reconcile year-to-date net income to operating cash
+    flow?
+  queries:
+  - question_id: q08-quarterly-working-capital-adjustments-10q
+    query_id: q08-quarterly-working-capital-adjustments-10q-query-01
+    query: Year-to-date operating cash flow reconciliation changes in operating assets and liabilities
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: changes operating assets liabilities
+- question_id: q09-annual-working-capital-balances-10k
+  category: financial_performance
+  research_question: What were the year-end balances for major working-capital accounts?
+  queries:
+  - question_id: q09-annual-working-capital-balances-10k
+    query_id: q09-annual-working-capital-balances-10k-query-01
+    query: Year-end receivables inventory payables and deferred revenue balances with units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: receivables inventories accounts payable
+- question_id: q09-quarterly-working-capital-balances-10q
+  category: financial_performance
+  research_question: How did major working-capital balances change from fiscal year-end?
+  queries:
+  - question_id: q09-quarterly-working-capital-balances-10q
+    query_id: q09-quarterly-working-capital-balances-10q-query-01
+    query: Latest balance sheet receivables inventory payables and deferred revenue versus year-end
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: receivables inventories accounts payable
+- question_id: q10-annual-rd-spending-10k
+  category: financial_performance
+  research_question: How much did the company spend on research and development in the fiscal year?
+  queries:
+  - question_id: q10-annual-rd-spending-10k
+    query_id: q10-annual-rd-spending-10k-query-01
+    query: Annual research and development expense by fiscal year, units and comparison
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: research development
+- question_id: q10-annual-rd-purpose-10k
+  category: financial_performance
+  research_question: What does management say its research and development spending supports?
+  queries:
+  - question_id: q10-annual-rd-purpose-10k
+    query_id: q10-annual-rd-purpose-10k-query-01
+    query: Purpose of research and development investment and product development
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: research development
+- question_id: q10-annual-capital-spending-10k
+  category: financial_performance
+  research_question: What were annual capital expenditures?
+  queries:
+  - question_id: q10-annual-capital-spending-10k
+    query_id: q10-annual-capital-spending-10k-query-01
+    query: Annual payments for property plant and equipment, fiscal year and units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: payments property plant equipment
+- question_id: q10-annual-purchase-obligations-10k
+  category: financial_performance
+  research_question: What material manufacturing or purchase obligations are disclosed?
+  queries:
+  - question_id: q10-annual-purchase-obligations-10k
+    query_id: q10-annual-purchase-obligations-10k-query-01
+    query: Manufacturing and other purchase obligations, timing and units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: manufacturing purchase obligations
+- question_id: q10-quarterly-rd-spending-10q
+  category: financial_performance
+  research_question: How much was research and development expense in the latest quarter?
+  queries:
+  - question_id: q10-quarterly-rd-spending-10q
+    query_id: q10-quarterly-rd-spending-10q-query-01
+    query: Latest-quarter research and development expense with comparative period
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: research development
+- question_id: q10-quarterly-capital-spending-10q
+  category: financial_performance
+  research_question: What were year-to-date capital expenditures?
+  queries:
+  - question_id: q10-quarterly-capital-spending-10q
+    query_id: q10-quarterly-capital-spending-10q-query-01
+    query: Year-to-date payments for property plant and equipment and comparative period
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: payments property plant equipment
+- question_id: q10-quarterly-purchase-obligations-10q
+  category: financial_performance
+  research_question: What material purchase obligations are disclosed in the latest quarter?
+  queries:
+  - question_id: q10-quarterly-purchase-obligations-10q
+    query_id: q10-quarterly-purchase-obligations-10q-query-01
+    query: Current quarterly manufacturing and other purchase obligations
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: manufacturing purchase obligations
+- question_id: q11-annual-liquidity-assessment-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: How does management assess its ability to meet funding needs?
+  queries:
+  - question_id: q11-annual-liquidity-assessment-10k
+    query_id: q11-annual-liquidity-assessment-10k-query-01
+    query: Annual management assessment of cash investments operating cash flow and financing access
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: liquidity capital resources
+- question_id: q11-annual-cash-securities-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: How much cash and marketable securities did the company hold at year-end?
+  queries:
+  - question_id: q11-annual-cash-securities-10k
+    query_id: q11-annual-cash-securities-10k-query-01
+    query: Year-end cash cash equivalents and marketable securities, including current and noncurrent
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: cash equivalents marketable securities
+- question_id: q11-quarterly-liquidity-assessment-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: How does management assess its ability to meet funding needs at quarter-end?
+  queries:
+  - question_id: q11-quarterly-liquidity-assessment-10q
+    query_id: q11-quarterly-liquidity-assessment-10q-query-01
+    query: Current quarterly liquidity assessment and funding sources
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: liquidity capital resources
+- question_id: q11-quarterly-cash-securities-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: How much cash and marketable securities did the company hold at quarter-end?
+  queries:
+  - question_id: q11-quarterly-cash-securities-10q
+    query_id: q11-quarterly-cash-securities-10q-query-01
+    query: Quarter-end cash cash equivalents and current and noncurrent marketable securities
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: cash equivalents marketable securities
+- question_id: q12-annual-debt-instruments-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: What debt instruments were outstanding at fiscal year-end?
+  queries:
+  - question_id: q12-annual-debt-instruments-10k
+    query_id: q12-annual-debt-instruments-10k-query-01
+    query: Commercial paper and term debt principal balances and interest terms at year-end
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: commercial paper term debt
+- question_id: q12-annual-debt-maturities-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: When do the company's debt obligations mature?
+  queries:
+  - question_id: q12-annual-debt-maturities-10k
+    query_id: q12-annual-debt-maturities-10k-query-01
+    query: Debt principal payment schedule by fiscal year, amounts and units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: principal payments debt
+- question_id: q12-annual-debt-rate-exposure-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: What fixed or floating interest-rate exposure does the company disclose?
+  queries:
+  - question_id: q12-annual-debt-rate-exposure-10k
+    query_id: q12-annual-debt-rate-exposure-10k-query-01
+    query: Fixed-rate floating-rate debt and interest-rate swap exposure at year-end
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: interest rate swaps
+- question_id: q12-quarterly-commercial-paper-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: What commercial paper was outstanding at quarter-end?
+  queries:
+  - question_id: q12-quarterly-commercial-paper-10q
+    query_id: q12-quarterly-commercial-paper-10q-query-01
+    query: Quarter-end commercial paper outstanding and repayment activity
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: commercial paper outstanding
+- question_id: q12-quarterly-term-debt-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: What term debt was outstanding at quarter-end?
+  queries:
+  - question_id: q12-quarterly-term-debt-10q
+    query_id: q12-quarterly-term-debt-10q-query-01
+    query: Quarter-end term debt carrying value and fair value
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: term debt carrying amount
+- question_id: q12-quarterly-interest-rate-hedging-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: How did the company hedge interest-rate exposure during the quarter?
+  queries:
+  - question_id: q12-quarterly-interest-rate-hedging-10q
+    query_id: q12-quarterly-interest-rate-hedging-10q-query-01
+    query: Interest rate derivatives and hedged debt at quarter-end
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: interest rate risk
+- question_id: q13-annual-capital-return-policy-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: What is management's stated capital return policy?
+  queries:
+  - question_id: q13-annual-capital-return-policy-10k
+    query_id: q13-annual-capital-return-policy-10k-query-01
+    query: Dividend and share repurchase policy and authorizations
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: capital return program
+- question_id: q13-annual-repurchases-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: How much cash did the company spend on share repurchases during the fiscal year?
+  queries:
+  - question_id: q13-annual-repurchases-10k
+    query_id: q13-annual-repurchases-10k-query-01
+    query: Annual common stock repurchases in financing cash flows with fiscal year and units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: repurchases common stock
+- question_id: q13-annual-dividends-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: How much cash did the company pay in dividends during the fiscal year?
+  queries:
+  - question_id: q13-annual-dividends-10k
+    query_id: q13-annual-dividends-10k-query-01
+    query: Annual dividends paid in financing cash flows with fiscal year and units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: dividends dividend equivalents
+- question_id: q13-quarterly-capital-return-policy-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: What capital return program was in effect during the latest quarter?
+  queries:
+  - question_id: q13-quarterly-capital-return-policy-10q
+    query_id: q13-quarterly-capital-return-policy-10q-query-01
+    query: Current dividend and repurchase program disclosure
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: capital return program
+- question_id: q13-quarterly-repurchases-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: How much cash was spent on share repurchases in the latest reporting period?
+  queries:
+  - question_id: q13-quarterly-repurchases-10q
+    query_id: q13-quarterly-repurchases-10q-query-01
+    query: Latest-quarter or year-to-date share repurchases, specified period and units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: repurchases common stock
+- question_id: q13-quarterly-dividends-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: How much cash was paid in dividends in the latest reporting period?
+  queries:
+  - question_id: q13-quarterly-dividends-10q
+    query_id: q13-quarterly-dividends-10q-query-01
+    query: Latest-quarter or year-to-date dividends paid, specified period and units
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: dividends dividend equivalents
+- question_id: q13-quarterly-repurchase-authorization-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: What share repurchase authorization remained at quarter-end?
+  queries:
+  - question_id: q13-quarterly-repurchase-authorization-10q
+    query_id: q13-quarterly-repurchase-authorization-10q-query-01
+    query: Current and newly approved buyback authorization and remaining amount
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: remaining availability repurchase
+- question_id: q14-annual-shares-outstanding-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: How did common shares outstanding change during the fiscal year?
+  queries:
+  - question_id: q14-annual-shares-outstanding-10k
+    query_id: q14-annual-shares-outstanding-10k-query-01
+    query: Annual common shares outstanding rollforward including repurchases and employee issuance
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: common stock outstanding
+- question_id: q14-annual-weighted-average-shares-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: What were basic and diluted weighted-average shares for the fiscal year?
+  queries:
+  - question_id: q14-annual-weighted-average-shares-10k
+    query_id: q14-annual-weighted-average-shares-10k-query-01
+    query: Annual basic and diluted weighted-average shares and award dilution
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: basic diluted shares
+- question_id: q14-annual-equity-compensation-10k
+  category: balance_sheet_and_capital_allocation
+  research_question: What was annual share-based compensation expense?
+  queries:
+  - question_id: q14-annual-equity-compensation-10k
+    query_id: q14-annual-equity-compensation-10k-query-01
+    query: Annual share-based compensation expense with fiscal period and units
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: share-based compensation expense
+- question_id: q14-quarterly-weighted-average-shares-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: What were basic and diluted weighted-average shares in the latest quarter?
+  queries:
+  - question_id: q14-quarterly-weighted-average-shares-10q
+    query_id: q14-quarterly-weighted-average-shares-10q-query-01
+    query: Latest-quarter basic and diluted weighted-average shares and dilutive awards
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: basic diluted shares
+- question_id: q14-quarterly-equity-compensation-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: What was share-based compensation expense in the latest quarter?
+  queries:
+  - question_id: q14-quarterly-equity-compensation-10q
+    query_id: q14-quarterly-equity-compensation-10q-query-01
+    query: Latest-quarter or year-to-date share-based compensation expense and period
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: share-based compensation expense
+- question_id: q14-quarterly-repurchase-share-effect-10q
+  category: balance_sheet_and_capital_allocation
+  research_question: How many shares were repurchased in the latest reported period?
+  queries:
+  - question_id: q14-quarterly-repurchase-share-effect-10q
+    query_id: q14-quarterly-repurchase-share-effect-10q-query-01
+    query: Latest-quarter or year-to-date shares repurchased and dates
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: repurchased shares common stock
+- question_id: q16-annual-tax-judgments-10k
+  category: accounting_quality_and_risk
+  research_question: Which uncertain tax judgments are identified as critical estimates?
+  queries:
+  - question_id: q16-annual-tax-judgments-10k
+    query_id: q16-annual-tax-judgments-10k-query-01
+    query: Annual critical estimates for uncertain tax positions and their financial effect
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: uncertain tax positions
+- question_id: q16-annual-legal-contingency-judgments-10k
+  category: accounting_quality_and_risk
+  research_question: Which legal contingency judgments are identified as critical estimates?
+  queries:
+  - question_id: q16-annual-legal-contingency-judgments-10k
+    query_id: q16-annual-legal-contingency-judgments-10k-query-01
+    query: Annual critical accounting estimates for legal contingencies
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: legal contingencies
+- question_id: q16-annual-revenue-recognition-10k
+  category: accounting_quality_and_risk
+  research_question: When does the company recognize revenue for its products and services?
+  queries:
+  - question_id: q16-annual-revenue-recognition-10k
+    query_id: q16-annual-revenue-recognition-10k-query-01
+    query: Revenue recognition timing for products services and bundled arrangements
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: recognizes revenue control
+- question_id: q16-annual-revenue-allocation-10k
+  category: accounting_quality_and_risk
+  research_question: How is consideration allocated across bundled deliverables?
+  queries:
+  - question_id: q16-annual-revenue-allocation-10k
+    query_id: q16-annual-revenue-allocation-10k-query-01
+    query: Standalone selling prices and allocation of transaction price to performance obligations
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: performance obligations selling prices
+- question_id: q16-quarterly-estimate-changes-10q
+  category: accounting_quality_and_risk
+  research_question: Were material changes to critical accounting estimates disclosed in the latest quarter?
+  queries:
+  - question_id: q16-quarterly-estimate-changes-10q
+    query_id: q16-quarterly-estimate-changes-10q-query-01
+    query: Quarterly critical accounting estimates changes since annual filing
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: critical accounting estimates
+- question_id: q17-annual-one-time-tax-charge-10k
+  category: accounting_quality_and_risk
+  research_question: What unusual tax charge or benefit affected annual results?
+  queries:
+  - question_id: q17-annual-one-time-tax-charge-10k
+    query_id: q17-annual-one-time-tax-charge-10k-query-01
+    query: One-time income tax charge or benefit, cause, amount and fiscal period
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: one-time income tax charge
+- question_id: q17-quarterly-refund-margin-effect-10q
+  category: accounting_quality_and_risk
+  research_question: How did tariff refunds affect product gross margin in the latest quarter?
+  queries:
+  - question_id: q17-quarterly-refund-margin-effect-10q
+    query_id: q17-quarterly-refund-margin-effect-10q-query-01
+    query: Tariff refund contribution to Products gross margin change
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: tariff refunds gross margin
+- question_id: q18-annual-tariff-risk-10k
+  category: accounting_quality_and_risk
+  research_question: How could tariffs or trade policy affect the company?
+  queries:
+  - question_id: q18-annual-tariff-risk-10k
+    query_id: q18-annual-tariff-risk-10k-query-01
+    query: Annual tariff and trade policy exposure affecting cost, supply and demand
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: tariffs measures
+- question_id: q18-annual-fx-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What foreign-exchange market risk is quantified?
+  queries:
+  - question_id: q18-annual-fx-risk-10k
+    query_id: q18-annual-fx-risk-10k-query-01
+    query: Annual foreign-exchange exposure or sensitivity and hedging
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: foreign currency VAR
+- question_id: q18-annual-interest-rate-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What interest-rate market risk is quantified?
+  queries:
+  - question_id: q18-annual-interest-rate-risk-10k
+    query_id: q18-annual-interest-rate-risk-10k-query-01
+    query: Annual interest-rate exposure or sensitivity and hedging
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: interest rate risk
+- question_id: q18-annual-macroeconomic-risk-10k
+  category: accounting_quality_and_risk
+  research_question: How could macroeconomic conditions affect demand and results?
+  queries:
+  - question_id: q18-annual-macroeconomic-risk-10k
+    query_id: q18-annual-macroeconomic-risk-10k-query-01
+    query: Recession inflation consumer spending and credit risk factors
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: macroeconomic economic conditions
+- question_id: q18-annual-supply-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What supply-chain risks could disrupt production or sales?
+  queries:
+  - question_id: q18-annual-supply-risk-10k
+    query_id: q18-annual-supply-risk-10k-query-01
+    query: Supplier concentration component availability and outsourced manufacturing risks
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: single limited sources
+- question_id: q18-annual-competitive-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What competitive threats could affect sales or margins?
+  queries:
+  - question_id: q18-annual-competitive-risk-10k
+    query_id: q18-annual-competitive-risk-10k-query-01
+    query: Competition price pressure innovation and market-share risk factors
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: competitive technological change
+- question_id: q18-annual-cybersecurity-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What cybersecurity threats and consequences does the company disclose?
+  queries:
+  - question_id: q18-annual-cybersecurity-risk-10k
+    query_id: q18-annual-cybersecurity-risk-10k-query-01
+    query: Cyber attack confidential data loss and resulting operational or legal consequences
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: confidential information
+- question_id: q18-annual-it-disruption-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What technology-system disruptions could affect operations?
+  queries:
+  - question_id: q18-annual-it-disruption-risk-10k
+    query_id: q18-annual-it-disruption-risk-10k-query-01
+    query: IT and network disruption, continuity and business interruption risks
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: information technology system failures
+- question_id: q18-annual-litigation-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What litigation risks could materially affect results?
+  queries:
+  - question_id: q18-annual-litigation-risk-10k
+    query_id: q18-annual-litigation-risk-10k-query-01
+    query: Legal proceedings exposure, remedies and potential financial impact
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: legal proceedings investigations
+- question_id: q18-annual-platform-regulation-10k
+  category: accounting_quality_and_risk
+  research_question: How could regulation of a major distribution platform affect the business?
+  queries:
+  - question_id: q18-annual-platform-regulation-10k
+    query_id: q18-annual-platform-regulation-10k-query-01
+    query: Platform access, commissions and regulatory obligations affecting distribution
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: competition laws regulations
+- question_id: q18-annual-data-privacy-risk-10k
+  category: accounting_quality_and_risk
+  research_question: How could data-privacy regulation affect the business?
+  queries:
+  - question_id: q18-annual-data-privacy-risk-10k
+    query_id: q18-annual-data-privacy-risk-10k-query-01
+    query: Privacy law obligations compliance costs and business-model risks
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: personal data laws
+- question_id: q18-annual-tax-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What tax-law or tax-dispute risks could affect results?
+  queries:
+  - question_id: q18-annual-tax-risk-10k
+    query_id: q18-annual-tax-risk-10k-query-01
+    query: Tax uncertainty legislative change audits and adverse tax outcomes
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: tax legislation liabilities
+- question_id: q18-annual-credit-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What customer or counterparty credit risk does the company disclose?
+  queries:
+  - question_id: q18-annual-credit-risk-10k
+    query_id: q18-annual-credit-risk-10k-query-01
+    query: Credit exposure from receivables counterparties and investments
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: credit risk investments
+- question_id: q18-annual-search-licensing-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What risks arise from licensing or distribution agreements with major partners?
+  queries:
+  - question_id: q18-annual-search-licensing-risk-10k
+    query_id: q18-annual-search-licensing-risk-10k-query-01
+    query: Partner licensing agreements, distribution payments and regulatory scrutiny
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: licensing arrangements
+- question_id: q18-annual-stakeholder-risk-10k
+  category: accounting_quality_and_risk
+  research_question: What risks arise from conflicting stakeholder expectations?
+  queries:
+  - question_id: q18-annual-stakeholder-risk-10k
+    query_id: q18-annual-stakeholder-risk-10k-query-01
+    query: Environmental social and other stakeholder commitments and reputational exposure
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: stakeholder expectations
+- question_id: q18-quarterly-supply-risk-10q
+  category: accounting_quality_and_risk
+  research_question: What supply constraint risk is discussed in the latest quarter?
+  queries:
+  - question_id: q18-quarterly-supply-risk-10q
+    query_id: q18-quarterly-supply-risk-10q-query-01
+    query: Quarterly component supply and manufacturing capacity risks
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: components computing resources
+- question_id: q18-quarterly-compute-capacity-risk-10q
+  category: accounting_quality_and_risk
+  research_question: What compute-capacity risk is discussed in the latest quarter?
+  queries:
+  - question_id: q18-quarterly-compute-capacity-risk-10q
+    query_id: q18-quarterly-compute-capacity-risk-10q-query-01
+    query: Quarterly data center or compute capacity constraints and business impact
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: computing resources infrastructure
+- question_id: q18-quarterly-regulatory-risk-10q
+  category: accounting_quality_and_risk
+  research_question: What regulatory risk is discussed in the latest quarter?
+  queries:
+  - question_id: q18-quarterly-regulatory-risk-10q
+    query_id: q18-quarterly-regulatory-risk-10q-query-01
+    query: Current quarterly regulatory changes and potential impact
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: regulatory scrutiny
+- question_id: q18-quarterly-risk-factor-update-10q
+  category: accounting_quality_and_risk
+  research_question: How does the latest filing characterize changes to the annual risk factors?
+  queries:
+  - question_id: q18-quarterly-risk-factor-update-10q
+    query_id: q18-quarterly-risk-factor-update-10q-query-01
+    query: Latest 10-Q update to annual risk factors and cross-reference to earlier quarters
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: risk factors Form 10-K
+- question_id: q19-annual-margin-outlook-10k
+  category: outlook_and_change
+  research_question: What expectations for future gross margins does management disclose?
+  queries:
+  - question_id: q19-annual-margin-outlook-10k
+    query_id: q19-annual-margin-outlook-10k-query-01
+    query: Annual management expectation for future product or service gross margin
+    result_limit: 5
+    filters:
+      form_type: 10-K
+    keyword_query: future gross margins
+- question_id: q19-quarterly-component-cost-outlook-10q
+  category: outlook_and_change
+  research_question: What does management expect about component costs after the latest quarter?
+  queries:
+  - question_id: q19-quarterly-component-cost-outlook-10q
+    query_id: q19-quarterly-component-cost-outlook-10q-query-01
+    query: Current-quarter outlook for component costs and supply
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: supply constraints components
+- question_id: q19-quarterly-margin-outlook-10q
+  category: outlook_and_change
+  research_question: What does management expect about margins after the latest quarter?
+  queries:
+  - question_id: q19-quarterly-margin-outlook-10q
+    query_id: q19-quarterly-margin-outlook-10q-query-01
+    query: Quarterly management expectations about future gross margin
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: future gross margins
+- question_id: q20-quarterly-legal-development-10q
+  category: outlook_and_change
+  research_question: What material legal development occurred in the latest quarter?
+  queries:
+  - question_id: q20-quarterly-legal-development-10q
+    query_id: q20-quarterly-legal-development-10q-query-01
+    query: Latest-quarter legal proceeding update, judgment or appeal and date
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: Epic Games
+- question_id: q20-quarterly-accelerated-repurchase-10q
+  category: outlook_and_change
+  research_question: What accelerated share repurchase activity occurred in the latest quarter?
+  queries:
+  - question_id: q20-quarterly-accelerated-repurchase-10q
+    query_id: q20-quarterly-accelerated-repurchase-10q-query-01
+    query: Current-quarter accelerated share repurchase agreement and settlement
+    result_limit: 5
+    filters:
+      form_type: 10-Q
+    keyword_query: accelerated share repurchase
+content_digest: b080a0e382b18a8a193715ee69b556c6357129bc727383d4632836473226c73e

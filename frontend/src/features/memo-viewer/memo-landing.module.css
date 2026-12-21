@@ -1,0 +1,149 @@
+/* Hero reading actions: the arrow and full width are for phones only. */
+.read svg {
+  display: none;
+}
+@media (max-width: 760px) {
+  :global(.button).read {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .read svg {
+    display: block;
+  }
+  :global(.button).wideOnly {
+    display: none;
+  }
+}
+/* Phones show the result tabs under the key figures; the header has them on
+   wider screens. */
+@media (min-width: 761px) {
+  :global(.public-tabs).narrowTabs {
+    display: none;
+  }
+}
+
+/* Hero chart: last two saved periods per series. */
+.chart {
+  margin: 0;
+  font: 400 14px/1.4 var(--sans);
+}
+.chartHead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-bottom: 14px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.bars {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bars li {
+  display: grid;
+  grid-template-columns: minmax(0, 140px) minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: center;
+  padding: 8px 0;
+}
+.barLabel {
+  color: var(--ink);
+}
+.track {
+  position: relative;
+  height: 14px;
+}
+.previous,
+.current {
+  position: absolute;
+  left: 0;
+  border-radius: 1px;
+}
+.previous {
+  top: 0;
+  height: 14px;
+  border: 1px solid var(--line-strong);
+}
+.current {
+  top: 3px;
+  height: 8px;
+  background: var(--ink);
+}
+.current[data-lead] {
+  background: var(--cobalt);
+}
+.barValue {
+  min-width: 48px;
+  color: var(--ink);
+  text-align: right;
+}
+.caption {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Three-column reading: outline, article, then question coverage. */
+:global(.public-reading).reading {
+  grid-template-columns: 210px minmax(0, 1fr) minmax(0, 340px);
+}
+@media (min-width: 1151px) {
+  :global(.public-reading).reading:has(:global(.evidence-panel)) {
+    grid-template-columns: 210px minmax(0, 1fr);
+  }
+}
+/* The evidence panel takes the coverage column. Phones open it as a dialog
+   and keep the column, so closing it returns to the same scroll position. */
+@media (min-width: 761px) {
+  .reading:has(:global(.evidence-panel)) .coverage {
+    display: none;
+  }
+}
+.coverage {
+  display: grid;
+  gap: 16px;
+  position: sticky;
+  top: 65px;
+  min-width: 0;
+}
+.trackerLink {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--ink);
+  font: 400 14px/1.4 var(--sans);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.note {
+  color: var(--soft);
+  font: 400 14px/1.6 var(--sans);
+}
+
+@media (min-width: 761px) and (max-width: 1150px) {
+  :global(.public-reading).reading {
+    grid-template-columns: 210px minmax(0, 1fr);
+  }
+  :global(.public-reading).reading:has(:global(.evidence-panel)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 1150px) {
+  .coverage {
+    position: static;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    align-items: start;
+  }
+}
+@media (max-width: 760px) {
+  :global(.public-reading).reading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bars li {
+    grid-template-columns: minmax(0, 104px) minmax(0, 1fr) auto;
+    gap: 12px;
+  }
+}

@@ -1,0 +1,17 @@
+{$SITE_ADDRESS} {
+    encode zstd gzip
+    @browser path /auth /auth/* /trial /trial/* /analyze /analyze/* /research-jobs /research-jobs/* /research-allowance /research-allowance/* /research-job-submissions /research-job-submissions/*
+    @operator path /sec-filings /sec-filings/* /sec-filing-processing-jobs /sec-filing-processing-jobs/* /docs /docs/* /redoc /openapi.json
+    handle @browser {
+        reverse_proxy api:8000
+    }
+    handle @operator {
+        reverse_proxy api:8000
+    }
+    handle {
+        root * /srv
+        try_files {path} /index.html
+        header /index.html Cache-Control "no-cache"
+        file_server
+    }
+}

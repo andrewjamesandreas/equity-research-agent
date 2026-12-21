@@ -1,0 +1,247 @@
+case:
+  case_id: aapl-wearables-example
+  question: How did Apple Wearables, Home and Accessories sales compare with the prior year?
+  guidance: null
+  review_notes: Portable excerpt of the AAPL annual revenue mix case with evaluation-local provenance.
+  evidence:
+  - |-
+    dollars in millions
+    2026 | | Change | | 2025 | | Change | | 2024
+    Wearables, Home and Accessories | 35,577 | | | — | % | | 35,686 | | | (4) | % | | 37,005
+    Wearables, Home and Accessories net sales during 2026 compared to 2025 were relatively flat.
+  expected_status: answered
+  required_qualifiers: []
+  material_gaps: []
+  reference_proposal:
+    status: answered
+    answer: Wearables, Home and Accessories sales were $35,577 million in 2026 versus $35,686 million
+      in 2025; the table reports the change as —%, and accompanying prose says sales were relatively flat.
+    assessment_rationale: The selected table row and filing commentary support the figures and the description.
+    missing_information: []
+    limitations: []
+    findings:
+    - finding_ref: F5
+      statement: Wearables, Home and Accessories sales were $35,577 million in 2026 versus $35,686 million
+        in 2025; the table reports the change as —%, and accompanying prose says sales were relatively
+        flat.
+      passage_refs:
+      - P1
+    passages:
+    - passage_ref: P1
+      evidence_ref: E1
+      exact_excerpt: |-
+        dollars in millions
+        2026 | | Change | | 2025 | | Change | | 2024
+        Wearables, Home and Accessories | 35,577 | | | — | % | | 35,686 | | | (4) | % | | 37,005
+        Wearables, Home and Accessories net sales during 2026 compared to 2025 were relatively flat.
+      start_offset: null
+    conflicts: []
+  numeric_answer_key:
+    version: numeric-answer-key/v1
+    source_amounts:
+    - expectation_id: wearables-2025
+      unit: millions of dollars as disclosed
+      fields:
+      - answer
+      - findings
+      equivalent_forms:
+      - 35.686 billion
+      metric: Wearables, Home and Accessories net sales
+      period: '2025'
+      value: '35686'
+    - expectation_id: wearables-2026
+      unit: millions of dollars as disclosed
+      fields:
+      - answer
+      - findings
+      equivalent_forms:
+      - 35.577 billion
+      - 35,577m
+      metric: Wearables, Home and Accessories net sales
+      period: '2026'
+      value: '35577'
+    derived_deltas:
+    - expectation_id: wearables-delta
+      unit: millions of dollars as disclosed
+      fields:
+      - findings
+      equivalent_forms:
+      - fell by $109m
+      - fell by $109 million
+      - -0.109 billion
+      earlier_amount_id: wearables-2025
+      later_amount_id: wearables-2026
+input:
+  context:
+    research_job_id: 00000000-0000-0000-0000-000000000001
+    owner_user_id: 00000000-0000-0000-0000-000000000002
+    ticker: FIXTURE
+    packet_id: 00000000-0000-0000-0000-000000000003
+    assessment_batch_id: null
+    question_execution_id: null
+    attempt_id: null
+  question:
+    question_id: aapl-wearables-example
+    category: extraction-quality
+    research_question: How did Apple Wearables, Home and Accessories sales compare with the prior year?
+    answer_guidance: null
+    queries:
+    - query: How did Apple Wearables, Home and Accessories sales compare with the prior year?
+      result_limit: 10
+      filters:
+        accession_number: null
+        form_type: null
+        filing_section: null
+      question_id: aapl-wearables-example
+      query_id: aapl-wearables-example-query
+  question_set_id: sec-extraction-fixture
+  question_set_version: v1
+  question_set_digest: 40b5585ddaeb89166029a3a658d9275e5764d6f4855d4747d25fbf993bd60716
+  processing_job_id: 00000000-0000-0000-0000-000000000004
+  configuration_record_id: 00000000-0000-0000-0000-000000000005
+  configuration_execution_digest: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  retrieval_scope_id: null
+  permitted_document_ids:
+  - 1
+  chunking_policy:
+    policy_id: extraction-fixture
+    version: v1
+    strategy: document
+    tokenizer: cl100k_base
+    max_tokens: 800
+    overlap_tokens: 0
+  selection_k: 10
+  evidence:
+  - evidence_ref: E1
+    source:
+      chunk_id: aapl-wearables-example-0
+      operation_id: 00000000-0000-0000-0000-000000000006
+      content: |-
+        dollars in millions
+        2026 | | Change | | 2025 | | Change | | 2024
+        Wearables, Home and Accessories | 35,577 | | | — | % | | 35,686 | | | (4) | % | | 37,005
+        Wearables, Home and Accessories net sales during 2026 compared to 2025 were relatively flat.
+      chunk_content_sha256: 42571dfdb51b9eb889686ef263c818c6d7bac213a893faaf6a9fc2a8cf08d1e6
+      document_id: 1
+      document_sha256: bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+      source_url: https://example.invalid/synthetic-sec-fixture.htm
+      cik: '0000000001'
+      accession_number: 0000000001-25-000001
+      document_name: synthetic-sec-fixture.htm
+      form_type: 10-K
+      filing_date: '2025-02-01'
+      reporting_period: '2024-12-31'
+      filing_section: financial_statements
+      section_path: item_8
+      section_heading: Synthetic evidence
+      source_anchor: null
+      part: null
+      item: '8'
+      document_pages: []
+      start_offset: 0
+      end_offset: 246
+      chunk_index: 0
+      chunking_policy:
+        policy_id: extraction-fixture
+        version: v1
+        strategy: document
+        tokenizer: cl100k_base
+        max_tokens: 800
+        overlap_tokens: 0
+      coordinate_space: section_text_unicode_code_points
+    rrf_score: 0.1
+  content_digest: 9ffa91257905c01b7c2c87b2e34db2624a599bb40a5bb93794075b63d6ddfa95
+assessment:
+  status: answered
+  answer: Wearables, Home and Accessories sales were $35,577 million in 2026 versus $35,686 million in
+    2025; the table reports the change as —%, and accompanying prose says sales were relatively flat.
+  assessment_rationale: The selected table row and filing commentary support the figures and the description.
+  missing_information: []
+  limitations: []
+  assessment_id: 7c774fe5-51cb-4f92-994a-fa84d68fd008
+  context:
+    research_job_id: 00000000-0000-0000-0000-000000000001
+    owner_user_id: 00000000-0000-0000-0000-000000000002
+    ticker: FIXTURE
+    packet_id: 00000000-0000-0000-0000-000000000003
+    assessment_batch_id: null
+    question_execution_id: null
+    attempt_id: null
+  question:
+    question_id: aapl-wearables-example
+    category: extraction-quality
+    research_question: How did Apple Wearables, Home and Accessories sales compare with the prior year?
+    answer_guidance: null
+    queries:
+    - query: How did Apple Wearables, Home and Accessories sales compare with the prior year?
+      result_limit: 10
+      filters:
+        accession_number: null
+        form_type: null
+        filing_section: null
+      question_id: aapl-wearables-example
+      query_id: aapl-wearables-example-query
+  input_digest: 9ffa91257905c01b7c2c87b2e34db2624a599bb40a5bb93794075b63d6ddfa95
+  findings:
+  - finding_id: fcbcd444-ce92-450d-8e88-e0b8f4373991
+    assessment_id: 7c774fe5-51cb-4f92-994a-fa84d68fd008
+    statement: Wearables, Home and Accessories sales were $35,577 million in 2026 versus $35,686 million
+      in 2025; the table reports the change as —%, and accompanying prose says sales were relatively flat.
+    passage_ids:
+    - b4b43b67-c4b5-4159-b45a-3351360f2a8c
+  passages:
+  - passage_id: b4b43b67-c4b5-4159-b45a-3351360f2a8c
+    assessment_id: 7c774fe5-51cb-4f92-994a-fa84d68fd008
+    packet_id: 00000000-0000-0000-0000-000000000003
+    evidence_ref: E1
+    exact_excerpt: |-
+      dollars in millions
+      2026 | | Change | | 2025 | | Change | | 2024
+      Wearables, Home and Accessories | 35,577 | | | — | % | | 35,686 | | | (4) | % | | 37,005
+      Wearables, Home and Accessories net sales during 2026 compared to 2025 were relatively flat.
+    start_offset: 0
+    end_offset: 246
+    coordinate_space: stored_chunk_text_unicode_code_points
+    source:
+      chunk_id: aapl-wearables-example-0
+      operation_id: 00000000-0000-0000-0000-000000000006
+      content: |-
+        dollars in millions
+        2026 | | Change | | 2025 | | Change | | 2024
+        Wearables, Home and Accessories | 35,577 | | | — | % | | 35,686 | | | (4) | % | | 37,005
+        Wearables, Home and Accessories net sales during 2026 compared to 2025 were relatively flat.
+      chunk_content_sha256: 42571dfdb51b9eb889686ef263c818c6d7bac213a893faaf6a9fc2a8cf08d1e6
+      document_id: 1
+      document_sha256: bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+      source_url: https://example.invalid/synthetic-sec-fixture.htm
+      cik: '0000000001'
+      accession_number: 0000000001-25-000001
+      document_name: synthetic-sec-fixture.htm
+      form_type: 10-K
+      filing_date: '2025-02-01'
+      reporting_period: '2024-12-31'
+      filing_section: financial_statements
+      section_path: item_8
+      section_heading: Synthetic evidence
+      source_anchor: null
+      part: null
+      item: '8'
+      document_pages: []
+      start_offset: 0
+      end_offset: 246
+      chunk_index: 0
+      chunking_policy:
+        policy_id: extraction-fixture
+        version: v1
+        strategy: document
+        tokenizer: cl100k_base
+        max_tokens: 800
+        overlap_tokens: 0
+      coordinate_space: section_text_unicode_code_points
+  conflicts: []
+audit: null
+failure: null
+elapsed_ms: 0.0
+estimated_cost_usd: null
+reported_models: []
+output_digest: 329d8bf6825ab4e4bddda4c4d7d12092bd914a2013c84d345a68e70fb8dd24f4

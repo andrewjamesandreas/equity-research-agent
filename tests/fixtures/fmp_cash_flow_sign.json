@@ -1,0 +1,18 @@
+{
+  "source": "https://site.financialmodelingprep.com/developer/docs/stable/cashflow-statement",
+  "retrieved_on": "2026-10-18",
+  "scope": "Abridged annual endpoint example: establishes outflow-negative capex only. No quarterly duration convention is established.",
+  "response": [
+    {
+      "date": "2025-09-27",
+      "symbol": "AAPL",
+      "reportedCurrency": "USD",
+      "filingDate": "2025-10-31",
+      "fiscalYear": "2025",
+      "period": "FY",
+      "operatingCashFlow": 111482000000,
+      "capitalExpenditure": -12715000000,
+      "freeCashFlow": 98767000000
+    }
+  ]
+}

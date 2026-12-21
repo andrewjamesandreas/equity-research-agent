@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Development Guidelines"
+  short_description: "Write and review maintainable modern Python"
+  default_prompt: "Use $python-dev-guidelines to implement or review this Python change."

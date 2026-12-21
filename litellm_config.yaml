@@ -1,0 +1,44 @@
+model_list:
+  # Retained for saved runs with their original model configuration.
+  - model_name: gpt-5-mini
+    litellm_params:
+      model: openai/gpt-5-mini
+      api_key: "os.environ/OPENAI_API_KEY"
+      max_retries: 0
+
+  # Retained for memo runs saved with Sol.
+  - model_name: gpt-6.1-sol
+    litellm_params:
+      model: openai/gpt-6.1-sol
+      api_key: "os.environ/OPENAI_API_KEY"
+      max_retries: 0
+
+  # Single-request financial memo writer.
+  - model_name: gpt-6.2-sol
+    litellm_params:
+      model: openai/gpt-6.2-sol
+      api_key: "os.environ/OPENAI_API_KEY"
+      max_retries: 0
+
+  # Question assessment, extraction evaluation and legacy memo runs.
+  - model_name: gpt-6-luna
+    litellm_params:
+      model: openai/gpt-6-luna
+      api_key: "os.environ/OPENAI_API_KEY"
+      max_retries: 0
+
+# Every Question Assessment attempt must pass application-owned shared admission.
+router_settings:
+  num_retries: 0
+  fallbacks: []
+  context_window_fallbacks: []
+  content_policy_fallbacks: []
+
+litellm_settings:
+  drop_params: True
+  set_verbose: False
+  callbacks: ["prometheus"]
+
+general_settings:
+  master_key: "os.environ/LITELLM_MASTER_KEY"
+  database_url: "os.environ/DATABASE_URL"

@@ -1,0 +1,22 @@
+.page {
+  padding: 56px 0 96px;
+}
+.page :global(.back-link) {
+  color: var(--muted);
+  font-size: 14px;
+}
+.title {
+  margin-bottom: 18px;
+  font: 600 clamp(2.25rem, 4.5vw, 3.25rem)/1.08 var(--sans);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.lede {
+  color: var(--soft);
+  font: 400 clamp(16px, 1.4vw, 18px)/1.55 var(--sans);
+}
+@media (max-width: 760px) {
+  .page {
+    padding-top: 28px;
+  }
+}

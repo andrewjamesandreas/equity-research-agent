@@ -1,0 +1,33 @@
+{
+  "source": "https://site.financialmodelingprep.com/developer/docs/stable/income-statement",
+  "retrieved_on": "2026-10-18",
+  "scope": "Abridged public endpoint example, not a live authenticated response. FY evidence only: no quarterly duration convention or start date is supplied. Quarter variations in tests are synthetic, not recorded evidence.",
+  "additional_sources_checked": [
+    {
+      "source": "https://site.financialmodelingprep.com/developer/docs/parsing-statements",
+      "finding": "Describes statement extraction and derived-field formulas; does not specify discrete-quarter versus cumulative-YTD selection."
+    },
+    {
+      "source": "https://github.com/FinancialModelingPrep/income-statement-api",
+      "finding": "Lists an example quarterly request, but its response example is an FY RY.TO row."
+    },
+    {
+      "source": "https://site.financialmodelingprep.com/insights/data/screening-models/how-to-construct-transparent-value-momentum-and-quality-factors-from",
+      "finding": "Illustrative factor-model article sums four quarterly income records. It supplies no representative quarterly raw response or endpoint duration guarantee."
+    }
+  ],
+  "response": [
+    {
+      "date": "2025-09-27",
+      "symbol": "AAPL",
+      "reportedCurrency": "USD",
+      "filingDate": "2025-10-31",
+      "fiscalYear": "2025",
+      "period": "FY",
+      "revenue": 416161000000,
+      "operatingIncome": 133050000000,
+      "netIncome": 112010000000,
+      "weightedAverageShsOutDil": 15004697000
+    }
+  ]
+}

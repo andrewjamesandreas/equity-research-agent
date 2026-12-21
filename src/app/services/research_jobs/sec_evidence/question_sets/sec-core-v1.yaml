@@ -1,0 +1,619 @@
+set_id: sec-core
+version: v1
+
+questions:
+  - question_id: q01-business-model
+    category: business_and_economics
+    research_question: >-
+      How does the company make money?
+    answer_guidance: >-
+      Describe the company's business model, principal products and services,
+      revenue streams, operating segments, and geographic markets. Quantify
+      each where disclosed and explain any material changes from prior periods.
+    queries:
+      - question_id: q01-business-model
+        query_id: q01-query-01
+        query: >-
+          Business model, principal products and services, sources of revenue,
+          operating segments, geographic markets, and how the company generates
+          revenue and profit.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q01-business-model
+        query_id: q01-query-02
+        query: >-
+          Material changes to the business model, products and services,
+          revenue streams, segments, or geographic markets since the annual
+          report.
+        result_limit: 6
+        filters:
+          form_type: 10-Q
+
+  - question_id: q02-revenue-drivers
+    category: business_and_economics
+    research_question: >-
+      What are the key operating drivers of revenue?
+    answer_guidance: >-
+      Identify the primary revenue drivers, including price, volume, customer
+      growth, units sold, subscriptions, utilization, market share,
+      acquisitions, foreign exchange, or other relevant operating metrics.
+      Quantify their contribution where disclosed.
+    queries:
+      - question_id: q02-revenue-drivers
+        query_id: q02-query-01
+        query: >-
+          Key operating drivers of revenue including price, volume, unit sales,
+          customers, subscribers, usage, utilization, market share,
+          acquisitions, product mix, and foreign exchange.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q02-revenue-drivers
+        query_id: q02-query-02
+        query: >-
+          Current-period changes in revenue drivers, operating metrics, price,
+          volume, customer activity, usage, mix, acquisitions, and foreign
+          exchange.
+        result_limit: 8
+        filters:
+          form_type: 10-Q
+
+  - question_id: q03-segment-economics
+    category: business_and_economics
+    research_question: >-
+      What are the company's major segments, and how are their economics changing?
+    answer_guidance: >-
+      For each reportable segment, identify revenue, growth, operating income or
+      margin, assets, and other disclosed KPIs. Explain which segments are
+      growing or shrinking and which are driving changes in consolidated results.
+    queries:
+      - question_id: q03-segment-economics
+        query_id: q03-query-01
+        query: >-
+          Reportable segments, segment revenue, operating income, profit margin,
+          assets, key performance indicators, and contribution to consolidated
+          results.
+        result_limit: 10
+        filters:
+          form_type: 10-K
+      - question_id: q03-segment-economics
+        query_id: q03-query-02
+        query: >-
+          Year-over-year and sequential changes in segment revenue, segment
+          profit, margins, assets, and operating performance.
+        result_limit: 8
+        filters:
+          form_type: 10-Q
+
+  - question_id: q04-customer-concentration
+    category: business_and_economics
+    research_question: >-
+      Who are the company's customers, and how concentrated is the business?
+    answer_guidance: >-
+      Describe the primary customer groups, end markets, and distribution
+      channels. Identify material customer concentration, contracts, and
+      dependence on specific customers, suppliers, distributors, or partners,
+      including changes in those dependencies.
+    queries:
+      - question_id: q04-customer-concentration
+        query_id: q04-query-01
+        query: >-
+          Customer groups, end markets, distribution channels, major customers,
+          customer concentration, percentage of revenue, significant contracts,
+          and dependence on suppliers, distributors, or partners.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q04-customer-concentration
+        query_id: q04-query-02
+        query: >-
+          Changes in customer concentration, major customer relationships, end
+          markets, distribution arrangements, supplier dependencies, and partner
+          relationships.
+        result_limit: 6
+        filters:
+          form_type: 10-Q
+
+  - question_id: q05-competitive-positioning
+    category: business_and_economics
+    research_question: >-
+      What does management disclose about the competitive environment and the company's competitive positioning?
+    answer_guidance: >-
+      Identify principal competitors, sources of competition, claimed
+      competitive advantages, barriers to entry, market position, and factors
+      affecting the company's ability to compete. Distinguish management's
+      claims from objective facts disclosed in the filings.
+    queries:
+      - question_id: q05-competitive-positioning
+        query_id: q05-query-01
+        query: >-
+          Competitive environment, principal competitors, bases of competition,
+          market position, competitive strengths, barriers to entry, and factors
+          affecting the ability to compete.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q05-competitive-positioning
+        query_id: q05-query-02
+        query: >-
+          Material changes in competition, pricing pressure, market share,
+          competitive threats, new entrants, substitutes, and the company's
+          competitive position.
+        result_limit: 6
+        filters:
+          form_type: 10-Q
+
+  - question_id: q06-revenue-change
+    category: financial_performance
+    research_question: >-
+      What explains the company's recent revenue growth or decline?
+    answer_guidance: >-
+      Explain year-over-year and sequential revenue changes, separating price,
+      volume, mix, acquisitions or divestitures, foreign exchange, and other
+      factors wherever disclosed.
+    queries:
+      - question_id: q06-revenue-change
+        query_id: q06-query-01
+        query: >-
+          Explanation of annual revenue growth or decline, including price,
+          volume, mix, acquisitions, divestitures, foreign exchange, and organic
+          growth.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q06-revenue-change
+        query_id: q06-query-02
+        query: >-
+          Causes of current-quarter and year-to-date revenue changes, including
+          price, volume, product mix, acquisitions, divestitures, and foreign
+          exchange.
+        result_limit: 10
+        filters:
+          form_type: 10-Q
+
+  - question_id: q07-margin-change
+    category: financial_performance
+    research_question: >-
+      What is happening to margins, and why?
+    answer_guidance: >-
+      Explain changes in gross margin, operating margin, and other relevant
+      profitability measures. Identify positive and negative drivers including
+      pricing, input costs, labor, mix, operating leverage, restructuring, and
+      one-time items.
+    queries:
+      - question_id: q07-margin-change
+        query_id: q07-query-01
+        query: >-
+          Changes in gross margin, operating margin, and profitability caused by
+          pricing, product mix, input costs, labor, operating leverage,
+          restructuring, and unusual items.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q07-margin-change
+        query_id: q07-query-02
+        query: >-
+          Current-quarter margin expansion or contraction and the quantified
+          drivers of changes in gross profit, operating income, and segment
+          profitability.
+        result_limit: 10
+        filters:
+          form_type: 10-Q
+
+  - question_id: q08-cash-conversion
+    category: financial_performance
+    research_question: >-
+      How well are accounting earnings converting into cash?
+    answer_guidance: >-
+      Compare net income, operating cash flow, and free-cash-flow-related
+      measures across reported periods. Identify the main reasons for
+      differences, including working-capital movements, non-cash charges, and
+      unusual cash flows.
+    queries:
+      - question_id: q08-cash-conversion
+        query_id: q08-query-01
+        query: >-
+          Reconciliation of net income to operating cash flow, non-cash charges,
+          working-capital changes, capital expenditure, and free cash flow.
+        result_limit: 10
+        filters:
+          form_type: 10-K
+      - question_id: q08-cash-conversion
+        query_id: q08-query-02
+        query: >-
+          Current-period cash conversion, operating cash flow compared with net
+          income, working-capital effects, non-cash items, and unusual cash flows.
+        result_limit: 8
+        filters:
+          form_type: 10-Q
+
+  - question_id: q09-working-capital
+    category: financial_performance
+    research_question: >-
+      What is happening to working capital?
+    answer_guidance: >-
+      Describe material changes in receivables, inventories, payables, deferred
+      revenue, and other significant working-capital accounts. Explain
+      management's stated reasons and identify changes materially affecting cash
+      flow.
+    queries:
+      - question_id: q09-working-capital
+        query_id: q09-query-01
+        query: >-
+          Trends in accounts receivable, inventory, accounts payable, deferred
+          revenue, contract assets and liabilities, and other working-capital
+          accounts, including effects on cash flow.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q09-working-capital
+        query_id: q09-query-02
+        query: >-
+          Material current-period working-capital movements and management's
+          explanation for changes in receivables, inventory, payables, deferred
+          revenue, and cash conversion.
+        result_limit: 10
+        filters:
+          form_type: 10-Q
+
+  - question_id: q10-reinvestment
+    category: financial_performance
+    research_question: >-
+      What reinvestment does the business require?
+    answer_guidance: >-
+      Identify historical and planned capital expenditures, research and
+      development, capitalized development costs, and other significant
+      reinvestment requirements. Explain their purpose, trends, commitments, and
+      expected future spending.
+    queries:
+      - question_id: q10-reinvestment
+        query_id: q10-query-01
+        query: >-
+          Capital expenditures, research and development expense, capitalized
+          software or development costs, maintenance investment, growth
+          investment, and capital commitments.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q10-reinvestment
+        query_id: q10-query-02
+        query: >-
+          Current and planned capital spending, research and development,
+          investment requirements, expected capital expenditures, and changes
+          in reinvestment plans.
+        result_limit: 8
+        filters:
+          form_type: 10-Q
+
+  - question_id: q11-liquidity-leverage
+    category: balance_sheet_and_capital_allocation
+    research_question: >-
+      What is the company's liquidity and financial leverage position?
+    answer_guidance: >-
+      Summarize cash and equivalents, debt, net debt, available credit
+      facilities, and major liquidity sources. Identify management's assessment
+      of liquidity and material changes since prior reporting periods.
+    queries:
+      - question_id: q11-liquidity-leverage
+        query_id: q11-query-01
+        query: >-
+          Cash and cash equivalents, total debt, net debt, leverage, revolving
+          credit facilities, borrowing capacity, liquidity sources, and ability
+          to meet obligations.
+        result_limit: 10
+        filters:
+          form_type: 10-K
+      - question_id: q11-liquidity-leverage
+        query_id: q11-query-02
+        query: >-
+          Current liquidity and leverage, changes in cash and borrowings,
+          availability under credit facilities, liquidity outlook, and ability
+          to fund operations.
+        result_limit: 10
+        filters:
+          form_type: 10-Q
+
+  - question_id: q12-debt-refinancing
+    category: balance_sheet_and_capital_allocation
+    research_question: >-
+      What debt obligations and refinancing risks does the company face?
+    answer_guidance: >-
+      Identify material borrowings, interest rates, fixed versus floating
+      exposure, maturity dates, covenants, collateral, and refinancing needs.
+      Highlight significant maturities or covenant constraints.
+    queries:
+      - question_id: q12-debt-refinancing
+        query_id: q12-query-01
+        query: >-
+          Debt instruments, principal amounts, interest rates, fixed and
+          floating-rate exposure, maturity schedule, collateral, guarantees,
+          covenants, and refinancing requirements.
+        result_limit: 10
+        filters:
+          form_type: 10-K
+      - question_id: q12-debt-refinancing
+        query_id: q12-query-02
+        query: >-
+          New borrowings, debt repayments, covenant compliance, upcoming debt
+          maturities, interest-rate exposure, refinancing activity, and changes
+          in credit terms.
+        result_limit: 8
+        filters:
+          form_type: 10-Q
+
+  - question_id: q13-capital-allocation
+    category: balance_sheet_and_capital_allocation
+    research_question: >-
+      How is management allocating capital?
+    answer_guidance: >-
+      Describe capital allocation across organic investment, acquisitions, debt
+      repayment, dividends, share repurchases, and other uses. Quantify recent
+      activity and identify management's stated priorities.
+    queries:
+      - question_id: q13-capital-allocation
+        query_id: q13-query-01
+        query: >-
+          Capital-allocation strategy and priorities across organic investment,
+          capital expenditures, acquisitions, debt repayment, dividends, and
+          share repurchases.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q13-capital-allocation
+        query_id: q13-query-02
+        query: >-
+          Current-period uses of capital, investments, acquisitions, debt
+          reduction, dividends, repurchases, and changes to capital-allocation
+          priorities.
+        result_limit: 8
+        filters:
+          form_type: 10-Q
+
+  - question_id: q14-share-count-dilution
+    category: balance_sheet_and_capital_allocation
+    research_question: >-
+      How is the share count changing and why?
+    answer_guidance: >-
+      Identify changes in diluted shares outstanding and explain contributions
+      from stock-based compensation, employee issuance, acquisitions, equity
+      raises, and repurchases. Quantify stock-based compensation and repurchase
+      activity where available.
+    queries:
+      - question_id: q14-share-count-dilution
+        query_id: q14-query-01
+        query: >-
+          Basic and diluted weighted-average shares, shares outstanding,
+          stock-based compensation, equity awards, option dilution, share
+          issuance, equity financing, and share repurchases.
+        result_limit: 10
+        filters:
+          form_type: 10-K
+      - question_id: q14-share-count-dilution
+        query_id: q14-query-02
+        query: >-
+          Current-period change in share count and dilution from compensation,
+          employee plans, acquisitions, equity issuance, and the offset from
+          share repurchases.
+        result_limit: 8
+        filters:
+          form_type: 10-Q
+
+  - question_id: q15-corporate-transactions
+    category: balance_sheet_and_capital_allocation
+    research_question: >-
+      What acquisitions, divestitures, or other major investments has the company made?
+    answer_guidance: >-
+      Identify material acquisitions, divestitures, joint ventures, and
+      investments. Summarize consideration, financing, strategic rationale,
+      acquired revenue or profit where disclosed, goodwill and intangibles
+      created, and subsequent impairments or performance commentary.
+    queries:
+      - question_id: q15-corporate-transactions
+        query_id: q15-query-01
+        query: >-
+          Acquisitions, divestitures, joint ventures, and major investments,
+          including purchase consideration, financing, strategic rationale,
+          goodwill, intangible assets, and acquired financial contribution.
+        result_limit: 10
+        filters:
+          form_type: 10-K
+      - question_id: q15-corporate-transactions
+        query_id: q15-query-02
+        query: >-
+          Recently completed or pending acquisitions, disposals, investments,
+          purchase accounting, integration, performance, impairment, and changes
+          to previously announced transactions.
+        result_limit: 10
+        filters:
+          form_type: 10-Q
+      - question_id: q15-corporate-transactions
+        query_id: q15-query-03
+        query: >-
+          Material definitive agreements, acquisition or disposition
+          announcements, transaction consideration, financing, closing terms,
+          and termination of material agreements.
+        result_limit: 8
+        filters:
+          form_type: 8-K
+
+  - question_id: q16-accounting-judgments
+    category: accounting_quality_and_risk
+    research_question: >-
+      What accounting judgments have the greatest impact on reported results?
+    answer_guidance: >-
+      Identify significant policies, estimates, and judgments affecting earnings,
+      assets, or liabilities, including revenue recognition, reserves,
+      impairments, useful lives, fair values, and tax assumptions. Identify
+      material changes in these assumptions.
+    queries:
+      - question_id: q16-accounting-judgments
+        query_id: q16-query-01
+        query: >-
+          Critical accounting estimates and significant judgments involving
+          revenue recognition, reserves, impairment tests, useful lives, fair
+          value measurements, taxes, contingencies, and estimation uncertainty.
+        result_limit: 10
+        filters:
+          form_type: 10-K
+      - question_id: q16-accounting-judgments
+        query_id: q16-query-02
+        query: >-
+          Changes in accounting policies, critical estimates, assumptions,
+          reserves, impairment analysis, fair values, tax judgments, and the
+          financial-statement effect of those changes.
+        result_limit: 8
+        filters:
+          form_type: 10-Q
+
+  - question_id: q17-unusual-items
+    category: accounting_quality_and_risk
+    research_question: >-
+      What unusual, non-recurring, or management-adjusted items affect reported earnings?
+    answer_guidance: >-
+      Identify restructuring, impairments, litigation expenses,
+      acquisition-related costs, asset sales, fair-value changes, and other
+      unusual items. Identify management's non-GAAP adjustments and reconcile
+      them to GAAP where disclosed.
+    queries:
+      - question_id: q17-unusual-items
+        query_id: q17-query-01
+        query: >-
+          Unusual or non-recurring charges and gains, restructuring, impairment,
+          litigation, acquisition costs, asset sales, fair-value changes, and
+          reconciliation of non-GAAP measures to GAAP.
+        result_limit: 10
+        filters:
+          form_type: 10-K
+      - question_id: q17-unusual-items
+        query_id: q17-query-02
+        query: >-
+          Current-period unusual items and management adjustments affecting net
+          income, earnings per share, operating income, adjusted earnings, or
+          comparability with prior periods.
+        result_limit: 10
+        filters:
+          form_type: 10-Q
+      - question_id: q17-unusual-items
+        query_id: q17-query-03
+        query: >-
+          Earnings release non-GAAP adjustments, reconciliation to GAAP,
+          restructuring charges, impairments, transaction costs, and other
+          items excluded from adjusted results.
+        result_limit: 8
+        filters:
+          form_type: 8-K
+
+  - question_id: q18-material-risks
+    category: accounting_quality_and_risk
+    research_question: >-
+      What are the company's most material risks, and what has changed?
+    answer_guidance: >-
+      Identify material business, financial, operational, regulatory,
+      technological, cybersecurity, and market risks. Highlight risks that are
+      new, removed, expanded, or materially changed relative to earlier filings.
+    queries:
+      - question_id: q18-material-risks
+        query_id: q18-query-01
+        query: >-
+          Most material business, financial, operational, regulatory,
+          technological, cybersecurity, legal, supply-chain, and market risk
+          factors that could adversely affect the company.
+        result_limit: 12
+        filters:
+          form_type: 10-K
+      - question_id: q18-material-risks
+        query_id: q18-query-02
+        query: >-
+          New, removed, expanded, or materially changed risk factors,
+          uncertainties, cybersecurity risks, legal matters, regulatory risks,
+          and threats to results or liquidity.
+        result_limit: 10
+        filters:
+          form_type: 10-Q
+      - question_id: q18-material-risks
+        query_id: q18-query-03
+        query: >-
+          Material cybersecurity incident, litigation, regulatory action,
+          operational disruption, default, impairment, or other event that
+          changes the company's risk profile.
+        result_limit: 8
+        filters:
+          form_type: 8-K
+
+  - question_id: q19-management-outlook
+    category: outlook_and_change
+    research_question: >-
+      What does management say about the outlook for the business?
+    answer_guidance: >-
+      Identify disclosed expectations, guidance, targets, forecasts, planned
+      investments, and anticipated business conditions. Extract underlying
+      assumptions and identify changes from prior guidance or commentary.
+    queries:
+      - question_id: q19-management-outlook
+        query_id: q19-query-01
+        query: >-
+          Management outlook, expectations, long-term targets, forecasts,
+          anticipated market conditions, planned investment, and assumptions
+          about future revenue, costs, margins, and cash flow.
+        result_limit: 8
+        filters:
+          form_type: 10-K
+      - question_id: q19-management-outlook
+        query_id: q19-query-02
+        query: >-
+          Current guidance for revenue, margins, earnings, cash flow, and capital
+          spending; assumptions underlying guidance; and changes from prior
+          expectations.
+        result_limit: 10
+        filters:
+          form_type: 10-Q
+      - question_id: q19-management-outlook
+        query_id: q19-query-03
+        query: >-
+          Earnings guidance, revised or withdrawn outlook, financial targets,
+          forecast assumptions, and management commentary about future business
+          conditions.
+        result_limit: 10
+        filters:
+          form_type: 8-K
+
+  - question_id: q20-material-developments
+    category: outlook_and_change
+    research_question: >-
+      What material developments have occurred since the previous reporting period?
+    answer_guidance: >-
+      Identify material new developments in the latest 10-Q and subsequent 8-K
+      filings, including earnings, guidance, transactions, financing, material
+      contracts, leadership changes, restructurings, litigation, regulation,
+      impairments, and other significant events. Explain what changed relative
+      to previously disclosed information.
+    queries:
+      - question_id: q20-material-developments
+        query_id: q20-query-01
+        query: >-
+          Material developments and changes since the previous annual or
+          quarterly report, including results, outlook, operations, financing,
+          transactions, litigation, regulation, restructuring, and impairments.
+        result_limit: 12
+        filters:
+          form_type: 10-Q
+      - question_id: q20-material-developments
+        query_id: q20-query-02
+        query: >-
+          Material agreements, acquisitions, dispositions, financing,
+          securities issuance, defaults, impairments, leadership changes,
+          auditor changes, restructuring, litigation, regulation, and other
+          reportable events since the latest periodic filing.
+        result_limit: 15
+        filters:
+          form_type: 8-K
+      - question_id: q20-material-developments
+        query_id: q20-query-03
+        query: >-
+          Earnings results, updated guidance, revised outlook, investor
+          presentation, or other new quantitative and qualitative information
+          furnished after the latest periodic report.
+        result_limit: 10
+        filters:
+          form_type: 8-K

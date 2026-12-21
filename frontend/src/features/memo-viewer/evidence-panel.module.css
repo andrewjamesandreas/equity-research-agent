@@ -1,0 +1,117 @@
+/* Citation panel parts. Each part spans the panel between hairlines. */
+.heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.views button {
+  padding: 4px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  background: var(--surface);
+  color: var(--muted);
+  font: 400 13px/1.4 var(--sans);
+  cursor: pointer;
+}
+
+.views button:hover {
+  color: var(--ink);
+}
+
+.views button[aria-pressed="true"] {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 8px minmax(0, 1fr);
+  column-gap: 22px;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.marker {
+  width: 8px;
+  height: 8px;
+  margin-top: 7px;
+  border: 1px solid var(--cobalt);
+  border-radius: 1px;
+}
+
+.step[data-first] .marker {
+  background: var(--cobalt);
+}
+
+.step p {
+  margin: 0;
+}
+
+.stepTitle {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.step .stepBody {
+  margin-top: 4px;
+  color: var(--soft);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+}
+
+.step .stepMeta {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.section {
+  padding: 18px 22px;
+}
+
+.section .label {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font: 400 13px/1.5 var(--sans);
+}
+
+.adjacent {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 22px;
+  border-top: 1px solid var(--line);
+}
+
+.adjacent button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: 400 14px/1.5 var(--sans);
+  cursor: pointer;
+}
+
+.previous {
+  color: var(--muted);
+}
+
+.next {
+  margin-left: auto;
+  color: var(--ink);
+}
+
+.adjacent button:hover {
+  color: var(--cobalt);
+}

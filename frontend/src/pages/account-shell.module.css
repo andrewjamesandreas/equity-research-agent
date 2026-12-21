@@ -1,0 +1,118 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 100vh;
+  background: var(--paper);
+}
+/* The statement panel inverts the palette so shared pieces such as the brand follow it. */
+.statement {
+  --ink: #ffffff;
+  --soft: #c4c9d3;
+  --muted: #8d93a0;
+  --line: #2a2e37;
+  display: flex;
+  flex-direction: column;
+  padding: 72px 72px 72px;
+  background: #0b0d12;
+  color: var(--ink);
+}
+.pitch {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 520px;
+  padding: 48px 0;
+}
+.headline {
+  font: 600 clamp(2.5rem, 4vw, 3.5rem)/1.04 var(--sans);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.lede {
+  margin-top: 28px;
+  color: var(--soft);
+  font: 400 18px/1.55 var(--sans);
+}
+.figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 32px 0 0;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+.figures div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+.figures dt {
+  margin-top: 8px;
+  color: var(--muted);
+  font: 400 13px/1.3 var(--sans);
+}
+.figures dd {
+  margin: 0;
+  font: 400 30px/1.1 var(--sans);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.sources {
+  color: var(--muted);
+  font: 400 13px/1.5 var(--sans);
+}
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 72px 32px;
+}
+.form {
+  width: min(100%, 420px);
+}
+.form h1 {
+  font: 600 clamp(2rem, 3vw, 2.25rem)/1.15 var(--sans);
+  letter-spacing: -0.02em;
+}
+.description {
+  margin-top: 18px;
+  color: var(--soft);
+  font: 400 15px/1.6 var(--sans);
+}
+.form :global(.access-note) a {
+  color: var(--ink);
+}
+.form > :global(form),
+.form > :global(.feedback) {
+  margin-top: 24px;
+}
+.form > :global(.feedback) + :global(.feedback),
+.form > :global(.feedback) + :global(form) {
+  margin-top: 0;
+}
+
+@media (max-width: 760px) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+  .statement {
+    padding: 24px 16px 32px;
+  }
+  .pitch {
+    padding: 40px 0 0;
+  }
+  .headline {
+    font-size: 2rem;
+  }
+  .lede,
+  .figures,
+  .sources {
+    display: none;
+  }
+  .main {
+    align-items: flex-start;
+    padding: 36px 16px 48px;
+  }
+}

@@ -1,0 +1,45 @@
+/* Side panels of a saved memo: citation counts and gaps to watch. */
+.counts {
+  margin: 0;
+}
+.counts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  font: 400 14px/1.4 var(--sans);
+}
+.counts div:last-child {
+  padding-bottom: 0;
+}
+.counts dt {
+  color: var(--ink);
+}
+.counts dd {
+  margin: 0;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.note {
+  color: var(--soft);
+  font: 400 14px/1.6 var(--sans);
+}
+.link {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--cobalt);
+  font: 400 14px/1.4 var(--sans);
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* The outline already links these sections on narrow screens. */
+@media (max-width: 760px) {
+  :global(.public-tabs) .sectionTab {
+    display: none;
+  }
+}

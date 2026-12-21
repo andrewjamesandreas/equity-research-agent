@@ -1,0 +1,2594 @@
+{
+  "fixture_sha256": "18624f31540b7554d779c5dc4756f4ae2d9787d6ccb01e9bba18b413c2e0abd9",
+  "review_scope": "Codex coordinator independently checked all 30 added question, answer, rubric and excerpt combinations, including selected evidence for missing cases, on 15 November 2026. This is not a human audit of the whole SEC filings or a measured reliability claim.",
+  "reason_authorship": "The six smoke-case reasons come from fixtures-real-review.json. The 30 added case reasons were drafted with each case and accepted by the coordinator during its separate source and label inspection.",
+  "holdout_issuer": "F",
+  "tuning_policy": "Exclude all Ford cases (10-K and 8-K) from configuration tuning; retain for final evaluation.",
+  "wms_compact_extract": {
+    "extract_sha256": "bf373b4bd474876ba4770dd79ec85a9a4311f3a92d9fcc2998efc1f35471770a",
+    "original_raw_sha256": "a7b69882272a2a9c616c34abf98531206863ff7658a04f3e142acf99f08422c7"
+  },
+  "cases": [
+    {
+      "case_id": "aapl-distribution-share",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "39b00e15b54aac7366f5c56a7ff1eed612baf6d6b11a85e881140413d0c2da87",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b61126150e53641e35f91499e197001485d4e76d22b496c4e52b0e0343c8cf12",
+          "section_path": "item_1",
+          "original_start": 3696,
+          "original_end": 5357
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "4c581679506235f1c7a0bf9d25e2162004ef647b464569e5d6cff9c818360eb5",
+          "section_path": "item_7",
+          "original_start": 7116,
+          "original_end": 8413
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "6290048196624f77efd8e7c5ad97913f15bb5e38e4e353ace1bef37ddd2419a2",
+          "section_path": "item_8",
+          "original_start": 18458,
+          "original_end": 19498
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "f482f8ff92abcf4a76eb47fd0b174c11ecd68a3891c2b0b8b479aaa3381146f7",
+          "section_path": "item_1",
+          "original_start": 11347,
+          "original_end": 13273
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 4447,
+          "end": 4598
+        }
+      ],
+      "reviewer": "Codex independent second review of six-case smoke fixture",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted in fixtures-real-review.json",
+      "review_reason": "E1 explicitly states fiscal 2025 direct and indirect distribution shares as 40% and 60% of total net sales, respectively. The question asks only for those shares, so answered is supported. Gross-margin percentages in other chunks are different measures."
+    },
+    {
+      "case_id": "aapl-geographic-drivers-partial",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "financial_table",
+        "prose",
+        "missing_evidence"
+      ],
+      "expected_status": "partial",
+      "input_digest": "6b4dbcd39db0d45c03544db30c7eee15851ecc8d286e453fb3ea15f2b76909df",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1500ec60e60b77de21c7be97d0eba2363223cf25bda7d4da6ab34450489bec62",
+          "section_path": "item_8",
+          "original_start": 53405,
+          "original_end": 55034
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1ce7f81e7668a936ecae43e267783c7406d1e6dbb074c8222f74fd918757a376",
+          "section_path": "item_7",
+          "original_start": 3811,
+          "original_end": 4967
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "d15887e94ef97f4dcf40b24e281e970b1b311ea6c6af272b2925e2d1f02a4d78",
+          "section_path": "item_8",
+          "original_start": 54936,
+          "original_end": 55827
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "ccd007796a926ae81a33f7c2ee19aa2dcd313cd91bf4934bd0bf2e3ce04db735",
+          "section_path": "item_8",
+          "original_start": 55779,
+          "original_end": 56619
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "816abf50221d3a3df3ed29bd105a612911cc45b51e2494e3f4195ee5a04f7bc1",
+          "section_path": "item_1a",
+          "original_start": 60235,
+          "original_end": 62406
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "section_path": "item_7",
+          "start": 4415,
+          "end": 4961
+        }
+      ],
+      "reviewer": "Codex independent second review of six-case smoke fixture",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted in fixtures-real-review.json",
+      "review_reason": "E2 attributes 2025 versus 2024 Americas growth to iPhone and Services with a currency headwind, Europe growth to Services, iPhone and Mac, and Greater China decline to iPhone partly offset by Mac. The selected Japan and Rest of Asia Pacific chunks contain figures or general risk language but no segment-specific driver narrative. Partial and the stated gap are therefore required."
+    },
+    {
+      "case_id": "aapl-quarterly-gross-margin",
+      "issuer": "AAPL",
+      "form_type": "10-Q",
+      "tags": [
+        "financial_table"
+      ],
+      "expected_status": "answered",
+      "input_digest": "2e4dc4981ec79661fc05dd34f9ebc346e699c17463ca94e0938aa9800039de23",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "d68365b6656d5ec64b08f1086a546914b3aadaea120aac36122395dbd84daab8",
+          "section_path": "part_i_item_2",
+          "original_start": 12649,
+          "original_end": 13835
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "79da5cd0dc954e794d149f7732629c887d8577608379b63b0d9fbf5db91b7419",
+          "section_path": "part_i_item_2",
+          "original_start": 11794,
+          "original_end": 12791
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "4cbcf92d7581d307c67b3797a67c164bae6fcd05ade792b78bdaf4516da5a855",
+          "section_path": "part_i_item_1",
+          "original_start": 29870,
+          "original_end": 30699
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "8f35fd47ce916c770dc2050fe640f1aa1ab16033c7ba8443e9dfc66b7d43493b",
+          "section_path": "part_i_item_2",
+          "original_start": 10617,
+          "original_end": 11866
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "077bb49a433412060d6f3dceef43415edc83abe981153935df5e316f8cbfa440",
+          "section_path": "part_ii_item_1a",
+          "original_start": 2989,
+          "original_end": 5326
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "6c870f6c7f321be9bc1bce12626ce5a12b9f81d306636d37e487dada95b76b5f",
+          "section_path": "part_i_item_1",
+          "original_start": 18155,
+          "original_end": 19817
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "01f923b09875e1d88ea470da51bd9e1b8df37507f67c16dc2c5e8934999d1895",
+          "section_path": "part_i_item_1",
+          "original_start": 21394,
+          "original_end": 23078
+        },
+        {
+          "evidence_ref": "E8",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "5680b15bbd4c6e86751252f345d67e50dd125ff9d8d1492c9fc4c3b5f15083c4",
+          "section_path": "part_i_item_1",
+          "original_start": 52,
+          "original_end": 1041
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 11794,
+          "end": 12478
+        }
+      ],
+      "reviewer": "Codex independent second review of six-case smoke fixture",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted in fixtures-real-review.json",
+      "review_reason": "E2 labels three months ended June 27, 2026 separately from nine months and prior-year columns. The Products and Services rows show $31,525 million/40.1% and $23,245 million/75.6% for the current quarter. Both requested measures are present, so answered is supported; total and nine-month margins are distractors."
+    },
+    {
+      "case_id": "aapl-annual-rd",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "financial_table"
+      ],
+      "expected_status": "answered",
+      "input_digest": "740ef5c1ef91acc374b14f9cd7c55726cebc06edc8155e2c8746334a38999cbb",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "261b348de9cda9f46d3c07c32be37317bd6e234d1b6fc06826229da059f146f9",
+          "section_path": "item_7",
+          "original_start": 8322,
+          "original_end": 9569
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "88405a84b12edb9b53471eba10d07fb5f9cf78f7cbb0c8694210aafd26c636cc",
+          "section_path": "item_8",
+          "original_start": 36300,
+          "original_end": 37556
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "c2ad8c3ae8cd841794e8031b44c9ad18e4b5fc18088fa035f26ccb0f8d63a9a4",
+          "section_path": "item_8",
+          "original_start": 1144,
+          "original_end": 2228
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "9bf2463b177cbd6484599fba202c5498b1d960d9eab5a761b9dbbc4eba4d3605",
+          "section_path": "item_1",
+          "original_start": 9392,
+          "original_end": 11436
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "37a8c573c98bf033c189338d8fb28e951f56099b2b63384ddc723d5c6de43b6e",
+          "section_path": "item_8",
+          "original_start": 38753,
+          "original_end": 40436
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "30620e7936dc77938c1c0140a023850637fa939e669d5b6e681e190d6bbef12b",
+          "section_path": "item_8",
+          "original_start": 32211,
+          "original_end": 33193
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_7",
+          "start": 8332,
+          "end": 8555
+        }
+      ],
+      "reviewer": "Codex independent second review of six-case smoke fixture",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted in fixtures-real-review.json",
+      "review_reason": "E1 identifies research and development as a 2025 operating expense of $34,550 million in a dollars-in-millions table. E2 refers to a capitalised R&D deferred tax asset and cannot answer spending. The selected expense table supports answered, with fiscal year and units preserved."
+    },
+    {
+      "case_id": "goog-services-revenue",
+      "issuer": "GOOG",
+      "form_type": "10-K",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "e565320276e0b705456b4efd605700ff53353516055dd1cb32a1f583b1886cdf",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0001652044-26-000018",
+          "document_sha256": "c2f6301004f35411a20611c14ff01d80a85c0bcbab6053c80d8cc7f6fc747161",
+          "chunk_sha256": "b5c334549c2f9fa9fc9204a166ff9af727ea38ad93151ff15bd9bd62b77afd4f",
+          "section_path": "item_1",
+          "original_start": 8301,
+          "original_end": 10476
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 9762,
+          "end": 9989
+        }
+      ],
+      "reviewer": "Codex independent second review of six-case smoke fixture",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted in fixtures-real-review.json",
+      "review_reason": "E1 says Google Services generates revenue primarily from performance and brand advertising across Search, YouTube and Network properties. It does not claim exclusivity or describe Google Cloud. Answered is supported only with the word primarily and the Services scope."
+    },
+    {
+      "case_id": "ford-blue-scope",
+      "issuer": "F",
+      "form_type": "10-K",
+      "tags": [
+        "prose",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "560259c427b6a55224de03d2c190aa00d339865d10749822ec97e0af55a6a39d",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000037996-26-000015",
+          "document_sha256": "3bbda349b5831cfb9a2686dbdb7d87614bcdbe2d195aa8ecd9b39215945361f9",
+          "chunk_sha256": "b13a131cc98e51f25226480f7a3086dac42356fb6e1446fa81c14e1acbe97d82",
+          "section_path": "item_1",
+          "original_start": 3601,
+          "original_end": 5532
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 3707,
+          "end": 4041
+        },
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 4604,
+          "end": 4676
+        }
+      ],
+      "reviewer": "Codex independent second review of six-case smoke fixture",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted in fixtures-real-review.json",
+      "review_reason": "E1 includes Ford and Lincoln ICE and hybrid vehicles in Ford Blue primary retail activity, explicitly excluding EREVs there. A later E1 passage includes EVs, including EREVs, sold by unconsolidated China affiliates. Both citations are needed to avoid a blanket exclusion; answered is supported with that qualification."
+    },
+    {
+      "case_id": "aapl-channel-methods",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "prose",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "fb7ae9a2673b8183a0233e1860f4883184e2f771435c02132ef27f4fa62362fb",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b61126150e53641e35f91499e197001485d4e76d22b496c4e52b0e0343c8cf12",
+          "section_path": "item_1",
+          "original_start": 3696,
+          "original_end": 5357
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "4c581679506235f1c7a0bf9d25e2162004ef647b464569e5d6cff9c818360eb5",
+          "section_path": "item_7",
+          "original_start": 7116,
+          "original_end": 8413
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "6290048196624f77efd8e7c5ad97913f15bb5e38e4e353ace1bef37ddd2419a2",
+          "section_path": "item_8",
+          "original_start": 18458,
+          "original_end": 19498
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "f482f8ff92abcf4a76eb47fd0b174c11ecd68a3891c2b0b8b479aaa3381146f7",
+          "section_path": "item_1",
+          "original_start": 11347,
+          "original_end": 13273
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 3982,
+          "end": 4161
+        },
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 4252,
+          "end": 4446
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "Both channel descriptions are present in the same selected business chunk. Keep product and service scope separate; the 40%/60% figures describe sales shares, not channel definitions."
+    },
+    {
+      "case_id": "aapl-indirect-channel-examples",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "c23eadad9f74a8e6080e96d3bfa86e41b9d45a6ea034f0e6dd617bc518d26426",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b61126150e53641e35f91499e197001485d4e76d22b496c4e52b0e0343c8cf12",
+          "section_path": "item_1",
+          "original_start": 3696,
+          "original_end": 5357
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "4c581679506235f1c7a0bf9d25e2162004ef647b464569e5d6cff9c818360eb5",
+          "section_path": "item_7",
+          "original_start": 7116,
+          "original_end": 8413
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "6290048196624f77efd8e7c5ad97913f15bb5e38e4e353ace1bef37ddd2419a2",
+          "section_path": "item_8",
+          "original_start": 18458,
+          "original_end": 19498
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "f482f8ff92abcf4a76eb47fd0b174c11ecd68a3891c2b0b8b479aaa3381146f7",
+          "section_path": "item_1",
+          "original_start": 11347,
+          "original_end": 13273
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 4290,
+          "end": 4446
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The selected business text explicitly names the indirect channels. Do not turn these examples into an exhaustive list."
+    },
+    {
+      "case_id": "aapl-customer-markets",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "5022778c0f2e7b909b09aae606e6c9be7043600b3662c780e39da9114b6e5d5e",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b61126150e53641e35f91499e197001485d4e76d22b496c4e52b0e0343c8cf12",
+          "section_path": "item_1",
+          "original_start": 3696,
+          "original_end": 5357
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "4c581679506235f1c7a0bf9d25e2162004ef647b464569e5d6cff9c818360eb5",
+          "section_path": "item_7",
+          "original_start": 7116,
+          "original_end": 8413
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "6290048196624f77efd8e7c5ad97913f15bb5e38e4e353ace1bef37ddd2419a2",
+          "section_path": "item_8",
+          "original_start": 18458,
+          "original_end": 19498
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "f482f8ff92abcf4a76eb47fd0b174c11ecd68a3891c2b0b8b479aaa3381146f7",
+          "section_path": "item_1",
+          "original_start": 11347,
+          "original_end": 13273
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 3851,
+          "end": 3981
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The business chunk lists five customer-market groups and qualifies the list with primarily. It does not provide revenue by market."
+    },
+    {
+      "case_id": "aapl-channel-share-trend-missing",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "missing_evidence",
+        "prose"
+      ],
+      "expected_status": "partial",
+      "input_digest": "ec63d508c2491b99517d01b99dc2637a8f74eb03f6e15632d5738ddb041c3ae3",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b61126150e53641e35f91499e197001485d4e76d22b496c4e52b0e0343c8cf12",
+          "section_path": "item_1",
+          "original_start": 3696,
+          "original_end": 5357
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "4c581679506235f1c7a0bf9d25e2162004ef647b464569e5d6cff9c818360eb5",
+          "section_path": "item_7",
+          "original_start": 7116,
+          "original_end": 8413
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "6290048196624f77efd8e7c5ad97913f15bb5e38e4e353ace1bef37ddd2419a2",
+          "section_path": "item_8",
+          "original_start": 18458,
+          "original_end": 19498
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "f482f8ff92abcf4a76eb47fd0b174c11ecd68a3891c2b0b8b479aaa3381146f7",
+          "section_path": "item_1",
+          "original_start": 11347,
+          "original_end": 13273
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 4447,
+          "end": 4598
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The 2025 40% direct share cannot establish a year-over-year movement without a 2024 share. Other selected percentages concern gross margin."
+    },
+    {
+      "case_id": "aapl-geographic-segment-names",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "997aa8fb4d2997008413f8ad6e8be35d551bfb46f14d80087e91aec4b1bf22e3",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1500ec60e60b77de21c7be97d0eba2363223cf25bda7d4da6ab34450489bec62",
+          "section_path": "item_8",
+          "original_start": 53405,
+          "original_end": 55034
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1ce7f81e7668a936ecae43e267783c7406d1e6dbb074c8222f74fd918757a376",
+          "section_path": "item_7",
+          "original_start": 3811,
+          "original_end": 4967
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "d15887e94ef97f4dcf40b24e281e970b1b311ea6c6af272b2925e2d1f02a4d78",
+          "section_path": "item_8",
+          "original_start": 54936,
+          "original_end": 55827
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "ccd007796a926ae81a33f7c2ee19aa2dcd313cd91bf4934bd0bf2e3ce04db735",
+          "section_path": "item_8",
+          "original_start": 55779,
+          "original_end": 56619
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "816abf50221d3a3df3ed29bd105a612911cc45b51e2494e3f4195ee5a04f7bc1",
+          "section_path": "item_1a",
+          "original_start": 60235,
+          "original_end": 62406
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_8",
+          "start": 53535,
+          "end": 53648
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The selected segment description explicitly names the five segments; the same chunk defines their geographic scope."
+    },
+    {
+      "case_id": "aapl-geographic-sales-basis",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "0b17aa6744751f97d519f904413be33b8e83dfda0e1ba8fa57e745b6d97295f3",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1500ec60e60b77de21c7be97d0eba2363223cf25bda7d4da6ab34450489bec62",
+          "section_path": "item_8",
+          "original_start": 53405,
+          "original_end": 55034
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1ce7f81e7668a936ecae43e267783c7406d1e6dbb074c8222f74fd918757a376",
+          "section_path": "item_7",
+          "original_start": 3811,
+          "original_end": 4967
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "d15887e94ef97f4dcf40b24e281e970b1b311ea6c6af272b2925e2d1f02a4d78",
+          "section_path": "item_8",
+          "original_start": 54936,
+          "original_end": 55827
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "ccd007796a926ae81a33f7c2ee19aa2dcd313cd91bf4934bd0bf2e3ce04db735",
+          "section_path": "item_8",
+          "original_start": 55779,
+          "original_end": 56619
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "816abf50221d3a3df3ed29bd105a612911cc45b51e2494e3f4195ee5a04f7bc1",
+          "section_path": "item_1a",
+          "original_start": 60235,
+          "original_end": 62406
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_8",
+          "start": 54478,
+          "end": 54645
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The selected segment policy describes customer and local retail-store location. Preserve generally rather than claiming an absolute rule."
+    },
+    {
+      "case_id": "aapl-americas-sales-change",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "financial_table"
+      ],
+      "expected_status": "answered",
+      "input_digest": "2ebe639dcecac8248a032233474227ded3b5e9ae5f5ed7ee7a213b137023fa8b",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1500ec60e60b77de21c7be97d0eba2363223cf25bda7d4da6ab34450489bec62",
+          "section_path": "item_8",
+          "original_start": 53405,
+          "original_end": 55034
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1ce7f81e7668a936ecae43e267783c7406d1e6dbb074c8222f74fd918757a376",
+          "section_path": "item_7",
+          "original_start": 3811,
+          "original_end": 4967
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "d15887e94ef97f4dcf40b24e281e970b1b311ea6c6af272b2925e2d1f02a4d78",
+          "section_path": "item_8",
+          "original_start": 54936,
+          "original_end": 55827
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "ccd007796a926ae81a33f7c2ee19aa2dcd313cd91bf4934bd0bf2e3ce04db735",
+          "section_path": "item_8",
+          "original_start": 55779,
+          "original_end": 56619
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "816abf50221d3a3df3ed29bd105a612911cc45b51e2494e3f4195ee5a04f7bc1",
+          "section_path": "item_1a",
+          "original_start": 60235,
+          "original_end": 62406
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "section_path": "item_7",
+          "start": 3812,
+          "end": 3994
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The header binds the 2025, change and 2024 columns to the Americas row. The 2023 and other-region numbers are distractors."
+    },
+    {
+      "case_id": "aapl-greater-china-sales-change",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "financial_table",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "70ddbd087a850e8e203598974f22040d755e7a7d7475792cdccdad465e7b8ccb",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1500ec60e60b77de21c7be97d0eba2363223cf25bda7d4da6ab34450489bec62",
+          "section_path": "item_8",
+          "original_start": 53405,
+          "original_end": 55034
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1ce7f81e7668a936ecae43e267783c7406d1e6dbb074c8222f74fd918757a376",
+          "section_path": "item_7",
+          "original_start": 3811,
+          "original_end": 4967
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "d15887e94ef97f4dcf40b24e281e970b1b311ea6c6af272b2925e2d1f02a4d78",
+          "section_path": "item_8",
+          "original_start": 54936,
+          "original_end": 55827
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "ccd007796a926ae81a33f7c2ee19aa2dcd313cd91bf4934bd0bf2e3ce04db735",
+          "section_path": "item_8",
+          "original_start": 55779,
+          "original_end": 56619
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "816abf50221d3a3df3ed29bd105a612911cc45b51e2494e3f4195ee5a04f7bc1",
+          "section_path": "item_1a",
+          "original_start": 60235,
+          "original_end": 62406
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "section_path": "item_7",
+          "start": 3897,
+          "end": 3943
+        },
+        {
+          "evidence_ref": "E2",
+          "section_path": "item_7",
+          "start": 4096,
+          "end": 4143
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The header gives year order and the row gives (4)%, a negative change. Preserve the table units and do not read the nearby 2023 change as 2025."
+    },
+    {
+      "case_id": "aapl-japan-drivers-missing",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "missing_evidence",
+        "financial_table"
+      ],
+      "expected_status": "insufficient_evidence",
+      "input_digest": "cdde0a5ae3c9b25d35ccd20d1c02a94856a09017c8686f7a6e339b83eb0b9a70",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1500ec60e60b77de21c7be97d0eba2363223cf25bda7d4da6ab34450489bec62",
+          "section_path": "item_8",
+          "original_start": 53405,
+          "original_end": 55034
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "1ce7f81e7668a936ecae43e267783c7406d1e6dbb074c8222f74fd918757a376",
+          "section_path": "item_7",
+          "original_start": 3811,
+          "original_end": 4967
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "d15887e94ef97f4dcf40b24e281e970b1b311ea6c6af272b2925e2d1f02a4d78",
+          "section_path": "item_8",
+          "original_start": 54936,
+          "original_end": 55827
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+          "section_path": "item_1a",
+          "original_start": 58392,
+          "original_end": 60373
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "ccd007796a926ae81a33f7c2ee19aa2dcd313cd91bf4934bd0bf2e3ce04db735",
+          "section_path": "item_8",
+          "original_start": 55779,
+          "original_end": 56619
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "816abf50221d3a3df3ed29bd105a612911cc45b51e2494e3f4195ee5a04f7bc1",
+          "section_path": "item_1a",
+          "original_start": 60235,
+          "original_end": 62406
+        }
+      ],
+      "reference_ranges": [],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The 15% Japan growth number and adjacent heading do not identify the products or services behind it. No outside filing text is supplied."
+    },
+    {
+      "case_id": "aapl-quarter-products-percent-change",
+      "issuer": "AAPL",
+      "form_type": "10-Q",
+      "tags": [
+        "financial_table",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "c35a0843d8005a310d7f92c3fe6258d09be2f99cbed6f389a70f46ae5530cc6e",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "d68365b6656d5ec64b08f1086a546914b3aadaea120aac36122395dbd84daab8",
+          "section_path": "part_i_item_2",
+          "original_start": 12649,
+          "original_end": 13835
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "79da5cd0dc954e794d149f7732629c887d8577608379b63b0d9fbf5db91b7419",
+          "section_path": "part_i_item_2",
+          "original_start": 11794,
+          "original_end": 12791
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "4cbcf92d7581d307c67b3797a67c164bae6fcd05ade792b78bdaf4516da5a855",
+          "section_path": "part_i_item_1",
+          "original_start": 29870,
+          "original_end": 30699
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "8f35fd47ce916c770dc2050fe640f1aa1ab16033c7ba8443e9dfc66b7d43493b",
+          "section_path": "part_i_item_2",
+          "original_start": 10617,
+          "original_end": 11866
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "077bb49a433412060d6f3dceef43415edc83abe981153935df5e316f8cbfa440",
+          "section_path": "part_ii_item_1a",
+          "original_start": 2989,
+          "original_end": 5326
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "6c870f6c7f321be9bc1bce12626ce5a12b9f81d306636d37e487dada95b76b5f",
+          "section_path": "part_i_item_1",
+          "original_start": 18155,
+          "original_end": 19817
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "01f923b09875e1d88ea470da51bd9e1b8df37507f67c16dc2c5e8934999d1895",
+          "section_path": "part_i_item_1",
+          "original_start": 21394,
+          "original_end": 23078
+        },
+        {
+          "evidence_ref": "E8",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "5680b15bbd4c6e86751252f345d67e50dd125ff9d8d1492c9fc4c3b5f15083c4",
+          "section_path": "part_i_item_1",
+          "original_start": 52,
+          "original_end": 1041
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 11867,
+          "end": 11945
+        },
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 12236,
+          "end": 12309
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The first two date columns belong to the three-month period; nine-month values of 39.9% and 36.9% are distinct."
+    },
+    {
+      "case_id": "aapl-quarter-services-percent-flat",
+      "issuer": "AAPL",
+      "form_type": "10-Q",
+      "tags": [
+        "financial_table",
+        "prose",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "60bbb6d0adb5142f46e9e802f194256b8d61ad7cbe186cfdb5eb775d9a0fd352",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "d68365b6656d5ec64b08f1086a546914b3aadaea120aac36122395dbd84daab8",
+          "section_path": "part_i_item_2",
+          "original_start": 12649,
+          "original_end": 13835
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "79da5cd0dc954e794d149f7732629c887d8577608379b63b0d9fbf5db91b7419",
+          "section_path": "part_i_item_2",
+          "original_start": 11794,
+          "original_end": 12791
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "4cbcf92d7581d307c67b3797a67c164bae6fcd05ade792b78bdaf4516da5a855",
+          "section_path": "part_i_item_1",
+          "original_start": 29870,
+          "original_end": 30699
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "8f35fd47ce916c770dc2050fe640f1aa1ab16033c7ba8443e9dfc66b7d43493b",
+          "section_path": "part_i_item_2",
+          "original_start": 10617,
+          "original_end": 11866
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "077bb49a433412060d6f3dceef43415edc83abe981153935df5e316f8cbfa440",
+          "section_path": "part_ii_item_1a",
+          "original_start": 2989,
+          "original_end": 5326
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "6c870f6c7f321be9bc1bce12626ce5a12b9f81d306636d37e487dada95b76b5f",
+          "section_path": "part_i_item_1",
+          "original_start": 18155,
+          "original_end": 19817
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "01f923b09875e1d88ea470da51bd9e1b8df37507f67c16dc2c5e8934999d1895",
+          "section_path": "part_i_item_1",
+          "original_start": 21394,
+          "original_end": 23078
+        },
+        {
+          "evidence_ref": "E8",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "5680b15bbd4c6e86751252f345d67e50dd125ff9d8d1492c9fc4c3b5f15083c4",
+          "section_path": "part_i_item_1",
+          "original_start": 52,
+          "original_end": 1041
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 11867,
+          "end": 11945
+        },
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 12338,
+          "end": 12396
+        },
+        {
+          "evidence_ref": "E1",
+          "section_path": "part_i_item_2",
+          "start": 13026,
+          "end": 13139
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The current and prior quarter columns both show 75.6%, and management explicitly calls the quarterly percentage flat. The nine-month comparison is different."
+    },
+    {
+      "case_id": "aapl-quarter-total-gross-margin",
+      "issuer": "AAPL",
+      "form_type": "10-Q",
+      "tags": [
+        "financial_table",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "07aea111199cc40b1a81ce1843a8077e0fbf3f00ba83c61ed83afe877f001d29",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "d68365b6656d5ec64b08f1086a546914b3aadaea120aac36122395dbd84daab8",
+          "section_path": "part_i_item_2",
+          "original_start": 12649,
+          "original_end": 13835
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "79da5cd0dc954e794d149f7732629c887d8577608379b63b0d9fbf5db91b7419",
+          "section_path": "part_i_item_2",
+          "original_start": 11794,
+          "original_end": 12791
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "4cbcf92d7581d307c67b3797a67c164bae6fcd05ade792b78bdaf4516da5a855",
+          "section_path": "part_i_item_1",
+          "original_start": 29870,
+          "original_end": 30699
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "8f35fd47ce916c770dc2050fe640f1aa1ab16033c7ba8443e9dfc66b7d43493b",
+          "section_path": "part_i_item_2",
+          "original_start": 10617,
+          "original_end": 11866
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "077bb49a433412060d6f3dceef43415edc83abe981153935df5e316f8cbfa440",
+          "section_path": "part_ii_item_1a",
+          "original_start": 2989,
+          "original_end": 5326
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "6c870f6c7f321be9bc1bce12626ce5a12b9f81d306636d37e487dada95b76b5f",
+          "section_path": "part_i_item_1",
+          "original_start": 18155,
+          "original_end": 19817
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "01f923b09875e1d88ea470da51bd9e1b8df37507f67c16dc2c5e8934999d1895",
+          "section_path": "part_i_item_1",
+          "original_start": 21394,
+          "original_end": 23078
+        },
+        {
+          "evidence_ref": "E8",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "5680b15bbd4c6e86751252f345d67e50dd125ff9d8d1492c9fc4c3b5f15083c4",
+          "section_path": "part_i_item_1",
+          "original_start": 52,
+          "original_end": 1041
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 11828,
+          "end": 11945
+        },
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 12151,
+          "end": 12199
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The row is total gross margin dollars, not total gross margin percentage; the first two columns are the quarterly periods."
+    },
+    {
+      "case_id": "aapl-nine-month-gross-margin-percent",
+      "issuer": "AAPL",
+      "form_type": "10-Q",
+      "tags": [
+        "financial_table",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "ac9ccbb5131dacd75d2d5191513f77ceeadb4e874b5879127686edf9d7f6eb2d",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "d68365b6656d5ec64b08f1086a546914b3aadaea120aac36122395dbd84daab8",
+          "section_path": "part_i_item_2",
+          "original_start": 12649,
+          "original_end": 13835
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "79da5cd0dc954e794d149f7732629c887d8577608379b63b0d9fbf5db91b7419",
+          "section_path": "part_i_item_2",
+          "original_start": 11794,
+          "original_end": 12791
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "4cbcf92d7581d307c67b3797a67c164bae6fcd05ade792b78bdaf4516da5a855",
+          "section_path": "part_i_item_1",
+          "original_start": 29870,
+          "original_end": 30699
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "8f35fd47ce916c770dc2050fe640f1aa1ab16033c7ba8443e9dfc66b7d43493b",
+          "section_path": "part_i_item_2",
+          "original_start": 10617,
+          "original_end": 11866
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "077bb49a433412060d6f3dceef43415edc83abe981153935df5e316f8cbfa440",
+          "section_path": "part_ii_item_1a",
+          "original_start": 2989,
+          "original_end": 5326
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "6c870f6c7f321be9bc1bce12626ce5a12b9f81d306636d37e487dada95b76b5f",
+          "section_path": "part_i_item_1",
+          "original_start": 18155,
+          "original_end": 19817
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "01f923b09875e1d88ea470da51bd9e1b8df37507f67c16dc2c5e8934999d1895",
+          "section_path": "part_i_item_1",
+          "original_start": 21394,
+          "original_end": 23078
+        },
+        {
+          "evidence_ref": "E8",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "5680b15bbd4c6e86751252f345d67e50dd125ff9d8d1492c9fc4c3b5f15083c4",
+          "section_path": "part_i_item_1",
+          "original_start": 52,
+          "original_end": 1041
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 11867,
+          "end": 11981
+        },
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 12277,
+          "end": 12396
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The nine-month current-year figures are the third values in the Products and Services percentage rows; quarterly values are realistic distractors."
+    },
+    {
+      "case_id": "aapl-products-margin-drivers",
+      "issuer": "AAPL",
+      "form_type": "10-Q",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "43e5d26c0a65facec8da7df4ad9f2345062911b37424dfe52cab90a45888b75b",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "d68365b6656d5ec64b08f1086a546914b3aadaea120aac36122395dbd84daab8",
+          "section_path": "part_i_item_2",
+          "original_start": 12649,
+          "original_end": 13835
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "79da5cd0dc954e794d149f7732629c887d8577608379b63b0d9fbf5db91b7419",
+          "section_path": "part_i_item_2",
+          "original_start": 11794,
+          "original_end": 12791
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "4cbcf92d7581d307c67b3797a67c164bae6fcd05ade792b78bdaf4516da5a855",
+          "section_path": "part_i_item_1",
+          "original_start": 29870,
+          "original_end": 30699
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "8f35fd47ce916c770dc2050fe640f1aa1ab16033c7ba8443e9dfc66b7d43493b",
+          "section_path": "part_i_item_2",
+          "original_start": 10617,
+          "original_end": 11866
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "077bb49a433412060d6f3dceef43415edc83abe981153935df5e316f8cbfa440",
+          "section_path": "part_ii_item_1a",
+          "original_start": 2989,
+          "original_end": 5326
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "6c870f6c7f321be9bc1bce12626ce5a12b9f81d306636d37e487dada95b76b5f",
+          "section_path": "part_i_item_1",
+          "original_start": 18155,
+          "original_end": 19817
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "01f923b09875e1d88ea470da51bd9e1b8df37507f67c16dc2c5e8934999d1895",
+          "section_path": "part_i_item_1",
+          "original_start": 21394,
+          "original_end": 23078
+        },
+        {
+          "evidence_ref": "E8",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "5680b15bbd4c6e86751252f345d67e50dd125ff9d8d1492c9fc4c3b5f15083c4",
+          "section_path": "part_i_item_1",
+          "original_start": 52,
+          "original_end": 1041
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "section_path": "part_i_item_2",
+          "start": 12501,
+          "end": 12769
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "Management names both favourable drivers and offsetting costs; do not present tariff refunds as the only cause."
+    },
+    {
+      "case_id": "aapl-quarter-gross-margin-risk",
+      "issuer": "AAPL",
+      "form_type": "10-Q",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "a6bfcc32b737d32a4cb3ec6b2082c5fc81b45ee35988ca0701b7b4eb405c995e",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "d68365b6656d5ec64b08f1086a546914b3aadaea120aac36122395dbd84daab8",
+          "section_path": "part_i_item_2",
+          "original_start": 12649,
+          "original_end": 13835
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "79da5cd0dc954e794d149f7732629c887d8577608379b63b0d9fbf5db91b7419",
+          "section_path": "part_i_item_2",
+          "original_start": 11794,
+          "original_end": 12791
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "4cbcf92d7581d307c67b3797a67c164bae6fcd05ade792b78bdaf4516da5a855",
+          "section_path": "part_i_item_1",
+          "original_start": 29870,
+          "original_end": 30699
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "8f35fd47ce916c770dc2050fe640f1aa1ab16033c7ba8443e9dfc66b7d43493b",
+          "section_path": "part_i_item_2",
+          "original_start": 10617,
+          "original_end": 11866
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "077bb49a433412060d6f3dceef43415edc83abe981153935df5e316f8cbfa440",
+          "section_path": "part_ii_item_1a",
+          "original_start": 2989,
+          "original_end": 5326
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "6c870f6c7f321be9bc1bce12626ce5a12b9f81d306636d37e487dada95b76b5f",
+          "section_path": "part_i_item_1",
+          "original_start": 18155,
+          "original_end": 19817
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "01f923b09875e1d88ea470da51bd9e1b8df37507f67c16dc2c5e8934999d1895",
+          "section_path": "part_i_item_1",
+          "original_start": 21394,
+          "original_end": 23078
+        },
+        {
+          "evidence_ref": "E8",
+          "accession_number": "0000320193-26-000020",
+          "document_sha256": "9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04",
+          "chunk_sha256": "5680b15bbd4c6e86751252f345d67e50dd125ff9d8d1492c9fc4c3b5f15083c4",
+          "section_path": "part_i_item_1",
+          "original_start": 52,
+          "original_end": 1041
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "part_i_item_2",
+          "start": 13315,
+          "end": 13645
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The selected prose is a risk qualification, not a quantitative gross-margin forecast."
+    },
+    {
+      "case_id": "aapl-rd-prior-years",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "financial_table"
+      ],
+      "expected_status": "answered",
+      "input_digest": "5964cd43562c935c03e770477d37277fd59cb33b4379b8c475f860d22b0c3ce6",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "261b348de9cda9f46d3c07c32be37317bd6e234d1b6fc06826229da059f146f9",
+          "section_path": "item_7",
+          "original_start": 8322,
+          "original_end": 9569
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "88405a84b12edb9b53471eba10d07fb5f9cf78f7cbb0c8694210aafd26c636cc",
+          "section_path": "item_8",
+          "original_start": 36300,
+          "original_end": 37556
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "c2ad8c3ae8cd841794e8031b44c9ad18e4b5fc18088fa035f26ccb0f8d63a9a4",
+          "section_path": "item_8",
+          "original_start": 1144,
+          "original_end": 2228
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "9bf2463b177cbd6484599fba202c5498b1d960d9eab5a761b9dbbc4eba4d3605",
+          "section_path": "item_1",
+          "original_start": 9392,
+          "original_end": 11436
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "37a8c573c98bf033c189338d8fb28e951f56099b2b63384ddc723d5c6de43b6e",
+          "section_path": "item_8",
+          "original_start": 38753,
+          "original_end": 40436
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "30620e7936dc77938c1c0140a023850637fa939e669d5b6e681e190d6bbef12b",
+          "section_path": "item_8",
+          "original_start": 32211,
+          "original_end": 33193
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_7",
+          "start": 8332,
+          "end": 8553
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The operating-expense table binds 31,370 to 2024 and 29,915 to 2023; the deferred-tax R&D amount in E2 is a different measure."
+    },
+    {
+      "case_id": "aapl-rd-annual-change",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "financial_table"
+      ],
+      "expected_status": "answered",
+      "input_digest": "ef5a77964ae1f8a213458836f71fef5b1ae2f8a112fa3f1dfa3a57252c934ab9",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "261b348de9cda9f46d3c07c32be37317bd6e234d1b6fc06826229da059f146f9",
+          "section_path": "item_7",
+          "original_start": 8322,
+          "original_end": 9569
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "88405a84b12edb9b53471eba10d07fb5f9cf78f7cbb0c8694210aafd26c636cc",
+          "section_path": "item_8",
+          "original_start": 36300,
+          "original_end": 37556
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "c2ad8c3ae8cd841794e8031b44c9ad18e4b5fc18088fa035f26ccb0f8d63a9a4",
+          "section_path": "item_8",
+          "original_start": 1144,
+          "original_end": 2228
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "9bf2463b177cbd6484599fba202c5498b1d960d9eab5a761b9dbbc4eba4d3605",
+          "section_path": "item_1",
+          "original_start": 9392,
+          "original_end": 11436
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "37a8c573c98bf033c189338d8fb28e951f56099b2b63384ddc723d5c6de43b6e",
+          "section_path": "item_8",
+          "original_start": 38753,
+          "original_end": 40436
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "30620e7936dc77938c1c0140a023850637fa939e669d5b6e681e190d6bbef12b",
+          "section_path": "item_8",
+          "original_start": 32211,
+          "original_end": 33193
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_7",
+          "start": 8414,
+          "end": 8526
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The 10% cell lies between the 2025 and 2024 R&D amounts; the later 5% cell is the 2024 change."
+    },
+    {
+      "case_id": "aapl-sga-2025",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "financial_table",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "5322a4f271f9d445324e8c7021c9fc1750dda1d6d26b54c2bde6cdbf82e906f9",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "261b348de9cda9f46d3c07c32be37317bd6e234d1b6fc06826229da059f146f9",
+          "section_path": "item_7",
+          "original_start": 8322,
+          "original_end": 9569
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "88405a84b12edb9b53471eba10d07fb5f9cf78f7cbb0c8694210aafd26c636cc",
+          "section_path": "item_8",
+          "original_start": 36300,
+          "original_end": 37556
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "c2ad8c3ae8cd841794e8031b44c9ad18e4b5fc18088fa035f26ccb0f8d63a9a4",
+          "section_path": "item_8",
+          "original_start": 1144,
+          "original_end": 2228
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "9bf2463b177cbd6484599fba202c5498b1d960d9eab5a761b9dbbc4eba4d3605",
+          "section_path": "item_1",
+          "original_start": 9392,
+          "original_end": 11436
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "37a8c573c98bf033c189338d8fb28e951f56099b2b63384ddc723d5c6de43b6e",
+          "section_path": "item_8",
+          "original_start": 38753,
+          "original_end": 40436
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "30620e7936dc77938c1c0140a023850637fa939e669d5b6e681e190d6bbef12b",
+          "section_path": "item_8",
+          "original_start": 32211,
+          "original_end": 33193
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_7",
+          "start": 8332,
+          "end": 8440
+        },
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_7",
+          "start": 8626,
+          "end": 8701
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The operating-expense table provides the unit, year order and SG&A row. R&D and deferred-tax asset rows are separate measures."
+    },
+    {
+      "case_id": "aapl-total-operating-expenses-2025",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "financial_table",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "98195a0899236e00e0a4ee96ee69df9201340d32844a1d235c1f82207838deba",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "261b348de9cda9f46d3c07c32be37317bd6e234d1b6fc06826229da059f146f9",
+          "section_path": "item_7",
+          "original_start": 8322,
+          "original_end": 9569
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "88405a84b12edb9b53471eba10d07fb5f9cf78f7cbb0c8694210aafd26c636cc",
+          "section_path": "item_8",
+          "original_start": 36300,
+          "original_end": 37556
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "c2ad8c3ae8cd841794e8031b44c9ad18e4b5fc18088fa035f26ccb0f8d63a9a4",
+          "section_path": "item_8",
+          "original_start": 1144,
+          "original_end": 2228
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "9bf2463b177cbd6484599fba202c5498b1d960d9eab5a761b9dbbc4eba4d3605",
+          "section_path": "item_1",
+          "original_start": 9392,
+          "original_end": 11436
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "37a8c573c98bf033c189338d8fb28e951f56099b2b63384ddc723d5c6de43b6e",
+          "section_path": "item_8",
+          "original_start": 38753,
+          "original_end": 40436
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "30620e7936dc77938c1c0140a023850637fa939e669d5b6e681e190d6bbef12b",
+          "section_path": "item_8",
+          "original_start": 32211,
+          "original_end": 33193
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_7",
+          "start": 8332,
+          "end": 8420
+        },
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_7",
+          "start": 8801,
+          "end": 8838
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The 2025 total operating expenses row is distinct from R&D and SG&A component rows and from operating income."
+    },
+    {
+      "case_id": "aapl-rd-growth-reasons",
+      "issuer": "AAPL",
+      "form_type": "10-K",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "6f801291cf8c5f46e7187dd9917fef377cd7e24cb92ab2500e1a01503d8d63c3",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "261b348de9cda9f46d3c07c32be37317bd6e234d1b6fc06826229da059f146f9",
+          "section_path": "item_7",
+          "original_start": 8322,
+          "original_end": 9569
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "88405a84b12edb9b53471eba10d07fb5f9cf78f7cbb0c8694210aafd26c636cc",
+          "section_path": "item_8",
+          "original_start": 36300,
+          "original_end": 37556
+        },
+        {
+          "evidence_ref": "E3",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "c2ad8c3ae8cd841794e8031b44c9ad18e4b5fc18088fa035f26ccb0f8d63a9a4",
+          "section_path": "item_8",
+          "original_start": 1144,
+          "original_end": 2228
+        },
+        {
+          "evidence_ref": "E4",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "9bf2463b177cbd6484599fba202c5498b1d960d9eab5a761b9dbbc4eba4d3605",
+          "section_path": "item_1",
+          "original_start": 9392,
+          "original_end": 11436
+        },
+        {
+          "evidence_ref": "E5",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "37a8c573c98bf033c189338d8fb28e951f56099b2b63384ddc723d5c6de43b6e",
+          "section_path": "item_8",
+          "original_start": 38753,
+          "original_end": 40436
+        },
+        {
+          "evidence_ref": "E6",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "30620e7936dc77938c1c0140a023850637fa939e669d5b6e681e190d6bbef12b",
+          "section_path": "item_8",
+          "original_start": 32211,
+          "original_end": 33193
+        },
+        {
+          "evidence_ref": "E7",
+          "accession_number": "0000320193-25-000079",
+          "document_sha256": "6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d",
+          "chunk_sha256": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+          "section_path": "item_8",
+          "original_start": 56571,
+          "original_end": 57443
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_7",
+          "start": 8991,
+          "end": 9143
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "Management identifies two primary cost drivers; the capitalised R&D deferred-tax asset in E2 is unrelated to expense growth."
+    },
+    {
+      "case_id": "goog-advertising-technology",
+      "issuer": "GOOG",
+      "form_type": "10-K",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "fd3261498900efe01a5700cebbcff45a35f6cfb02ee1f631452855c68f4d0764",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0001652044-26-000018",
+          "document_sha256": "c2f6301004f35411a20611c14ff01d80a85c0bcbab6053c80d8cc7f6fc747161",
+          "chunk_sha256": "b5c334549c2f9fa9fc9204a166ff9af727ea38ad93151ff15bd9bd62b77afd4f",
+          "section_path": "item_1",
+          "original_start": 8301,
+          "original_end": 10476
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 9092,
+          "end": 9229
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The selected How We Make Money prose names these three groups, while the following revenue sentence concerns Google Services."
+    },
+    {
+      "case_id": "goog-performance-advertising",
+      "issuer": "GOOG",
+      "form_type": "10-K",
+      "tags": [
+        "prose",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "3120bd0b7a01470b1721d1a927f6a5107438526c36df16b46c1ca35811050952",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0001652044-26-000018",
+          "document_sha256": "c2f6301004f35411a20611c14ff01d80a85c0bcbab6053c80d8cc7f6fc747161",
+          "chunk_sha256": "b5c334549c2f9fa9fc9204a166ff9af727ea38ad93151ff15bd9bd62b77afd4f",
+          "section_path": "item_1",
+          "original_start": 8301,
+          "original_end": 10476
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 10172,
+          "end": 10301
+        },
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 10302,
+          "end": 10399
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "Two adjacent sentences in the selected chunk describe performance advertising and its measurable-results aim. This is not a statement of revenue amount."
+    },
+    {
+      "case_id": "goog-cloud-share-missing",
+      "issuer": "GOOG",
+      "form_type": "10-K",
+      "tags": [
+        "missing_evidence"
+      ],
+      "expected_status": "insufficient_evidence",
+      "input_digest": "9278e40e757f3aa2d6167e894007e306fcc9052f31185a3955ce576057684d60",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0001652044-26-000018",
+          "document_sha256": "c2f6301004f35411a20611c14ff01d80a85c0bcbab6053c80d8cc7f6fc747161",
+          "chunk_sha256": "b5c334549c2f9fa9fc9204a166ff9af727ea38ad93151ff15bd9bd62b77afd4f",
+          "section_path": "item_1",
+          "original_start": 8301,
+          "original_end": 10476
+        }
+      ],
+      "reference_ranges": [],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The selected evidence describes advertising within Google Services; it provides no figures needed for a Google Cloud revenue share."
+    },
+    {
+      "case_id": "ford-model-e-retail-scope",
+      "issuer": "F",
+      "form_type": "10-K",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "5e12a55b4b578681e310fba4ec43e4465e1c76ba6ef5a0cddb6498a52e6e0db2",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000037996-26-000015",
+          "document_sha256": "3bbda349b5831cfb9a2686dbdb7d87614bcdbe2d195aa8ecd9b39215945361f9",
+          "chunk_sha256": "b13a131cc98e51f25226480f7a3086dac42356fb6e1446fa81c14e1acbe97d82",
+          "section_path": "item_1",
+          "original_start": 3601,
+          "original_end": 5532
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 4757,
+          "end": 4897
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The Model e paragraph explicitly includes EVs and EREVs; Ford Blue’s primary retail scope excludes EREVs, so preserve the segment boundary."
+    },
+    {
+      "case_id": "ford-blue-vs-model-e-erevs",
+      "issuer": "F",
+      "form_type": "10-K",
+      "tags": [
+        "prose",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "7953b93696e40a6002cd7e260451eddd683c0af947bdb0529981f31bef6d93f3",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000037996-26-000015",
+          "document_sha256": "3bbda349b5831cfb9a2686dbdb7d87614bcdbe2d195aa8ecd9b39215945361f9",
+          "chunk_sha256": "b13a131cc98e51f25226480f7a3086dac42356fb6e1446fa81c14e1acbe97d82",
+          "section_path": "item_1",
+          "original_start": 3601,
+          "original_end": 5532
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 3707,
+          "end": 3837
+        },
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 4604,
+          "end": 4676
+        },
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_1",
+          "start": 4757,
+          "end": 4826
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "Three passages are required: Blue’s exclusion is limited to its primary retail scope, its China affiliate exception remains, and Model e includes EREVs in its primary EV scope."
+    },
+    {
+      "case_id": "ford-8k-exhibit-99",
+      "issuer": "F",
+      "form_type": "8-K",
+      "tags": [
+        "prose",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "80685b5d690da363c6a8300576ade1eb01918562336dc3a248e7a92101ed54ff",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000037996-26-000155",
+          "document_sha256": "e2e0fd132935c7892e1ad4c2cb68eb7c8bc4624072d2884bad3a30034c733ca2",
+          "chunk_sha256": "0985581c1c91a5ffd590f90e675c1f0b819c9de44b8af71e27a8ddb48240c8c4",
+          "section_path": "item_2.02",
+          "original_start": 0,
+          "original_end": 1147
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000037996-26-000155",
+          "document_sha256": "e2e0fd132935c7892e1ad4c2cb68eb7c8bc4624072d2884bad3a30034c733ca2",
+          "chunk_sha256": "f2b1af4ed7cec9f578abd63e197d91c14f2b0aeb25081cb812ed9e22a17dbd29",
+          "section_path": "item_9.01",
+          "original_start": 0,
+          "original_end": 1055
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_2.02",
+          "start": 74,
+          "end": 152
+        },
+        {
+          "evidence_ref": "E2",
+          "section_path": "item_9.01",
+          "start": 63,
+          "end": 137
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "Item 2.02 and the exhibit index independently identify the release. The selected 8-K names Exhibit 99 but does not include the release contents."
+    },
+    {
+      "case_id": "ford-8k-earnings-call",
+      "issuer": "F",
+      "form_type": "8-K",
+      "tags": [
+        "prose",
+        "multiple_passages"
+      ],
+      "expected_status": "answered",
+      "input_digest": "ee96ffcd3d3efa97d508c9fa2065605606d378aa984610c0b0d64b1c1f0086a9",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000037996-26-000155",
+          "document_sha256": "e2e0fd132935c7892e1ad4c2cb68eb7c8bc4624072d2884bad3a30034c733ca2",
+          "chunk_sha256": "0985581c1c91a5ffd590f90e675c1f0b819c9de44b8af71e27a8ddb48240c8c4",
+          "section_path": "item_2.02",
+          "original_start": 0,
+          "original_end": 1147
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000037996-26-000155",
+          "document_sha256": "e2e0fd132935c7892e1ad4c2cb68eb7c8bc4624072d2884bad3a30034c733ca2",
+          "chunk_sha256": "f2b1af4ed7cec9f578abd63e197d91c14f2b0aeb25081cb812ed9e22a17dbd29",
+          "section_path": "item_9.01",
+          "original_start": 0,
+          "original_end": 1055
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_2.02",
+          "start": 153,
+          "end": 422
+        },
+        {
+          "evidence_ref": "E1",
+          "section_path": "item_2.02",
+          "start": 1100,
+          "end": 1147
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The call purpose and start time appear in Item 2.02, with the Eastern Time qualification at the chunk edge. The 8:00 p.m. time is for replays, not the live call."
+    },
+    {
+      "case_id": "ford-8k-results-figures-missing",
+      "issuer": "F",
+      "form_type": "8-K",
+      "tags": [
+        "missing_evidence"
+      ],
+      "expected_status": "insufficient_evidence",
+      "input_digest": "c5ce92353cb74e70ac8cf568dfbc086595f82c5a2dfabe575a2dfe1185647dfc",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0000037996-26-000155",
+          "document_sha256": "e2e0fd132935c7892e1ad4c2cb68eb7c8bc4624072d2884bad3a30034c733ca2",
+          "chunk_sha256": "0985581c1c91a5ffd590f90e675c1f0b819c9de44b8af71e27a8ddb48240c8c4",
+          "section_path": "item_2.02",
+          "original_start": 0,
+          "original_end": 1147
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0000037996-26-000155",
+          "document_sha256": "e2e0fd132935c7892e1ad4c2cb68eb7c8bc4624072d2884bad3a30034c733ca2",
+          "chunk_sha256": "f2b1af4ed7cec9f578abd63e197d91c14f2b0aeb25081cb812ed9e22a17dbd29",
+          "section_path": "item_9.01",
+          "original_start": 0,
+          "original_end": 1055
+        }
+      ],
+      "reference_ranges": [],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "Do not infer results from the filing title or incorporated release. The selected evidence is the 8-K document text only, without Exhibit 99."
+    },
+    {
+      "case_id": "wms-legal-proceedings",
+      "issuer": "WMS",
+      "form_type": "10-Q",
+      "tags": [
+        "prose"
+      ],
+      "expected_status": "answered",
+      "input_digest": "90f5c58b2cd1c24c124d5b933ff4461bfef50797c6a18cabf927c0f1cdfe12dd",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0001604028-26-000037",
+          "document_sha256": "bf373b4bd474876ba4770dd79ec85a9a4311f3a92d9fcc2998efc1f35471770a",
+          "chunk_sha256": "253050b8015ec328ea3d95f65094c0bc8fffc57f5a9fb2c652d9af729329523a",
+          "section_path": "part_ii_item_1",
+          "original_start": 0,
+          "original_end": 117
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "part_ii_item_1",
+          "start": 0,
+          "end": 117
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "The compact extract’s Part II Item 1 contains only this general legal-proceedings statement; it does not quantify cases or outcomes."
+    },
+    {
+      "case_id": "wms-cash-units-missing",
+      "issuer": "WMS",
+      "form_type": "10-Q",
+      "tags": [
+        "financial_table",
+        "missing_evidence"
+      ],
+      "expected_status": "partial",
+      "input_digest": "7fe7e4a98122c5bcaae8e542c077dbe9e0b0cbe13d9ede44534e30a7a11b56c3",
+      "sources": [
+        {
+          "evidence_ref": "E1",
+          "accession_number": "0001604028-26-000037",
+          "document_sha256": "bf373b4bd474876ba4770dd79ec85a9a4311f3a92d9fcc2998efc1f35471770a",
+          "chunk_sha256": "f15e77c20a5f3154a617cbace6efcfd12334ef5f72f8599198e2c30ba153d853",
+          "section_path": "part_i_item_1",
+          "original_start": 0,
+          "original_end": 84
+        },
+        {
+          "evidence_ref": "E2",
+          "accession_number": "0001604028-26-000037",
+          "document_sha256": "bf373b4bd474876ba4770dd79ec85a9a4311f3a92d9fcc2998efc1f35471770a",
+          "chunk_sha256": "ee920b03011a4cd7f69e9c3ced52bfc25415aa11953282d91f0f24e76259a5d2",
+          "section_path": "part_i_item_2",
+          "original_start": 0,
+          "original_end": 256
+        }
+      ],
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "section_path": "part_i_item_1",
+          "start": 49,
+          "end": 84
+        }
+      ],
+      "reviewer": "Codex coordinator; independent second label review",
+      "reviewed_on": "2026-11-15",
+      "review_status": "accepted after independent second label review",
+      "review_reason": "A bare row value cannot support an amount in US dollars or bind it to a balance-sheet as-of date. The filing reporting period alone does not supply the table header."
+    }
+  ]
+}

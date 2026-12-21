@@ -1,0 +1,118 @@
+.page {
+  padding-top: 56px;
+}
+.record {
+  display: grid;
+  gap: 48px 72px;
+  align-items: start;
+  padding: 24px 0 96px;
+}
+.record[data-lifecycle] {
+  grid-template-columns: minmax(0, 708px) minmax(0, 460px);
+  justify-content: space-between;
+}
+.intro {
+  min-width: 0;
+  max-width: 708px;
+}
+.kicker {
+  min-height: 21px;
+  margin-bottom: 16px;
+}
+.kicker > span {
+  color: var(--muted);
+}
+.title {
+  font: 600 clamp(2.5rem, 5vw, 4.25rem)/1.04 var(--sans);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.state {
+  margin-top: 28px;
+}
+.heading {
+  font: 600 22px/1.35 var(--sans);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.state p {
+  max-width: 620px;
+  margin-top: 12px;
+  color: var(--soft);
+  font: 400 clamp(17px, 1.5vw, 19px)/1.55 var(--sans);
+}
+.state p.help {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.state :global(.button) {
+  margin-top: 24px;
+}
+.wait {
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.lifecycle {
+  min-width: 0;
+  margin-top: 4px;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+.lifecycle li {
+  padding: 22px 0 24px;
+  border-bottom: 1px solid var(--line);
+}
+.lifecycle li > span {
+  gap: 36px;
+  font-size: 17px;
+}
+.lifecycle p {
+  margin: 4px 0 0 44px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.lifecycle li[data-upcoming] > span {
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding-top: 24px;
+  }
+  .lifecycle li > span {
+    gap: 20px;
+  }
+  .lifecycle p {
+    margin-left: 28px;
+  }
+  .record,
+  .record[data-lifecycle] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    padding: 24px 0 64px;
+  }
+  .kicker {
+    margin-bottom: 12px;
+  }
+  .title {
+    font-size: clamp(2.4rem, 11vw, 3rem);
+  }
+  .state {
+    margin-top: 20px;
+  }
+}
+/* A saved memo: full-width hero, then the reading columns. */
+.saved {
+  padding-bottom: 38px;
+}
+.back {
+  align-self: center;
+}

@@ -1,0 +1,201 @@
+.section {
+  padding: 56px 0 64px;
+}
+.heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.heading h2 {
+  font: 600 clamp(24px, 2.4vw, 30px)/1.15 var(--sans);
+  letter-spacing: -0.02em;
+}
+.refresh {
+  padding: 8px 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: 400 14px/1.4 var(--sans);
+}
+.refresh:hover {
+  color: var(--ink);
+}
+.refresh span {
+  margin-left: 6px;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.table th {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font: 400 13px/1.4 var(--sans);
+  letter-spacing: normal;
+}
+.table th:nth-child(1) {
+  width: 20%;
+}
+.table th:nth-child(3) {
+  width: 18%;
+}
+.table th:nth-child(4) {
+  width: 14%;
+}
+/* Each cell carries the row's hairline and aligns to the top, so a long
+   status message grows the row rather than breaking the rule beneath it. */
+.table td {
+  padding: 22px 16px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  font: 400 14px/1.5 var(--sans);
+}
+.companyInner {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.monogram {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--surface);
+  font: 600 14px/1 var(--sans);
+}
+.names {
+  display: grid;
+  min-width: 0;
+}
+.ticker {
+  color: var(--ink);
+  font: 600 15px/1.4 var(--sans);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.ticker:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.kind {
+  color: var(--soft);
+  font-size: 14px;
+}
+.status > span {
+  font-size: 15px;
+}
+.message {
+  max-width: 440px;
+  margin-top: 6px;
+  color: var(--soft);
+  font: 400 14px/1.5 var(--sans);
+}
+.updated time {
+  color: var(--soft);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+.action {
+  text-align: right;
+  white-space: nowrap;
+}
+.open,
+.retry {
+  font-size: 15px;
+  text-decoration: none;
+}
+.open {
+  color: var(--cobalt);
+}
+.retry {
+  color: var(--soft);
+}
+.open:hover,
+.retry:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.note {
+  padding-top: 20px;
+  color: var(--muted);
+  font: 400 14px/1.5 var(--sans);
+}
+
+/* Narrow screens stack each row: ticker and date, then status and message. */
+@media (max-width: 760px) {
+  .section {
+    padding: 36px 0 40px;
+  }
+  .heading {
+    margin-bottom: 8px;
+  }
+  .head {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .table,
+  .table tbody {
+    display: block;
+  }
+  .table tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "company updated"
+      "status status"
+      "action action";
+    column-gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .table td {
+    padding: 0;
+    border: 0;
+  }
+  .company {
+    grid-area: company;
+  }
+  .updated {
+    grid-area: updated;
+  }
+  .status {
+    grid-area: status;
+    margin-top: 8px;
+  }
+  .action {
+    grid-area: action;
+    text-align: left;
+  }
+  .action:not(:empty) {
+    margin-top: 8px;
+  }
+  .monogram,
+  .kind {
+    display: none;
+  }
+  .ticker {
+    font-size: 16px;
+  }
+  .updated time {
+    font-size: 13px;
+  }
+  .status > span {
+    font-size: 15px;
+  }
+  .message {
+    font-size: 13px;
+    color: var(--muted);
+  }
+}

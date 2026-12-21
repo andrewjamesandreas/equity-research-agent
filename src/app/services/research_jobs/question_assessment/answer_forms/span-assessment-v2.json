@@ -1,0 +1,150 @@
+{
+  "$defs": {
+    "ProposedConflict": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "passage_refs": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "type": "array"
+        },
+        "resolved": {
+          "type": "boolean"
+        },
+        "explanation": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "description",
+        "passage_refs",
+        "resolved",
+        "explanation"
+      ],
+      "title": "ProposedConflict",
+      "type": "object"
+    },
+    "ProposedFinding": {
+      "additionalProperties": false,
+      "properties": {
+        "finding_ref": {
+          "type": "string"
+        },
+        "statement": {
+          "type": "string"
+        },
+        "passage_refs": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "finding_ref",
+        "statement",
+        "passage_refs"
+      ],
+      "title": "ProposedFinding",
+      "type": "object"
+    },
+    "ProposedSpanPassage": {
+      "additionalProperties": false,
+      "properties": {
+        "passage_ref": {
+          "type": "string"
+        },
+        "evidence_ref": {
+          "type": "string"
+        },
+        "span_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "passage_ref",
+        "evidence_ref",
+        "span_ids"
+      ],
+      "title": "ProposedSpanPassage",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "enum": [
+        "answered",
+        "partial",
+        "insufficient_evidence",
+        "conflicting_evidence"
+      ],
+      "type": "string"
+    },
+    "answer": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "assessment_rationale": {
+      "type": "string"
+    },
+    "missing_information": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "findings": {
+      "items": {
+        "$ref": "#/$defs/ProposedFinding"
+      },
+      "type": "array"
+    },
+    "passages": {
+      "items": {
+        "$ref": "#/$defs/ProposedSpanPassage"
+      },
+      "type": "array"
+    },
+    "conflicts": {
+      "items": {
+        "$ref": "#/$defs/ProposedConflict"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "status",
+    "answer",
+    "assessment_rationale",
+    "missing_information",
+    "limitations",
+    "findings",
+    "passages",
+    "conflicts"
+  ],
+  "title": "ProposedSpanQuestionAssessment",
+  "type": "object"
+}

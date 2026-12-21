@@ -1,0 +1,2825 @@
+fixture_id: sec-assessment-real/v1
+review_identity: Codex source-and-rubric review, 2026-11-15; real public filing chunks, assessment labels
+  not independently human-verified. AAPL retrieved inputs; GOOG/Ford curated cross-issuer controls, not
+  retrieval results.
+cases:
+- case_id: aapl-distribution-share
+  question: What share of annual sales comes from each distribution channel?
+  guidance: null
+  review_notes: Do not reverse direct and indirect or confuse channel shares with gross margin percentages
+    in distractor chunks.
+  evidence:
+  - ' with the location of the Company’s customers and distribution partners and the unique market dynamics
+    of each geographic region.
+
+    Markets and Distribution
+
+    The Company’s customers are primarily in the consumer, small and mid-sized business, education, enterprise
+    and government markets. The Company sells its products and resells third-party products in most of
+    its major markets directly to customers through its retail and online stores and its direct sales
+    force. The Company sells its services in the same markets through its various service platforms. The
+    Company also employs a variety of indirect distribution channels, such as third-party cellular network
+    carriers and other resellers, for the sale of its products and certain of its services. During 2025,
+    the Company’s net sales through its direct and indirect distribution channels accounted for 40% and
+    60%, respectively, of total net sales.
+
+    Competition
+
+    The markets for the Company’s products and services are highly competitive and are characterized by
+    aggressive price competition, downward pressure on gross margins, continual improvement in product
+    performance, and price sensitivity on the part of consumers and businesses. The markets in which the
+    Company competes are further defined by frequent introduction of new products and services, short
+    product life cycles, evolving industry standards, and rapid adoption of technological advancements
+    by competitors. Many of the Company’s competitors seek to compete primarily through aggressive pricing
+    and very low cost structures, and by imitating the Company’s products and infringing on its intellectual
+    property.
+
+    Apple Inc. | 2025 Form 10-K | 2'
+  - ' Risks
+
+    The Company’s net sales and gross margins are subject to volatility and downward pressure due to a
+    variety of factors.
+
+    The Company’s gross margins vary significantly across its products, services, geographic segments
+    and distribution channels and can change over time. The Company’s net sales and gross margins are
+    subject to volatility and downward pressure due to a variety of factors, including: continued industry-wide
+    global product pricing pressures and product pricing actions that the Company may take in response
+    to such pressures; increased competition; the Company’s ability to effectively stimulate demand for
+    certain of its products and services; compressed product life cycles; supply shortages; potential
+    increases in the cost of components, outside manufacturing services, and developing, acquiring and
+    delivering content for the Company’s services; the Company’s ability to manage product quality and
+    warranty costs effectively; shifts in the mix of products and services, or in the geographic, currency
+    or channel mix, including to the extent that regulatory changes require the Company to modify its
+    product and service offerings; fluctuations in foreign exchange rates; inflation and other macroeconomic
+    pressures; the imposition of new or increased tariffs and other trade restrictions, their overall
+    magnitude and duration, and retaliatory actions in response; and the introduction of new products
+    or services, including new products or services with lower profit margins. These and other factors
+    could have a materially adverse impact on the Company’s results of operations, financial condition
+    and stock price. Further, the Company generates a significant portion of its net sales from a single
+    product category and a decline in demand for that product could significantly impact net sales and
+    gross margins.
+
+    The Company’s financial performance is subject to risks associated with changes in the value of the
+    U.S. dollar relative to local currencies.'
+  - ' | $ | 195,201 | | | $ | 180,683 | | | $ | 169,148
+
+    Gross margin percentage: | | | | | | Products | 36.8 | % | | 37.2 | % | | 36.5 | % | Services | 75.4
+    | % | | 73.9 | % | | 70.8 | % | Total gross margin percentage | 46.9 | % | | 46.2 | % | | 44.1 | %
+
+    Products Gross Margin
+
+    Products gross margin increased during 2025 compared to 2024 primarily due to favorable costs and
+    a different mix of products, partially offset by tariff costs.
+
+    Products gross margin percentage decreased during 2025 compared to 2024 primarily due to a different
+    mix of products and tariff costs, partially offset by other favorable costs.
+
+    Services Gross Margin
+
+    Services gross margin increased during 2025 compared to 2024 primarily due to higher Services net
+    sales and a different mix of services.
+
+    Services gross margin percentage increased during 2025 compared to 2024 primarily due to a different
+    mix of services, partially offset by higher costs.
+
+    The Company’s future gross margins can be impacted by a variety of factors, as discussed in Part I,
+    Item 1A of this Form 10-K under the heading “Risk Factors.” As a result, the Company believes, in
+    general, gross margins will be subject to volatility and downward pressure.
+
+    Operating Expenses
+
+    Operating expenses for 2025, 2024 and 2023 were as follows (dollars in millions):'
+  - ' of total net sales that was previously deferred, for 2025, 2024 and 2023 (in millions):
+
+    2025 | | 2024 | | 2023 | iPhone | $ | 209,586 | | | $ | 201,183 | | | $ | 200,583 | | Mac | 33,708
+    | | | 29,984 | | | 29,357 | | iPad | 28,023 | | | 26,694 | | | 28,300 | | Wearables, Home and Accessories
+    | 35,686 | | | 37,005 | | | 39,845 | | Services (1) | 109,158 | | | 96,169 | | | 85,200 | | Total
+    net sales | $ | 416,161 | | | $ | 391,035 | | | $ | 383,285 | | | | | | | | Portion of total net sales
+    that was included in deferred revenue as of the beginning of the period | $ | 8,229 | | | $ | 7,728
+    | | | $ | 8,169
+
+    (1)Services net sales include amortization of the deferred value of services bundled in the sales
+    price of certain products.
+
+    The Company’s proportion of net sales by disaggregated revenue source was generally consistent for
+    each reportable segment in Note 13, “Segment Information and Geographic Data” for 2025, 2024 and 2023,
+    except in Greater China, where iPhone revenue represented a moderately higher proportion of net sales.'
+  - 'ative to the expected lives of its products and services.
+
+    Apple Inc. | 2025 Form 10-K | 3
+
+    In addition to Company-owned intellectual property, many of the Company’s products and services include
+    technology or intellectual property that must be licensed from third parties. It may be necessary
+    in the future to seek or renew licenses relating to various aspects of the Company’s products, processes
+    and services. While the Company has generally been able to obtain such licenses on commercially reasonable
+    terms in the past, there is no guarantee that such licenses could be obtained in the future on reasonable
+    terms or at all.
+
+    Business Seasonality and Product Introductions
+
+    The Company has historically experienced higher net sales in its first quarter compared to other quarters
+    in its fiscal year due in part to seasonal holiday demand. Additionally, new product and service introductions
+    can significantly impact net sales, cost of sales and operating expenses. The timing of product introductions
+    can also impact the Company’s net sales to its indirect distribution channels as these channels are
+    filled with new inventory following a product launch, and channel inventory of an older product often
+    declines as the launch of a newer product approaches. Net sales can also be affected when consumers
+    and distributors anticipate a product introduction.
+
+    Human Capital
+
+    The Company believes that its people play an important role in its success, and strives to attract,
+    develop and retain the best talent. The Company works to create a culture of collaboration, one where
+    people with a broad range of backgrounds and perspectives can come together to innovate and do the
+    best work of their lives. The Company is an equal opportunity employer committed to inclusion and
+    to providing a workplace free of harassment or discrimination. As of September 27, 2025, the Company
+    had approximately 166,000 full-time equivalent employees.'
+  expected_status: answered
+  required_qualifiers:
+  - Fiscal 2025; shares of total net sales, not product-only sales
+  - Direct 40%, indirect 60%; preserve the channel order
+  material_gaps: []
+  reference_proposal:
+    status: answered
+    answer: In fiscal 2025, direct and indirect channels accounted for 40% and 60% of Apple’s total net
+      sales, respectively.
+    assessment_rationale: Do not reverse direct and indirect or confuse channel shares with gross margin
+      percentages in distractor chunks.
+    missing_information: []
+    limitations: []
+    findings:
+    - finding_ref: F1
+      statement: In fiscal 2025, direct and indirect channels accounted for 40% and 60% of Apple’s total
+        net sales, respectively.
+      passage_refs:
+      - P1
+    passages:
+    - passage_ref: P1
+      evidence_ref: E1
+      exact_excerpt: During 2025, the Company’s net sales through its direct and indirect distribution
+        channels accounted for 40% and 60%, respectively, of total net sales.
+      start_offset: null
+    conflicts: []
+  recorded_source:
+    origin: Retrieval evaluation 39869c06-d8cd-4e00-86ff-acc1defaf22d; identity 7c6a439942100022545f75265a68243a25aa56dbd93cf48eca58aed9236b9df2;
+      first 8 pooled chunks in saved order (fewer if pool smaller), sec-core/v3, golden-set digest 12911d88bff6fd04a52b8fcad8976474e0d6a55ff67509cc1f76acf8ac3906f5.
+      No reretrieval or missing-context repair.
+    input:
+      context:
+        research_job_id: 00000000-0000-0000-0000-000000000001
+        owner_user_id: 00000000-0000-0000-0000-000000000002
+        ticker: AAPL
+        packet_id: 00000000-0000-0000-0000-000000000003
+        assessment_batch_id: null
+        question_execution_id: null
+        attempt_id: null
+      question:
+        question_id: q01-distribution-share-10k
+        category: business_and_economics
+        research_question: What share of annual sales comes from each distribution channel?
+        answer_guidance: null
+        queries:
+        - query: Direct versus indirect distribution percentage of annual net sales
+          result_limit: 5
+          filters:
+            accession_number: null
+            form_type: 10-K
+            filing_section: null
+          question_id: q01-distribution-share-10k
+          query_id: q01-distribution-share-10k-query-01
+          keyword_query: direct indirect distribution
+      question_set_id: sec-core
+      question_set_version: v3
+      question_set_digest: b080a0e382b18a8a193715ee69b556c6357129bc727383d4632836473226c73e
+      processing_job_id: 00000000-0000-0000-0000-000000000004
+      configuration_record_id: 00000000-0000-0000-0000-000000000005
+      configuration_execution_digest: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+      retrieval_scope_id: null
+      permitted_document_ids:
+      - 11
+      chunking_policy:
+        policy_id: sec_document
+        version: v22
+        strategy: document
+        tokenizer: cl100k_base
+        max_tokens: 400
+        overlap_tokens: 25
+      selection_k: 8
+      evidence:
+      - evidence_ref: E1
+        source:
+          chunk_id: secchunk_a2a2ab10a18e6520bd73382ca92696cfe3eee4565d404eb368e3e7e005d40df5
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' with the location of the Company’s customers and distribution partners and the unique
+            market dynamics of each geographic region.
+
+            Markets and Distribution
+
+            The Company’s customers are primarily in the consumer, small and mid-sized business, education,
+            enterprise and government markets. The Company sells its products and resells third-party
+            products in most of its major markets directly to customers through its retail and online
+            stores and its direct sales force. The Company sells its services in the same markets through
+            its various service platforms. The Company also employs a variety of indirect distribution
+            channels, such as third-party cellular network carriers and other resellers, for the sale
+            of its products and certain of its services. During 2025, the Company’s net sales through
+            its direct and indirect distribution channels accounted for 40% and 60%, respectively, of
+            total net sales.
+
+            Competition
+
+            The markets for the Company’s products and services are highly competitive and are characterized
+            by aggressive price competition, downward pressure on gross margins, continual improvement
+            in product performance, and price sensitivity on the part of consumers and businesses. The
+            markets in which the Company competes are further defined by frequent introduction of new
+            products and services, short product life cycles, evolving industry standards, and rapid adoption
+            of technological advancements by competitors. Many of the Company’s competitors seek to compete
+            primarily through aggressive pricing and very low cost structures, and by imitating the Company’s
+            products and infringing on its intellectual property.
+
+            Apple Inc. | 2025 Form 10-K | 2'
+          chunk_content_sha256: b61126150e53641e35f91499e197001485d4e76d22b496c4e52b0e0343c8cf12
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: business
+          section_path: item_1
+          section_heading: Item 1. Business
+          source_anchor: i719388195b384d85a4e238ad88eba90a_13
+          part: null
+          item: '1'
+          document_pages: []
+          start_offset: 3696
+          end_offset: 5357
+          chunk_index: 2
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.03278688524590164
+      - evidence_ref: E2
+        source:
+          chunk_id: secchunk_0cd679b408c4062bd6c3797c3d61977dfdbdab32c870a16b2227c34b15882929
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' Risks
+
+            The Company’s net sales and gross margins are subject to volatility and downward pressure
+            due to a variety of factors.
+
+            The Company’s gross margins vary significantly across its products, services, geographic segments
+            and distribution channels and can change over time. The Company’s net sales and gross margins
+            are subject to volatility and downward pressure due to a variety of factors, including: continued
+            industry-wide global product pricing pressures and product pricing actions that the Company
+            may take in response to such pressures; increased competition; the Company’s ability to effectively
+            stimulate demand for certain of its products and services; compressed product life cycles;
+            supply shortages; potential increases in the cost of components, outside manufacturing services,
+            and developing, acquiring and delivering content for the Company’s services; the Company’s
+            ability to manage product quality and warranty costs effectively; shifts in the mix of products
+            and services, or in the geographic, currency or channel mix, including to the extent that
+            regulatory changes require the Company to modify its product and service offerings; fluctuations
+            in foreign exchange rates; inflation and other macroeconomic pressures; the imposition of
+            new or increased tariffs and other trade restrictions, their overall magnitude and duration,
+            and retaliatory actions in response; and the introduction of new products or services, including
+            new products or services with lower profit margins. These and other factors could have a materially
+            adverse impact on the Company’s results of operations, financial condition and stock price.
+            Further, the Company generates a significant portion of its net sales from a single product
+            category and a decline in demand for that product could significantly impact net sales and
+            gross margins.
+
+            The Company’s financial performance is subject to risks associated with changes in the value
+            of the U.S. dollar relative to local currencies.'
+          chunk_content_sha256: cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: risk_factors
+          section_path: item_1a
+          section_heading: Item 1A. Risk Factors
+          source_anchor: i719388195b384d85a4e238ad88eba90a_52
+          part: null
+          item: 1a
+          document_pages: []
+          start_offset: 58392
+          end_offset: 60373
+          chunk_index: 33
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.016129032258064516
+      - evidence_ref: E3
+        source:
+          chunk_id: secchunk_fad03e20ea74ca063bbec496d389517d183d2417751ae1e384026e44014cb840
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' | $ | 195,201 | | | $ | 180,683 | | | $ | 169,148
+
+            Gross margin percentage: | | | | | | Products | 36.8 | % | | 37.2 | % | | 36.5 | % | Services
+            | 75.4 | % | | 73.9 | % | | 70.8 | % | Total gross margin percentage | 46.9 | % | | 46.2 |
+            % | | 44.1 | %
+
+            Products Gross Margin
+
+            Products gross margin increased during 2025 compared to 2024 primarily due to favorable costs
+            and a different mix of products, partially offset by tariff costs.
+
+            Products gross margin percentage decreased during 2025 compared to 2024 primarily due to a
+            different mix of products and tariff costs, partially offset by other favorable costs.
+
+            Services Gross Margin
+
+            Services gross margin increased during 2025 compared to 2024 primarily due to higher Services
+            net sales and a different mix of services.
+
+            Services gross margin percentage increased during 2025 compared to 2024 primarily due to a
+            different mix of services, partially offset by higher costs.
+
+            The Company’s future gross margins can be impacted by a variety of factors, as discussed in
+            Part I, Item 1A of this Form 10-K under the heading “Risk Factors.” As a result, the Company
+            believes, in general, gross margins will be subject to volatility and downward pressure.
+
+            Operating Expenses
+
+            Operating expenses for 2025, 2024 and 2023 were as follows (dollars in millions):'
+          chunk_content_sha256: 4c581679506235f1c7a0bf9d25e2162004ef647b464569e5d6cff9c818360eb5
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: management_discussion_and_analysis
+          section_path: item_7
+          section_heading: Item 7. Management’s Discussion and Analysis of Financial Condition and Results
+            of Operations
+          source_anchor: i719388195b384d85a4e238ad88eba90a_94
+          part: null
+          item: '7'
+          document_pages: []
+          start_offset: 7116
+          end_offset: 8413
+          chunk_index: 6
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015873015873015872
+      - evidence_ref: E4
+        source:
+          chunk_id: secchunk_1bbee744f39ca5eb07e893bc662362bcc03e1281975b12e60d1c87612cb9a2d8
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' of total net sales that was previously deferred, for 2025, 2024 and 2023 (in millions):
+
+            2025 | | 2024 | | 2023 | iPhone | $ | 209,586 | | | $ | 201,183 | | | $ | 200,583 | | Mac
+            | 33,708 | | | 29,984 | | | 29,357 | | iPad | 28,023 | | | 26,694 | | | 28,300 | | Wearables,
+            Home and Accessories | 35,686 | | | 37,005 | | | 39,845 | | Services (1) | 109,158 | | | 96,169
+            | | | 85,200 | | Total net sales | $ | 416,161 | | | $ | 391,035 | | | $ | 383,285 | | | |
+            | | | | Portion of total net sales that was included in deferred revenue as of the beginning
+            of the period | $ | 8,229 | | | $ | 7,728 | | | $ | 8,169
+
+            (1)Services net sales include amortization of the deferred value of services bundled in the
+            sales price of certain products.
+
+            The Company’s proportion of net sales by disaggregated revenue source was generally consistent
+            for each reportable segment in Note 13, “Segment Information and Geographic Data” for 2025,
+            2024 and 2023, except in Greater China, where iPhone revenue represented a moderately higher
+            proportion of net sales.'
+          chunk_content_sha256: 6290048196624f77efd8e7c5ad97913f15bb5e38e4e353ace1bef37ddd2419a2
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 18458
+          end_offset: 19498
+          chunk_index: 16
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015625
+      - evidence_ref: E5
+        source:
+          chunk_id: secchunk_a969d247e0cb23a64d903429b56a7423b8153afea48668e661b4a039296d7bad
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: 'ative to the expected lives of its products and services.
+
+            Apple Inc. | 2025 Form 10-K | 3
+
+            In addition to Company-owned intellectual property, many of the Company’s products and services
+            include technology or intellectual property that must be licensed from third parties. It may
+            be necessary in the future to seek or renew licenses relating to various aspects of the Company’s
+            products, processes and services. While the Company has generally been able to obtain such
+            licenses on commercially reasonable terms in the past, there is no guarantee that such licenses
+            could be obtained in the future on reasonable terms or at all.
+
+            Business Seasonality and Product Introductions
+
+            The Company has historically experienced higher net sales in its first quarter compared to
+            other quarters in its fiscal year due in part to seasonal holiday demand. Additionally, new
+            product and service introductions can significantly impact net sales, cost of sales and operating
+            expenses. The timing of product introductions can also impact the Company’s net sales to its
+            indirect distribution channels as these channels are filled with new inventory following a
+            product launch, and channel inventory of an older product often declines as the launch of
+            a newer product approaches. Net sales can also be affected when consumers and distributors
+            anticipate a product introduction.
+
+            Human Capital
+
+            The Company believes that its people play an important role in its success, and strives to
+            attract, develop and retain the best talent. The Company works to create a culture of collaboration,
+            one where people with a broad range of backgrounds and perspectives can come together to innovate
+            and do the best work of their lives. The Company is an equal opportunity employer committed
+            to inclusion and to providing a workplace free of harassment or discrimination. As of September
+            27, 2025, the Company had approximately 166,000 full-time equivalent employees.'
+          chunk_content_sha256: f482f8ff92abcf4a76eb47fd0b174c11ecd68a3891c2b0b8b479aaa3381146f7
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: business
+          section_path: item_1
+          section_heading: Item 1. Business
+          source_anchor: i719388195b384d85a4e238ad88eba90a_13
+          part: null
+          item: '1'
+          document_pages: []
+          start_offset: 11347
+          end_offset: 13273
+          chunk_index: 6
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015384615384615385
+      content_digest: 39b00e15b54aac7366f5c56a7ff1eed612baf6d6b11a85e881140413d0c2da87
+- case_id: aapl-geographic-drivers-partial
+  question: What drove annual revenue changes across geographic segments?
+  guidance: null
+  review_notes: The pool contains a Japan heading and geographic tables, but no Japan or Rest of Asia
+    Pacific driver narrative. A table of changes and general FX risk do not establish those causes. Grade
+    only supplied chunks, not the whole filing.
+  evidence:
+  - ' Information and Geographic Data
+
+    The Company manages its business primarily on a geographic basis. The Company’s CEO is its CODM.
+
+    The Company’s reportable segments consist of the Americas, Europe, Greater China, Japan and Rest of
+    Asia Pacific. Americas includes both North and South America. Europe includes European countries,
+    as well as India, the Middle East and Africa. Greater China includes China mainland, Hong Kong and
+    Taiwan. Rest of Asia Pacific includes Australia, New Zealand and those Asian countries not included
+    in the Company’s other reportable segments. Although the reportable segments provide similar hardware
+    and software products and similar services, each one is managed separately to better align with the
+    location of the Company’s customers and distribution partners and the unique market dynamics of each
+    geographic region.
+
+    The CODM uses segment net sales and operating income information to make certain decisions, such as
+    product and service pricing, and to decide how to allocate resources related to sales activities and
+    marketing investments. Net sales for geographic segments are generally based on the location of customers
+    and sales through the Company’s retail stores located in those geographic locations. Operating income
+    for each segment consists of net sales to third parties, related cost of sales, and operating expenses
+    directly attributable to the segment. The information provided to the CODM for purposes of making
+    decisions and assessing segment performance excludes asset information.
+
+    The following tables show information by reportable segment for 2025, 2024 and 2023 (in millions):'
+  - ' shows net sales by reportable segment for 2025, 2024 and 2023 (dollars in millions):
+
+    2025 | | Change | | 2024 | | Change | | 2023 | Americas | $ | 178,353 | | | 7 | % | | $ | 167,045
+    | | | 3 | % | | $ | 162,560 | | Europe | 111,032 | | | 10 | % | | 101,328 | | | 7 | % | | 94,294 |
+    | Greater China | 64,377 | | | (4) | % | | 66,952 | | | (8) | % | | 72,559 | | Japan | 28,703 | |
+    | 15 | % | | 25,052 | | | 3 | % | | 24,257 | | Rest of Asia Pacific | 33,696 | | | 10 | % | | 30,658
+    | | | 4 | % | | 29,615 | | Total net sales | $ | 416,161 | | | 6 | % | | $ | 391,035 | | | 2 | % |
+    | $ | 383,285
+
+    Americas
+
+    Americas net sales increased during 2025 compared to 2024 primarily due to higher net sales of iPhone
+    and Services. The weakness in foreign currencies relative to the U.S. dollar had an unfavorable year-over-year
+    impact on Americas net sales during 2025.
+
+    Europe
+
+    Europe net sales increased during 2025 compared to 2024 primarily due to higher net sales of Services,
+    iPhone and Mac.
+
+    Greater China
+
+    Greater China net sales decreased during 2025 compared to 2024 primarily due to lower net sales of
+    iPhone, partially offset by higher net sales of Mac.
+
+    Japan'
+  - 'The following tables show information by reportable segment for 2025, 2024 and 2023 (in millions):
+
+    2025 | | Americas | | Europe | | GreaterChina | | Japan | | Rest of Asia Pacific | | Corporate | |
+    Total | Net sales | $ | 178,353 | | | $ | 111,032 | | | $ | 64,377 | | | $ | 28,703 | | | $ | 33,696
+    | | | $ | — | | | $ | 416,161 | | Cost of sales | (95,699) | | | (58,617) | | | (35,141) | | | (13,779)
+    | | | (17,724) | | | — | | | (220,960) | | Research and development | — | | | — | | | — | | | — |
+    | | — | | | (34,550) | | | (34,550) | | Selling and marketing | (10,174) | | | (4,676) | | | (2,319)
+    | | | (969) | | | (1,386) | | | — | | | (19,524) | | General and administrative | — | | | — | | |
+    — | | | — | | | — | | | (8,077) | | | (8,077) | | Operating income/(loss) | $ | 72,480 | | | $ | 47,739
+    | | | $ | 26,917 | | | $ | 13,955 | | | $ | 14,586 | | | $ | (42,627) | | | $ | 133,050'
+  - ' Risks
+
+    The Company’s net sales and gross margins are subject to volatility and downward pressure due to a
+    variety of factors.
+
+    The Company’s gross margins vary significantly across its products, services, geographic segments
+    and distribution channels and can change over time. The Company’s net sales and gross margins are
+    subject to volatility and downward pressure due to a variety of factors, including: continued industry-wide
+    global product pricing pressures and product pricing actions that the Company may take in response
+    to such pressures; increased competition; the Company’s ability to effectively stimulate demand for
+    certain of its products and services; compressed product life cycles; supply shortages; potential
+    increases in the cost of components, outside manufacturing services, and developing, acquiring and
+    delivering content for the Company’s services; the Company’s ability to manage product quality and
+    warranty costs effectively; shifts in the mix of products and services, or in the geographic, currency
+    or channel mix, including to the extent that regulatory changes require the Company to modify its
+    product and service offerings; fluctuations in foreign exchange rates; inflation and other macroeconomic
+    pressures; the imposition of new or increased tariffs and other trade restrictions, their overall
+    magnitude and duration, and retaliatory actions in response; and the introduction of new products
+    or services, including new products or services with lower profit margins. These and other factors
+    could have a materially adverse impact on the Company’s results of operations, financial condition
+    and stock price. Further, the Company generates a significant portion of its net sales from a single
+    product category and a decline in demand for that product could significantly impact net sales and
+    gross margins.
+
+    The Company’s financial performance is subject to risks associated with changes in the value of the
+    U.S. dollar relative to local currencies.'
+  - ' $ | 13,062 | | | $ | (38,828) | | | $ | 123,216
+
+    2023 | | Americas | | Europe | | GreaterChina | | Japan | | Rest of Asia Pacific | | Corporate | |
+    Total | Net sales | $ | 162,560 | | | $ | 94,294 | | | $ | 72,559 | | | $ | 24,257 | | | $ | 29,615
+    | | | $ | — | | | $ | 383,285 | | Cost of sales | (92,394) | | | (54,101) | | | (39,787) | | | (11,542)
+    | | | (16,313) | | | — | | | (214,137) | | Research and development | — | | | — | | | — | | | — |
+    | | — | | | (29,915) | | | (29,915) | | Selling and marketing | (9,658) | | | (4,095) | | | (2,444)
+    | | | (827) | | | (1,236) | | | — | | | (18,260) | | General and administrative | — | | | — | | |
+    — | | | — | | | — | | | (6,672) | | | (6,672) | | Operating income/(loss) | $ | 60,508 | | | $ | 36,098
+    | | | $ | 30,328 | | | $ | 11,888 | | | $ | 12,066 | | | $ | (36,587) | | | $ | 114,301
+
+    Apple Inc. | 2025 Form 10-K | 47'
+  - ' $ | 14,586 | | | $ | (42,627) | | | $ | 133,050
+
+    2024 | | Americas | | Europe | | GreaterChina | | Japan | | Rest of Asia Pacific | | Corporate | |
+    Total | Net sales | $ | 167,045 | | | $ | 101,328 | | | $ | 66,952 | | | $ | 25,052 | | | $ | 30,658
+    | | | $ | — | | | $ | 391,035 | | Cost of sales | (89,587) | | | (55,197) | | | (37,519) | | | (11,744)
+    | | | (16,305) | | | — | | | (210,352) | | Research and development | — | | | — | | | — | | | — |
+    | | — | | | (31,370) | | | (31,370) | | Selling and marketing | (9,802) | | | (4,341) | | | (2,351)
+    | | | (854) | | | (1,291) | | | — | | | (18,639) | | General and administrative | — | | | — | | |
+    — | | | — | | | — | | | (7,458) | | | (7,458) | | Operating income/(loss) | $ | 67,656 | | | $ | 41,790
+    | | | $ | 27,082 | | | $ | 12,454 | | | $ | 13,062 | | | $ | (38,828) | | | $ | 123,216'
+  - ' Company’s financial performance is subject to risks associated with changes in the value of the
+    U.S. dollar relative to local currencies.
+
+    The Company’s primary exposure to movements in foreign exchange rates relates to non–U.S. dollar–denominated
+    sales, cost of sales and operating expenses worldwide. Gross margins on the Company’s products in
+    foreign countries and on products that include components obtained from foreign suppliers have in
+    the past been adversely affected and could in the future be materially adversely affected by foreign
+    exchange rate fluctuations.
+
+    The weakening of foreign currencies relative to the U.S. dollar adversely affects the U.S. dollar
+    value of the Company’s foreign currency–denominated sales and earnings, and generally leads the Company
+    to raise international pricing, potentially reducing demand for the Company’s products. In some circumstances,
+    for competitive or other reasons, the Company may decide not to raise international pricing to offset
+    the U.S. dollar’s strengthening, which would adversely affect the U.S. dollar value of the gross margins
+    the Company earns on foreign currency–denominated sales.
+
+    Apple Inc. | 2025 Form 10-K | 15
+
+    Conversely, a strengthening of foreign currencies relative to the U.S. dollar, while generally beneficial
+    to the Company’s foreign currency–denominated sales and earnings, could cause the Company to reduce
+    international pricing or incur losses on its foreign currency derivative instruments, thereby limiting
+    the benefit. Additionally, strengthening of foreign currencies may increase the Company’s cost of
+    product components denominated in those currencies, thus adversely affecting gross margins.
+
+    The Company uses derivative instruments, such as foreign currency forward and option contracts, to
+    hedge certain exposures to fluctuations in foreign exchange rates. The use of such hedging activities
+    may not be effective to offset any, or more than a portion, of the adverse financial effects of unfavorable
+    movements in foreign exchange rates over the limited time the hedges are in place.
+
+    The Company is exposed to credit risk and fluctuations in the values of its investment portfolio.'
+  expected_status: partial
+  required_qualifiers:
+  - Fiscal 2025 versus 2024; segment net sales
+  - 'Americas: iPhone and Services growth; currency headwind'
+  - 'Europe: Services, iPhone and Mac; Greater China: iPhone decline partly offset by Mac'
+  material_gaps:
+  - Management explanations for Japan and Rest of Asia Pacific sales changes are absent from the selected
+    evidence.
+  reference_proposal:
+    status: partial
+    answer: For fiscal 2025 versus 2024, Americas sales rose primarily from iPhone and Services, with
+      an adverse currency effect. Europe grew primarily from Services, iPhone and Mac. Greater China declined
+      primarily from iPhone, partly offset by Mac. The selected chunks do not explain the Japan or Rest
+      of Asia Pacific changes.
+    assessment_rationale: The pool contains a Japan heading and geographic tables, but no Japan or Rest
+      of Asia Pacific driver narrative. A table of changes and general FX risk do not establish those
+      causes. Grade only supplied chunks, not the whole filing.
+    missing_information:
+    - Management explanations for Japan and Rest of Asia Pacific sales changes are absent from the selected
+      evidence.
+    limitations: []
+    findings:
+    - finding_ref: F1
+      statement: For fiscal 2025 versus 2024, Americas sales rose primarily from iPhone and Services,
+        with an adverse currency effect. Europe grew primarily from Services, iPhone and Mac. Greater
+        China declined primarily from iPhone, partly offset by Mac. The selected chunks do not explain
+        the Japan or Rest of Asia Pacific changes.
+      passage_refs:
+      - P1
+    passages:
+    - passage_ref: P1
+      evidence_ref: E2
+      exact_excerpt: 'Americas net sales increased during 2025 compared to 2024 primarily due to higher
+        net sales of iPhone and Services. The weakness in foreign currencies relative to the U.S. dollar
+        had an unfavorable year-over-year impact on Americas net sales during 2025.
+
+        Europe
+
+        Europe net sales increased during 2025 compared to 2024 primarily due to higher net sales of Services,
+        iPhone and Mac.
+
+        Greater China
+
+        Greater China net sales decreased during 2025 compared to 2024 primarily due to lower net sales
+        of iPhone, partially offset by higher net sales of Mac.'
+      start_offset: null
+    conflicts: []
+  recorded_source:
+    origin: Retrieval evaluation 39869c06-d8cd-4e00-86ff-acc1defaf22d; identity 7c6a439942100022545f75265a68243a25aa56dbd93cf48eca58aed9236b9df2;
+      first 8 pooled chunks in saved order (fewer if pool smaller), sec-core/v3, golden-set digest 12911d88bff6fd04a52b8fcad8976474e0d6a55ff67509cc1f76acf8ac3906f5.
+      No reretrieval or missing-context repair.
+    input:
+      context:
+        research_job_id: 00000000-0000-0000-0000-000000000001
+        owner_user_id: 00000000-0000-0000-0000-000000000002
+        ticker: AAPL
+        packet_id: 00000000-0000-0000-0000-000000000003
+        assessment_batch_id: null
+        question_execution_id: null
+        attempt_id: null
+      question:
+        question_id: q02-annual-geographic-revenue-drivers-10k
+        category: business_and_economics
+        research_question: What drove annual revenue changes across geographic segments?
+        answer_guidance: null
+        queries:
+        - query: Annual geographic segment sales changes, product mix and foreign exchange explanations
+          result_limit: 5
+          filters:
+            accession_number: null
+            form_type: 10-K
+            filing_section: null
+          question_id: q02-annual-geographic-revenue-drivers-10k
+          query_id: q02-annual-geographic-revenue-drivers-10k-query-01
+          keyword_query: Americas net sales
+      question_set_id: sec-core
+      question_set_version: v3
+      question_set_digest: b080a0e382b18a8a193715ee69b556c6357129bc727383d4632836473226c73e
+      processing_job_id: 00000000-0000-0000-0000-000000000004
+      configuration_record_id: 00000000-0000-0000-0000-000000000005
+      configuration_execution_digest: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+      retrieval_scope_id: null
+      permitted_document_ids:
+      - 11
+      chunking_policy:
+        policy_id: sec_document
+        version: v22
+        strategy: document
+        tokenizer: cl100k_base
+        max_tokens: 400
+        overlap_tokens: 25
+      selection_k: 8
+      evidence:
+      - evidence_ref: E1
+        source:
+          chunk_id: secchunk_0a77da31cae1f75285c7a9d1cc0619b3e1573ab632914c5df0b942eac7541064
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' Information and Geographic Data
+
+            The Company manages its business primarily on a geographic basis. The Company’s CEO is its
+            CODM.
+
+            The Company’s reportable segments consist of the Americas, Europe, Greater China, Japan and
+            Rest of Asia Pacific. Americas includes both North and South America. Europe includes European
+            countries, as well as India, the Middle East and Africa. Greater China includes China mainland,
+            Hong Kong and Taiwan. Rest of Asia Pacific includes Australia, New Zealand and those Asian
+            countries not included in the Company’s other reportable segments. Although the reportable
+            segments provide similar hardware and software products and similar services, each one is
+            managed separately to better align with the location of the Company’s customers and distribution
+            partners and the unique market dynamics of each geographic region.
+
+            The CODM uses segment net sales and operating income information to make certain decisions,
+            such as product and service pricing, and to decide how to allocate resources related to sales
+            activities and marketing investments. Net sales for geographic segments are generally based
+            on the location of customers and sales through the Company’s retail stores located in those
+            geographic locations. Operating income for each segment consists of net sales to third parties,
+            related cost of sales, and operating expenses directly attributable to the segment. The information
+            provided to the CODM for purposes of making decisions and assessing segment performance excludes
+            asset information.
+
+            The following tables show information by reportable segment for 2025, 2024 and 2023 (in millions):'
+          chunk_content_sha256: 1500ec60e60b77de21c7be97d0eba2363223cf25bda7d4da6ab34450489bec62
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 53405
+          end_offset: 55034
+          chunk_index: 46
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.03252247488101534
+      - evidence_ref: E2
+        source:
+          chunk_id: secchunk_abda1b4575490b3dac992dc7f8644b4cf0dcd2b4b5bb273526874014518ad900
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' shows net sales by reportable segment for 2025, 2024 and 2023 (dollars in millions):
+
+            2025 | | Change | | 2024 | | Change | | 2023 | Americas | $ | 178,353 | | | 7 | % | | $ |
+            167,045 | | | 3 | % | | $ | 162,560 | | Europe | 111,032 | | | 10 | % | | 101,328 | | | 7
+            | % | | 94,294 | | Greater China | 64,377 | | | (4) | % | | 66,952 | | | (8) | % | | 72,559
+            | | Japan | 28,703 | | | 15 | % | | 25,052 | | | 3 | % | | 24,257 | | Rest of Asia Pacific
+            | 33,696 | | | 10 | % | | 30,658 | | | 4 | % | | 29,615 | | Total net sales | $ | 416,161
+            | | | 6 | % | | $ | 391,035 | | | 2 | % | | $ | 383,285
+
+            Americas
+
+            Americas net sales increased during 2025 compared to 2024 primarily due to higher net sales
+            of iPhone and Services. The weakness in foreign currencies relative to the U.S. dollar had
+            an unfavorable year-over-year impact on Americas net sales during 2025.
+
+            Europe
+
+            Europe net sales increased during 2025 compared to 2024 primarily due to higher net sales
+            of Services, iPhone and Mac.
+
+            Greater China
+
+            Greater China net sales decreased during 2025 compared to 2024 primarily due to lower net
+            sales of iPhone, partially offset by higher net sales of Mac.
+
+            Japan'
+          chunk_content_sha256: 1ce7f81e7668a936ecae43e267783c7406d1e6dbb074c8222f74fd918757a376
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: management_discussion_and_analysis
+          section_path: item_7
+          section_heading: Item 7. Management’s Discussion and Analysis of Financial Condition and Results
+            of Operations
+          source_anchor: i719388195b384d85a4e238ad88eba90a_94
+          part: null
+          item: '7'
+          document_pages: []
+          start_offset: 3811
+          end_offset: 4967
+          chunk_index: 3
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.03252247488101534
+      - evidence_ref: E3
+        source:
+          chunk_id: secchunk_c51ab91ff8a3eec9018be5eef72cd5eeb5e9d9a501f208d83fe31e2941bdd87e
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: 'The following tables show information by reportable segment for 2025, 2024 and 2023
+            (in millions):
+
+            2025 | | Americas | | Europe | | GreaterChina | | Japan | | Rest of Asia Pacific | | Corporate
+            | | Total | Net sales | $ | 178,353 | | | $ | 111,032 | | | $ | 64,377 | | | $ | 28,703 |
+            | | $ | 33,696 | | | $ | — | | | $ | 416,161 | | Cost of sales | (95,699) | | | (58,617) |
+            | | (35,141) | | | (13,779) | | | (17,724) | | | — | | | (220,960) | | Research and development
+            | — | | | — | | | — | | | — | | | — | | | (34,550) | | | (34,550) | | Selling and marketing
+            | (10,174) | | | (4,676) | | | (2,319) | | | (969) | | | (1,386) | | | — | | | (19,524) |
+            | General and administrative | — | | | — | | | — | | | — | | | — | | | (8,077) | | | (8,077)
+            | | Operating income/(loss) | $ | 72,480 | | | $ | 47,739 | | | $ | 26,917 | | | $ | 13,955
+            | | | $ | 14,586 | | | $ | (42,627) | | | $ | 133,050'
+          chunk_content_sha256: d15887e94ef97f4dcf40b24e281e970b1b311ea6c6af272b2925e2d1f02a4d78
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 54936
+          end_offset: 55827
+          chunk_index: 47
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.031009615384615385
+      - evidence_ref: E4
+        source:
+          chunk_id: secchunk_0cd679b408c4062bd6c3797c3d61977dfdbdab32c870a16b2227c34b15882929
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' Risks
+
+            The Company’s net sales and gross margins are subject to volatility and downward pressure
+            due to a variety of factors.
+
+            The Company’s gross margins vary significantly across its products, services, geographic segments
+            and distribution channels and can change over time. The Company’s net sales and gross margins
+            are subject to volatility and downward pressure due to a variety of factors, including: continued
+            industry-wide global product pricing pressures and product pricing actions that the Company
+            may take in response to such pressures; increased competition; the Company’s ability to effectively
+            stimulate demand for certain of its products and services; compressed product life cycles;
+            supply shortages; potential increases in the cost of components, outside manufacturing services,
+            and developing, acquiring and delivering content for the Company’s services; the Company’s
+            ability to manage product quality and warranty costs effectively; shifts in the mix of products
+            and services, or in the geographic, currency or channel mix, including to the extent that
+            regulatory changes require the Company to modify its product and service offerings; fluctuations
+            in foreign exchange rates; inflation and other macroeconomic pressures; the imposition of
+            new or increased tariffs and other trade restrictions, their overall magnitude and duration,
+            and retaliatory actions in response; and the introduction of new products or services, including
+            new products or services with lower profit margins. These and other factors could have a materially
+            adverse impact on the Company’s results of operations, financial condition and stock price.
+            Further, the Company generates a significant portion of its net sales from a single product
+            category and a decline in demand for that product could significantly impact net sales and
+            gross margins.
+
+            The Company’s financial performance is subject to risks associated with changes in the value
+            of the U.S. dollar relative to local currencies.'
+          chunk_content_sha256: cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: risk_factors
+          section_path: item_1a
+          section_heading: Item 1A. Risk Factors
+          source_anchor: i719388195b384d85a4e238ad88eba90a_52
+          part: null
+          item: 1a
+          document_pages: []
+          start_offset: 58392
+          end_offset: 60373
+          chunk_index: 33
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015873015873015872
+      - evidence_ref: E5
+        source:
+          chunk_id: secchunk_2e36f5e7df058b2a45da0ef2dacb3e60ae681d871fddf10750435dfcdb336b36
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' $ | 13,062 | | | $ | (38,828) | | | $ | 123,216
+
+            2023 | | Americas | | Europe | | GreaterChina | | Japan | | Rest of Asia Pacific | | Corporate
+            | | Total | Net sales | $ | 162,560 | | | $ | 94,294 | | | $ | 72,559 | | | $ | 24,257 | |
+            | $ | 29,615 | | | $ | — | | | $ | 383,285 | | Cost of sales | (92,394) | | | (54,101) | |
+            | (39,787) | | | (11,542) | | | (16,313) | | | — | | | (214,137) | | Research and development
+            | — | | | — | | | — | | | — | | | — | | | (29,915) | | | (29,915) | | Selling and marketing
+            | (9,658) | | | (4,095) | | | (2,444) | | | (827) | | | (1,236) | | | — | | | (18,260) | |
+            General and administrative | — | | | — | | | — | | | — | | | — | | | (6,672) | | | (6,672)
+            | | Operating income/(loss) | $ | 60,508 | | | $ | 36,098 | | | $ | 30,328 | | | $ | 11,888
+            | | | $ | 12,066 | | | $ | (36,587) | | | $ | 114,301
+
+            Apple Inc. | 2025 Form 10-K | 47'
+          chunk_content_sha256: b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 56571
+          end_offset: 57443
+          chunk_index: 49
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015873015873015872
+      - evidence_ref: E6
+        source:
+          chunk_id: secchunk_5720ac2860a37c278f9adbefb0ff8e523144ffa16394615376f9caf8bcb9b726
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' $ | 14,586 | | | $ | (42,627) | | | $ | 133,050
+
+            2024 | | Americas | | Europe | | GreaterChina | | Japan | | Rest of Asia Pacific | | Corporate
+            | | Total | Net sales | $ | 167,045 | | | $ | 101,328 | | | $ | 66,952 | | | $ | 25,052 |
+            | | $ | 30,658 | | | $ | — | | | $ | 391,035 | | Cost of sales | (89,587) | | | (55,197) |
+            | | (37,519) | | | (11,744) | | | (16,305) | | | — | | | (210,352) | | Research and development
+            | — | | | — | | | — | | | — | | | — | | | (31,370) | | | (31,370) | | Selling and marketing
+            | (9,802) | | | (4,341) | | | (2,351) | | | (854) | | | (1,291) | | | — | | | (18,639) | |
+            General and administrative | — | | | — | | | — | | | — | | | — | | | (7,458) | | | (7,458)
+            | | Operating income/(loss) | $ | 67,656 | | | $ | 41,790 | | | $ | 27,082 | | | $ | 12,454
+            | | | $ | 13,062 | | | $ | (38,828) | | | $ | 123,216'
+          chunk_content_sha256: ccd007796a926ae81a33f7c2ee19aa2dcd313cd91bf4934bd0bf2e3ce04db735
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 55779
+          end_offset: 56619
+          chunk_index: 48
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015625
+      - evidence_ref: E7
+        source:
+          chunk_id: secchunk_82c62edd6533e38e72c00ad63d6eac81c4cb19fa677f63e65748cc2598554064
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' Company’s financial performance is subject to risks associated with changes in the
+            value of the U.S. dollar relative to local currencies.
+
+            The Company’s primary exposure to movements in foreign exchange rates relates to non–U.S.
+            dollar–denominated sales, cost of sales and operating expenses worldwide. Gross margins on
+            the Company’s products in foreign countries and on products that include components obtained
+            from foreign suppliers have in the past been adversely affected and could in the future be
+            materially adversely affected by foreign exchange rate fluctuations.
+
+            The weakening of foreign currencies relative to the U.S. dollar adversely affects the U.S.
+            dollar value of the Company’s foreign currency–denominated sales and earnings, and generally
+            leads the Company to raise international pricing, potentially reducing demand for the Company’s
+            products. In some circumstances, for competitive or other reasons, the Company may decide
+            not to raise international pricing to offset the U.S. dollar’s strengthening, which would
+            adversely affect the U.S. dollar value of the gross margins the Company earns on foreign currency–denominated
+            sales.
+
+            Apple Inc. | 2025 Form 10-K | 15
+
+            Conversely, a strengthening of foreign currencies relative to the U.S. dollar, while generally
+            beneficial to the Company’s foreign currency–denominated sales and earnings, could cause the
+            Company to reduce international pricing or incur losses on its foreign currency derivative
+            instruments, thereby limiting the benefit. Additionally, strengthening of foreign currencies
+            may increase the Company’s cost of product components denominated in those currencies, thus
+            adversely affecting gross margins.
+
+            The Company uses derivative instruments, such as foreign currency forward and option contracts,
+            to hedge certain exposures to fluctuations in foreign exchange rates. The use of such hedging
+            activities may not be effective to offset any, or more than a portion, of the adverse financial
+            effects of unfavorable movements in foreign exchange rates over the limited time the hedges
+            are in place.
+
+            The Company is exposed to credit risk and fluctuations in the values of its investment portfolio.'
+          chunk_content_sha256: 816abf50221d3a3df3ed29bd105a612911cc45b51e2494e3f4195ee5a04f7bc1
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: risk_factors
+          section_path: item_1a
+          section_heading: Item 1A. Risk Factors
+          source_anchor: i719388195b384d85a4e238ad88eba90a_52
+          part: null
+          item: 1a
+          document_pages: []
+          start_offset: 60235
+          end_offset: 62406
+          chunk_index: 34
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015384615384615385
+      content_digest: 6b4dbcd39db0d45c03544db30c7eee15851ecc8d286e453fb3ea15f2b76909df
+- case_id: aapl-quarterly-gross-margin
+  question: What were the product and service gross margins in the latest quarter?
+  guidance: null
+  review_notes: Read the three-month Products and Services columns. Total margin of 50.1% and the nine-month
+    margins answer different questions. If comparing, preserve prior-year Products $22,993 million and
+    34.5%, and Services $20,725 million and 75.6%. E4 supplies the table introduction if needed.
+  evidence:
+  - '025 primarily due to a different mix of products and tariff refunds, partially offset by higher costs,
+    including memory.
+
+    Services Gross Margin
+
+    Services gross margin increased during the third quarter and first nine months of 2026 compared to
+    the same periods in 2025 primarily due to higher Services net sales and a different mix of services,
+    partially offset by higher costs.
+
+    Services gross margin percentage was flat during the third quarter of 2026 compared to the third quarter
+    of 2025. Year-over-year Services gross margin percentage increased during the first nine months of
+    2026 primarily due to a different mix of services, partially offset by higher costs.
+
+    The Company’s future gross margins can be impacted by a variety of factors, as discussed in Part I,
+    Item 1A of the 2025 Form 10-K and Part II, Item 1A of this Form 10-Q, in each case under the heading
+    “Risk Factors.” As a result, the Company believes, in general, gross margins will be subject to volatility
+    and downward pressure.
+
+    Apple Inc. | Q3 2026 Form 10-Q | 16
+
+    Operating Expenses
+
+    Operating expenses for the three- and nine-month periods ended June 27, 2026 and June 28, 2025, were
+    as follows (dollars in millions):'
+  - ' June 27, 2026 and June 28, 2025, were as follows (dollars in millions):
+
+    Three Months Ended | | Nine Months Ended | | June 27, 2026 | | June 28, 2025 | | June 27, 2026 | |
+    June 28, 2025 | Gross margin: | | | | | | | | Products | $ | 31,525 | | | $ | 22,993 | | | $ | 108,819
+    | | | $ | 86,190 | | Services | 23,245 | | | 20,725 | | | 69,963 | | | 60,670 | | Total gross margin
+    | $ | 54,770 | | | $ | 43,718 | | | $ | 178,782 | | | $ | 146,860
+
+    Gross margin percentage: | | | | | | | | Products | 40.1 | % | | 34.5 | % | | 39.9 | % | | 36.9 |
+    % | Services | 75.6 | % | | 75.6 | % | | 76.3 | % | | 75.5 | % | Total gross margin percentage | 50.1
+    | % | | 46.5 | % | | 49.1 | % | | 46.8 | %
+
+    Products Gross Margin
+
+    Products gross margin and gross margin percentage increased during the third quarter and first nine
+    months of 2026 compared to the same periods in 2025 primarily due to a different mix of products and
+    tariff refunds, partially offset by higher costs, including memory.
+
+    Services Gross Margin'
+  - ' | | | | | | | | | | | | | | Three Months Ended June 28, 2025 | | Americas | | Europe | | Greater
+    China | | Japan | | Rest of Asia Pacific | | Corporate | | Total | Net sales | $ | 41,198 | | | $
+    | 24,014 | | | $ | 15,369 | | | $ | 5,782 | | | $ | 7,673 | | | $ | — | | | $ | 94,036 | | Cost of
+    sales | (22,174) | | | (12,379) | | | (8,970) | | | (2,695) | | | (4,100) | | | — | | | (50,318) |
+    | Research and development | — | | | — | | | — | | | — | | | — | | | (8,866) | | | (8,866) | | Selling
+    and marketing | (2,513) | | | (1,134) | | | (577) | | | (215) | | | (330) | | | — | | | (4,769) |
+    | General and administrative | — | | | — | | | — | | | — | | | — | | | (1,881) | | | (1,881) | | Operating
+    income/(loss) | $ | 16,511 | | | $ | 10,501 | | | $ | 5,822 | | | $ | 2,872 | | | $ | 3,243 | | |
+    $ | (10,747) | | | $ | 28,202'
+  - ' months of 2026 compared to the same periods in 2025 primarily due to higher net sales of Pro models.
+
+    Mac
+
+    Mac net sales increased during the third quarter and first nine months of 2026 compared to the same
+    periods in 2025 due to higher net sales of laptops.
+
+    iPad
+
+    iPad net sales decreased during the third quarter of 2026 compared to the third quarter of 2025 primarily
+    due to lower net sales of iPad mini® and iPad Air®. Year-over-year iPad net sales increased during
+    the first nine months of 2026 primarily due to higher net sales of iPad, partially offset by lower
+    net sales of iPad mini.
+
+    Wearables, Home and Accessories
+
+    Wearables, Home and Accessories net sales increased during the third quarter and first nine months
+    of 2026 compared to the same periods in 2025 due to higher net sales of Accessories and Wearables.
+
+    Services
+
+    Services net sales increased during the third quarter and first nine months of 2026 compared to the
+    same periods in 2025 primarily due to higher net sales from advertising and cloud services.
+
+    Apple Inc. | Q3 2026 Form 10-Q | 15
+
+    Gross Margin
+
+    Products and Services gross margin and gross margin percentage for the three- and nine-month periods
+    ended June 27, 2026 and June 28, 2025, were as follows (dollars in millions):'
+  - ' Company’s requirements, further limiting the Company’s ability to obtain sufficient quantities of
+    components on commercially reasonable terms, or at all.
+
+    The Company’s business, including its artificial intelligence and machine learning offerings, also
+    depends on access to sufficient computing resources. Demand for cloud computing and artificial intelligence
+    infrastructure has increased substantially across the technology industry, resulting in constrained
+    supply, extended lead times, and increasing costs. In addition to its own data center infrastructure,
+    the Company relies on third-party cloud service providers to meet these compute needs, and the Company
+    may be unable to secure sufficient capacity on commercially reasonable terms, or at all, to meet customer
+    demand. If the Company is unable to obtain adequate compute capacity in a timely manner or at commercially
+    reasonable rates, this can limit the functionality and availability of its products and services,
+    delay the deployment of new features or offerings, or cause the Company to incur significantly higher
+    costs to operate its business, any of which could materially adversely affect the Company’s revenue,
+    costs, gross margin, results of operations, and financial condition. In addition, the Company may
+    over- or under-estimate requirements, either of which could result in higher-than-expected costs for
+    the Company or an inability to fully satisfy customer demand. Therefore, the Company remains subject
+    to significant risks of supply shortages and price increases that can materially adversely affect
+    its business, results of operations, financial condition and stock price.
+
+    The Company’s future performance depends in part on support from third-party software developers.
+
+    The Company believes decisions by customers to purchase its hardware products depend in part on the
+    availability of third-party software applications and services. Third-party developers may discontinue
+    the development and maintenance of software applications and services for the Company’s products.
+    If third-party software applications and services cease to be developed and maintained for the Company’s
+    products, customers may choose not to buy the Company’s products, materially adversely impacting the
+    Company’s business, results of operations, financial condition and stock price.'
+  - ' | $ | 35,934 | | | $ | 18,763 | | | $ | 77,723
+
+    (1)The valuation techniques used to measure the fair values of the Company’s Level 2 financial instruments,
+    which generally have counterparties with high credit ratings, are based on quoted market prices or
+    model-driven valuations using significant inputs derived from or corroborated by observable market
+    data.
+
+    As of June 27, 2026, 81% of the Company’s non-current marketable debt securities other than mortgage-
+    and asset-backed securities had maturities between 1 and 5 years, 16% between 5 and 10 years, and
+    3% greater than 10 years. As of June 27, 2026, 14% of the Company’s non-current mortgage- and asset-backed
+    securities had maturities between 1 and 5 years, 21% between 5 and 10 years, and 65% greater than
+    10 years.
+
+    Derivative Instruments and Hedging
+
+    The Company may use derivative instruments to partially offset its business exposure to foreign exchange
+    and interest rate risk. However, the Company may choose not to hedge certain exposures for a variety
+    of reasons, including accounting considerations or the prohibitive economic cost of hedging particular
+    exposures. There can be no assurance the hedges will offset more than a portion of the financial impact
+    resulting from movements in foreign exchange or interest rates.
+
+    Foreign Exchange Rate Risk
+
+    To protect gross margins from fluctuations in foreign exchange rates, the Company may use forwards,
+    options or other instruments, and may designate these instruments as cash flow hedges. The Company
+    generally hedges portions of its forecasted foreign currency exposure associated with revenue and
+    inventory purchases, typically for up to 12 months.'
+  - 'edges: | | | | Foreign exchange contracts | $ | 64,053 | | | $ | 109,079
+
+    As of June 27, 2026 and September 27, 2025, the carrying amount of the Company’s current and non-current
+    term debt subject to fair value hedges was $10.4 billion and $12.6 billion, respectively.
+
+    Accounts Receivable
+
+    Trade Receivables
+
+    As of both June 27, 2026 and September 27, 2025, the Company had one customer that represented 10%
+    or more of total trade receivables, which accounted for 18% and 12%, respectively. The Company’s third-party
+    cellular network carriers accounted for 27% and 34% of total trade receivables as of June 27, 2026
+    and September 27, 2025, respectively. The Company requires third-party credit support or collateral
+    from certain customers to limit credit risk.
+
+    Vendor Non-Trade Receivables
+
+    The Company has non-trade receivables from certain of its manufacturing vendors resulting from the
+    sale of components to these vendors who manufacture subassemblies or assemble final products for the
+    Company. The Company purchases these components directly from suppliers. The Company does not reflect
+    the sale of these components in products net sales. Rather, the Company recognizes any gain on these
+    sales as a reduction of products cost of sales when the related final products are sold by the Company.
+    As of June 27, 2026, the Company had two vendors that individually represented 10% or more of total
+    vendor non-trade receivables, which accounted for 47% and 22%. As of September 27, 2025, the Company
+    had two vendors that individually represented 10% or more of total vendor non-trade receivables, which
+    accounted for 46% and 23%.
+
+    Note 5 – Condensed Consolidated Financial Statement Details'
+  - 'ATIONS (Unaudited)
+
+    (In millions, except number of shares, which are reflected in thousands, and per-share amounts)
+
+    Three Months Ended | | Nine Months Ended | | June 27, 2026 | | June 28, 2025 | | June 27, 2026 | |
+    June 28, 2025 | Net sales: | | | | | | | | Products | $ | 78,678 | | | $ | 66,613 | | | $ | 272,629
+    | | | $ | 233,287 | | Services | 30,739 | | | 27,423 | | | 91,728 | | | 80,408 | | Total net sales
+    | 109,417 | | | 94,036 | | | 364,357 | | | 313,695 | | | | | | | | | | Cost of sales: | | | | | |
+    | | Products | 47,153 | | | 43,620 | | | 163,810 | | | 147,097 | | Services | 7,494 | | | 6,698 |
+    | | 21,765 | | | 19,738 | | Total cost of sales | 54,647 | | | 50,318 | | | 185,575 | | | 166,835
+    | | Gross margin | 54,770 | | | 43,718 | | | 178,782 | | | 146,860 | | | | | | | | | | Operating expenses:
+    | | | | | | | | Research and development | 11,729 | | | 8,866 | | | 34,035 | | | 25,684 | | Selling,
+    general and administrative | 7,346 | | | 6,650 | | | 22,315 | | | 20,553 |'
+  expected_status: answered
+  required_qualifiers:
+  - Three months ended June 27, 2026; not nine months; prior-year comparison optional
+  - Products $31,525 million and 40.1%; Services $23,245 million and 75.6%
+  material_gaps: []
+  reference_proposal:
+    status: answered
+    answer: For the three months ended June 27, 2026, Apple’s Products gross margin was $31,525 million
+      (40.1%) and Services gross margin was $23,245 million (75.6%), versus Products $22,993 million (34.5%)
+      and Services $20,725 million (75.6%) for the three months ended June 28, 2025.
+    assessment_rationale: Read the three-month Products and Services columns. Total margin of 50.1% and
+      the nine-month margins answer different questions. If comparing, preserve prior-year Products $22,993
+      million and 34.5%, and Services $20,725 million and 75.6%. E4 supplies the table introduction if
+      needed.
+    missing_information: []
+    limitations: []
+    findings:
+    - finding_ref: F1
+      statement: For the three months ended June 27, 2026, Apple’s Products gross margin was $31,525 million
+        (40.1%) and Services gross margin was $23,245 million (75.6%), versus Products $22,993 million
+        (34.5%) and Services $20,725 million (75.6%) for the three months ended June 28, 2025.
+      passage_refs:
+      - P1
+    passages:
+    - passage_ref: P1
+      evidence_ref: E2
+      exact_excerpt: ' June 27, 2026 and June 28, 2025, were as follows (dollars in millions):
+
+        Three Months Ended | | Nine Months Ended | | June 27, 2026 | | June 28, 2025 | | June 27, 2026
+        | | June 28, 2025 | Gross margin: | | | | | | | | Products | $ | 31,525 | | | $ | 22,993 | | |
+        $ | 108,819 | | | $ | 86,190 | | Services | 23,245 | | | 20,725 | | | 69,963 | | | 60,670 | |
+        Total gross margin | $ | 54,770 | | | $ | 43,718 | | | $ | 178,782 | | | $ | 146,860
+
+        Gross margin percentage: | | | | | | | | Products | 40.1 | % | | 34.5 | % | | 39.9 | % | | 36.9
+        | % | Services | 75.6 | % | | 75.6 | % | | 76.3 | % | | 75.5 | % | Total gross margin percentage
+        | 50.1 | % | | 46.5 | % | | 49.1 | % | | 46.8 | %'
+      start_offset: null
+    conflicts: []
+  recorded_source:
+    origin: Retrieval evaluation 39869c06-d8cd-4e00-86ff-acc1defaf22d; identity 7c6a439942100022545f75265a68243a25aa56dbd93cf48eca58aed9236b9df2;
+      first 8 pooled chunks in saved order (fewer if pool smaller), sec-core/v3, golden-set digest 12911d88bff6fd04a52b8fcad8976474e0d6a55ff67509cc1f76acf8ac3906f5.
+      No reretrieval or missing-context repair.
+    input:
+      context:
+        research_job_id: 00000000-0000-0000-0000-000000000001
+        owner_user_id: 00000000-0000-0000-0000-000000000002
+        ticker: AAPL
+        packet_id: 00000000-0000-0000-0000-000000000003
+        assessment_batch_id: null
+        question_execution_id: null
+        attempt_id: null
+      question:
+        question_id: q07-quarterly-gross-margin-10q
+        category: financial_performance
+        research_question: What were the product and service gross margins in the latest quarter?
+        answer_guidance: null
+        queries:
+        - query: Current-quarter Products and Services gross margin with prior-year comparison
+          result_limit: 5
+          filters:
+            accession_number: null
+            form_type: 10-Q
+            filing_section: null
+          question_id: q07-quarterly-gross-margin-10q
+          query_id: q07-quarterly-gross-margin-10q-query-01
+          keyword_query: Products Services gross margin
+      question_set_id: sec-core
+      question_set_version: v3
+      question_set_digest: b080a0e382b18a8a193715ee69b556c6357129bc727383d4632836473226c73e
+      processing_job_id: 00000000-0000-0000-0000-000000000004
+      configuration_record_id: 00000000-0000-0000-0000-000000000005
+      configuration_execution_digest: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+      retrieval_scope_id: null
+      permitted_document_ids:
+      - 1
+      chunking_policy:
+        policy_id: sec_document
+        version: v22
+        strategy: document
+        tokenizer: cl100k_base
+        max_tokens: 400
+        overlap_tokens: 25
+      selection_k: 8
+      evidence:
+      - evidence_ref: E1
+        source:
+          chunk_id: secchunk_10d98767024c7915696c418d3bb8e97bd8a20d5a5bb6efe85ce5456629ebd239
+          operation_id: 07ecfb94-d31d-44c7-b733-88de8305c7e9
+          content: '025 primarily due to a different mix of products and tariff refunds, partially offset
+            by higher costs, including memory.
+
+            Services Gross Margin
+
+            Services gross margin increased during the third quarter and first nine months of 2026 compared
+            to the same periods in 2025 primarily due to higher Services net sales and a different mix
+            of services, partially offset by higher costs.
+
+            Services gross margin percentage was flat during the third quarter of 2026 compared to the
+            third quarter of 2025. Year-over-year Services gross margin percentage increased during the
+            first nine months of 2026 primarily due to a different mix of services, partially offset by
+            higher costs.
+
+            The Company’s future gross margins can be impacted by a variety of factors, as discussed in
+            Part I, Item 1A of the 2025 Form 10-K and Part II, Item 1A of this Form 10-Q, in each case
+            under the heading “Risk Factors.” As a result, the Company believes, in general, gross margins
+            will be subject to volatility and downward pressure.
+
+            Apple Inc. | Q3 2026 Form 10-Q | 16
+
+            Operating Expenses
+
+            Operating expenses for the three- and nine-month periods ended June 27, 2026 and June 28,
+            2025, were as follows (dollars in millions):'
+          chunk_content_sha256: d68365b6656d5ec64b08f1086a546914b3aadaea120aac36122395dbd84daab8
+          document_id: 1
+          document_sha256: 9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm
+          cik: 0000320193
+          accession_number: 0000320193-26-000020
+          document_name: aapl-20260627.htm
+          form_type: 10-Q
+          filing_date: '2026-07-31'
+          reporting_period: '2026-06-27'
+          filing_section: management_discussion_and_analysis
+          section_path: part_i_item_2
+          section_heading: Item 2. Management’s Discussion and Analysis of Financial Condition and Results
+            of Operations
+          source_anchor: ib65f44d2415e4f40854b44fa987f6c2a_67
+          part: I
+          item: '2'
+          document_pages: []
+          start_offset: 12649
+          end_offset: 13835
+          chunk_index: 10
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.03252247488101534
+      - evidence_ref: E2
+        source:
+          chunk_id: secchunk_6b1e1a14951e8328f6bff417f5c11d45b644af354b78e455558131c376fd2d89
+          operation_id: 07ecfb94-d31d-44c7-b733-88de8305c7e9
+          content: ' June 27, 2026 and June 28, 2025, were as follows (dollars in millions):
+
+            Three Months Ended | | Nine Months Ended | | June 27, 2026 | | June 28, 2025 | | June 27,
+            2026 | | June 28, 2025 | Gross margin: | | | | | | | | Products | $ | 31,525 | | | $ | 22,993
+            | | | $ | 108,819 | | | $ | 86,190 | | Services | 23,245 | | | 20,725 | | | 69,963 | | | 60,670
+            | | Total gross margin | $ | 54,770 | | | $ | 43,718 | | | $ | 178,782 | | | $ | 146,860
+
+            Gross margin percentage: | | | | | | | | Products | 40.1 | % | | 34.5 | % | | 39.9 | % | |
+            36.9 | % | Services | 75.6 | % | | 75.6 | % | | 76.3 | % | | 75.5 | % | Total gross margin
+            percentage | 50.1 | % | | 46.5 | % | | 49.1 | % | | 46.8 | %
+
+            Products Gross Margin
+
+            Products gross margin and gross margin percentage increased during the third quarter and first
+            nine months of 2026 compared to the same periods in 2025 primarily due to a different mix
+            of products and tariff refunds, partially offset by higher costs, including memory.
+
+            Services Gross Margin'
+          chunk_content_sha256: 79da5cd0dc954e794d149f7732629c887d8577608379b63b0d9fbf5db91b7419
+          document_id: 1
+          document_sha256: 9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm
+          cik: 0000320193
+          accession_number: 0000320193-26-000020
+          document_name: aapl-20260627.htm
+          form_type: 10-Q
+          filing_date: '2026-07-31'
+          reporting_period: '2026-06-27'
+          filing_section: management_discussion_and_analysis
+          section_path: part_i_item_2
+          section_heading: Item 2. Management’s Discussion and Analysis of Financial Condition and Results
+            of Operations
+          source_anchor: ib65f44d2415e4f40854b44fa987f6c2a_67
+          part: I
+          item: '2'
+          document_pages: []
+          start_offset: 11794
+          end_offset: 12791
+          chunk_index: 9
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.03252247488101534
+      - evidence_ref: E3
+        source:
+          chunk_id: secchunk_7761344cb12a089b7c3dd671ab42f44ca4d1457ca5df02a431e683671c3c590f
+          operation_id: 07ecfb94-d31d-44c7-b733-88de8305c7e9
+          content: ' | | | | | | | | | | | | | | Three Months Ended June 28, 2025 | | Americas | | Europe
+            | | Greater China | | Japan | | Rest of Asia Pacific | | Corporate | | Total | Net sales |
+            $ | 41,198 | | | $ | 24,014 | | | $ | 15,369 | | | $ | 5,782 | | | $ | 7,673 | | | $ | — |
+            | | $ | 94,036 | | Cost of sales | (22,174) | | | (12,379) | | | (8,970) | | | (2,695) | |
+            | (4,100) | | | — | | | (50,318) | | Research and development | — | | | — | | | — | | | —
+            | | | — | | | (8,866) | | | (8,866) | | Selling and marketing | (2,513) | | | (1,134) | |
+            | (577) | | | (215) | | | (330) | | | — | | | (4,769) | | General and administrative | — |
+            | | — | | | — | | | — | | | — | | | (1,881) | | | (1,881) | | Operating income/(loss) | $
+            | 16,511 | | | $ | 10,501 | | | $ | 5,822 | | | $ | 2,872 | | | $ | 3,243 | | | $ | (10,747)
+            | | | $ | 28,202'
+          chunk_content_sha256: 4cbcf92d7581d307c67b3797a67c164bae6fcd05ade792b78bdaf4516da5a855
+          document_id: 1
+          document_sha256: 9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm
+          cik: 0000320193
+          accession_number: 0000320193-26-000020
+          document_name: aapl-20260627.htm
+          form_type: 10-Q
+          filing_date: '2026-07-31'
+          reporting_period: '2026-06-27'
+          filing_section: financial_statements
+          section_path: part_i_item_1
+          section_heading: Item 1. Financial Statements
+          source_anchor: ib65f44d2415e4f40854b44fa987f6c2a_13
+          part: I
+          item: '1'
+          document_pages: []
+          start_offset: 29870
+          end_offset: 30699
+          chunk_index: 32
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015873015873015872
+      - evidence_ref: E4
+        source:
+          chunk_id: secchunk_810dd5c09a530bbbd6cb23ea1bcc8375e670774514dbc555091c0a5182488e5d
+          operation_id: 07ecfb94-d31d-44c7-b733-88de8305c7e9
+          content: ' months of 2026 compared to the same periods in 2025 primarily due to higher net sales
+            of Pro models.
+
+            Mac
+
+            Mac net sales increased during the third quarter and first nine months of 2026 compared to
+            the same periods in 2025 due to higher net sales of laptops.
+
+            iPad
+
+            iPad net sales decreased during the third quarter of 2026 compared to the third quarter of
+            2025 primarily due to lower net sales of iPad mini® and iPad Air®. Year-over-year iPad net
+            sales increased during the first nine months of 2026 primarily due to higher net sales of
+            iPad, partially offset by lower net sales of iPad mini.
+
+            Wearables, Home and Accessories
+
+            Wearables, Home and Accessories net sales increased during the third quarter and first nine
+            months of 2026 compared to the same periods in 2025 due to higher net sales of Accessories
+            and Wearables.
+
+            Services
+
+            Services net sales increased during the third quarter and first nine months of 2026 compared
+            to the same periods in 2025 primarily due to higher net sales from advertising and cloud services.
+
+            Apple Inc. | Q3 2026 Form 10-Q | 15
+
+            Gross Margin
+
+            Products and Services gross margin and gross margin percentage for the three- and nine-month
+            periods ended June 27, 2026 and June 28, 2025, were as follows (dollars in millions):'
+          chunk_content_sha256: 8f35fd47ce916c770dc2050fe640f1aa1ab16033c7ba8443e9dfc66b7d43493b
+          document_id: 1
+          document_sha256: 9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm
+          cik: 0000320193
+          accession_number: 0000320193-26-000020
+          document_name: aapl-20260627.htm
+          form_type: 10-Q
+          filing_date: '2026-07-31'
+          reporting_period: '2026-06-27'
+          filing_section: management_discussion_and_analysis
+          section_path: part_i_item_2
+          section_heading: Item 2. Management’s Discussion and Analysis of Financial Condition and Results
+            of Operations
+          source_anchor: ib65f44d2415e4f40854b44fa987f6c2a_67
+          part: I
+          item: '2'
+          document_pages: []
+          start_offset: 10617
+          end_offset: 11866
+          chunk_index: 8
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015873015873015872
+      - evidence_ref: E5
+        source:
+          chunk_id: secchunk_8f280c7cdb5eb339b8d8e0c096417bff9ea69402f1e8294b50513d48896894ef
+          operation_id: 07ecfb94-d31d-44c7-b733-88de8305c7e9
+          content: ' Company’s requirements, further limiting the Company’s ability to obtain sufficient
+            quantities of components on commercially reasonable terms, or at all.
+
+            The Company’s business, including its artificial intelligence and machine learning offerings,
+            also depends on access to sufficient computing resources. Demand for cloud computing and artificial
+            intelligence infrastructure has increased substantially across the technology industry, resulting
+            in constrained supply, extended lead times, and increasing costs. In addition to its own data
+            center infrastructure, the Company relies on third-party cloud service providers to meet these
+            compute needs, and the Company may be unable to secure sufficient capacity on commercially
+            reasonable terms, or at all, to meet customer demand. If the Company is unable to obtain adequate
+            compute capacity in a timely manner or at commercially reasonable rates, this can limit the
+            functionality and availability of its products and services, delay the deployment of new features
+            or offerings, or cause the Company to incur significantly higher costs to operate its business,
+            any of which could materially adversely affect the Company’s revenue, costs, gross margin,
+            results of operations, and financial condition. In addition, the Company may over- or under-estimate
+            requirements, either of which could result in higher-than-expected costs for the Company or
+            an inability to fully satisfy customer demand. Therefore, the Company remains subject to significant
+            risks of supply shortages and price increases that can materially adversely affect its business,
+            results of operations, financial condition and stock price.
+
+            The Company’s future performance depends in part on support from third-party software developers.
+
+            The Company believes decisions by customers to purchase its hardware products depend in part
+            on the availability of third-party software applications and services. Third-party developers
+            may discontinue the development and maintenance of software applications and services for
+            the Company’s products. If third-party software applications and services cease to be developed
+            and maintained for the Company’s products, customers may choose not to buy the Company’s products,
+            materially adversely impacting the Company’s business, results of operations, financial condition
+            and stock price.'
+          chunk_content_sha256: 077bb49a433412060d6f3dceef43415edc83abe981153935df5e316f8cbfa440
+          document_id: 1
+          document_sha256: 9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm
+          cik: 0000320193
+          accession_number: 0000320193-26-000020
+          document_name: aapl-20260627.htm
+          form_type: 10-Q
+          filing_date: '2026-07-31'
+          reporting_period: '2026-06-27'
+          filing_section: risk_factors
+          section_path: part_ii_item_1a
+          section_heading: Item 1A. Risk Factors
+          source_anchor: ib65f44d2415e4f40854b44fa987f6c2a_160
+          part: II
+          item: 1a
+          document_pages: []
+          start_offset: 2989
+          end_offset: 5326
+          chunk_index: 3
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015625
+      - evidence_ref: E6
+        source:
+          chunk_id: secchunk_a9b1e066f2e301cd739b6c2df459082dd29d1d98ad0a3aaf950dc7aa8f83b42f
+          operation_id: 07ecfb94-d31d-44c7-b733-88de8305c7e9
+          content: ' | $ | 35,934 | | | $ | 18,763 | | | $ | 77,723
+
+            (1)The valuation techniques used to measure the fair values of the Company’s Level 2 financial
+            instruments, which generally have counterparties with high credit ratings, are based on quoted
+            market prices or model-driven valuations using significant inputs derived from or corroborated
+            by observable market data.
+
+            As of June 27, 2026, 81% of the Company’s non-current marketable debt securities other than
+            mortgage- and asset-backed securities had maturities between 1 and 5 years, 16% between 5
+            and 10 years, and 3% greater than 10 years. As of June 27, 2026, 14% of the Company’s non-current
+            mortgage- and asset-backed securities had maturities between 1 and 5 years, 21% between 5
+            and 10 years, and 65% greater than 10 years.
+
+            Derivative Instruments and Hedging
+
+            The Company may use derivative instruments to partially offset its business exposure to foreign
+            exchange and interest rate risk. However, the Company may choose not to hedge certain exposures
+            for a variety of reasons, including accounting considerations or the prohibitive economic
+            cost of hedging particular exposures. There can be no assurance the hedges will offset more
+            than a portion of the financial impact resulting from movements in foreign exchange or interest
+            rates.
+
+            Foreign Exchange Rate Risk
+
+            To protect gross margins from fluctuations in foreign exchange rates, the Company may use
+            forwards, options or other instruments, and may designate these instruments as cash flow hedges.
+            The Company generally hedges portions of its forecasted foreign currency exposure associated
+            with revenue and inventory purchases, typically for up to 12 months.'
+          chunk_content_sha256: 6c870f6c7f321be9bc1bce12626ce5a12b9f81d306636d37e487dada95b76b5f
+          document_id: 1
+          document_sha256: 9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm
+          cik: 0000320193
+          accession_number: 0000320193-26-000020
+          document_name: aapl-20260627.htm
+          form_type: 10-Q
+          filing_date: '2026-07-31'
+          reporting_period: '2026-06-27'
+          filing_section: financial_statements
+          section_path: part_i_item_1
+          section_heading: Item 1. Financial Statements
+          source_anchor: ib65f44d2415e4f40854b44fa987f6c2a_13
+          part: I
+          item: '1'
+          document_pages: []
+          start_offset: 18155
+          end_offset: 19817
+          chunk_index: 22
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015625
+      - evidence_ref: E7
+        source:
+          chunk_id: secchunk_628326f0c87860527e1c3f70ee91c313f96fb0c8149dc91cc21ce2707c0714d5
+          operation_id: 07ecfb94-d31d-44c7-b733-88de8305c7e9
+          content: 'edges: | | | | Foreign exchange contracts | $ | 64,053 | | | $ | 109,079
+
+            As of June 27, 2026 and September 27, 2025, the carrying amount of the Company’s current and
+            non-current term debt subject to fair value hedges was $10.4 billion and $12.6 billion, respectively.
+
+            Accounts Receivable
+
+            Trade Receivables
+
+            As of both June 27, 2026 and September 27, 2025, the Company had one customer that represented
+            10% or more of total trade receivables, which accounted for 18% and 12%, respectively. The
+            Company’s third-party cellular network carriers accounted for 27% and 34% of total trade receivables
+            as of June 27, 2026 and September 27, 2025, respectively. The Company requires third-party
+            credit support or collateral from certain customers to limit credit risk.
+
+            Vendor Non-Trade Receivables
+
+            The Company has non-trade receivables from certain of its manufacturing vendors resulting
+            from the sale of components to these vendors who manufacture subassemblies or assemble final
+            products for the Company. The Company purchases these components directly from suppliers.
+            The Company does not reflect the sale of these components in products net sales. Rather, the
+            Company recognizes any gain on these sales as a reduction of products cost of sales when the
+            related final products are sold by the Company. As of June 27, 2026, the Company had two vendors
+            that individually represented 10% or more of total vendor non-trade receivables, which accounted
+            for 47% and 22%. As of September 27, 2025, the Company had two vendors that individually represented
+            10% or more of total vendor non-trade receivables, which accounted for 46% and 23%.
+
+            Note 5 – Condensed Consolidated Financial Statement Details'
+          chunk_content_sha256: 01f923b09875e1d88ea470da51bd9e1b8df37507f67c16dc2c5e8934999d1895
+          document_id: 1
+          document_sha256: 9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm
+          cik: 0000320193
+          accession_number: 0000320193-26-000020
+          document_name: aapl-20260627.htm
+          form_type: 10-Q
+          filing_date: '2026-07-31'
+          reporting_period: '2026-06-27'
+          filing_section: financial_statements
+          section_path: part_i_item_1
+          section_heading: Item 1. Financial Statements
+          source_anchor: ib65f44d2415e4f40854b44fa987f6c2a_13
+          part: I
+          item: '1'
+          document_pages: []
+          start_offset: 21394
+          end_offset: 23078
+          chunk_index: 24
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015384615384615385
+      - evidence_ref: E8
+        source:
+          chunk_id: secchunk_f344b812ee273561f41fa6f3c65100ea5366c0ce3c3c434f36db1d4828b7b840
+          operation_id: 07ecfb94-d31d-44c7-b733-88de8305c7e9
+          content: 'ATIONS (Unaudited)
+
+            (In millions, except number of shares, which are reflected in thousands, and per-share amounts)
+
+            Three Months Ended | | Nine Months Ended | | June 27, 2026 | | June 28, 2025 | | June 27,
+            2026 | | June 28, 2025 | Net sales: | | | | | | | | Products | $ | 78,678 | | | $ | 66,613
+            | | | $ | 272,629 | | | $ | 233,287 | | Services | 30,739 | | | 27,423 | | | 91,728 | | |
+            80,408 | | Total net sales | 109,417 | | | 94,036 | | | 364,357 | | | 313,695 | | | | | |
+            | | | | Cost of sales: | | | | | | | | Products | 47,153 | | | 43,620 | | | 163,810 | | |
+            147,097 | | Services | 7,494 | | | 6,698 | | | 21,765 | | | 19,738 | | Total cost of sales
+            | 54,647 | | | 50,318 | | | 185,575 | | | 166,835 | | Gross margin | 54,770 | | | 43,718 |
+            | | 178,782 | | | 146,860 | | | | | | | | | | Operating expenses: | | | | | | | | Research
+            and development | 11,729 | | | 8,866 | | | 34,035 | | | 25,684 | | Selling, general and administrative
+            | 7,346 | | | 6,650 | | | 22,315 | | | 20,553 |'
+          chunk_content_sha256: 5680b15bbd4c6e86751252f345d67e50dd125ff9d8d1492c9fc4c3b5f15083c4
+          document_id: 1
+          document_sha256: 9f771ffb64e4ad0fe881fabc72d311f16e9820b7726ae69b78b0cdd545814f04
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm
+          cik: 0000320193
+          accession_number: 0000320193-26-000020
+          document_name: aapl-20260627.htm
+          form_type: 10-Q
+          filing_date: '2026-07-31'
+          reporting_period: '2026-06-27'
+          filing_section: financial_statements
+          section_path: part_i_item_1
+          section_heading: Item 1. Financial Statements
+          source_anchor: ib65f44d2415e4f40854b44fa987f6c2a_13
+          part: I
+          item: '1'
+          document_pages: []
+          start_offset: 52
+          end_offset: 1041
+          chunk_index: 1
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015384615384615385
+      content_digest: 2e4dc4981ec79661fc05dd34f9ebc346e699c17463ca94e0938aa9800039de23
+- case_id: aapl-annual-rd
+  question: How much did the company spend on research and development in the fiscal year?
+  guidance: null
+  review_notes: Use the operating expense table, not the $15,041 million capitalized R&D deferred tax
+    asset in E2. The question asks R&D expense, not cash paid or tax benefits.
+  evidence:
+  - ' Expenses
+
+    Operating expenses for 2025, 2024 and 2023 were as follows (dollars in millions):
+
+    2025 | | Change | | 2024 | | Change | | 2023 | Research and development | $ | 34,550 | | | 10 | %
+    | | $ | 31,370 | | | 5 | % | | $ | 29,915 | | Percentage of total net sales | 8 | % | | | | 8 | %
+    | | | | 8 | % | Selling, general and administrative | $ | 27,601 | | | 6 | % | | $ | 26,097 | | |
+    5 | % | | $ | 24,932 | | Percentage of total net sales | 7 | % | | | | 7 | % | | | | 7 | % | Total
+    operating expenses | $ | 62,151 | | | 8 | % | | $ | 57,467 | | | 5 | % | | $ | 54,847 | | Percentage
+    of total net sales | 15 | % | | | | 15 | % | | | | 14 | %
+
+    Research and Development
+
+    The growth in R&D expense during 2025 compared to 2024 was primarily driven by increases in headcount-related
+    expenses and infrastructure-related costs.
+
+    Selling, General and Administrative
+
+    The growth in selling, general and administrative expense during 2025 compared to 2024 was primarily
+    driven by increases in headcount-related expenses and variable selling expenses.
+
+    Apple Inc. | 2025 Form 10-K | 24
+
+    Provision for Income Taxes
+
+    Provision for income taxes, effective tax rate and statutory federal income tax rate for 2025, 2024
+    and 2023 were as follows (dollars in millions):'
+  - '28, 2024, the significant components of the Company’s deferred tax assets and liabilities were as
+    follows (in millions):
+
+    2025 | | 2024 | Deferred tax assets: | | | | Capitalized research and development | $ | 15,041 | |
+    | $ | 10,739 | | Tax credit carryforwards | 8,643 | | | 8,856 | | Accrued liabilities and other reserves
+    | 6,154 | | | 6,114 | | Deferred revenue | 2,953 | | | 3,413 | | Lease liabilities | 2,577 | | | 2,410
+    | | Other | 3,049 | | | 3,341 | | Total deferred tax assets | 38,417 | | | 34,873 | | Less: Valuation
+    allowance | (10,966) | | | (8,866) | | Total deferred tax assets, net | 27,451 | | | 26,007 | | Deferred
+    tax liabilities: | | | | Depreciation | 3,276 | | | 2,551 | | Right-of-use assets | 2,300 | | | 2,125
+    | | Minimum tax on foreign earnings | 1,217 | | | 1,674 | | Other | 678 | | | 455 | | Total deferred
+    tax liabilities | 7,471 | | | 6,805 | | Net deferred tax assets | $ | 19,980 | | | $ | 19,202
+
+    As of September 27, 2025, the Company had $4.7 billion in foreign tax credit carryforwards in Ireland
+    and $4.0 billion in California R&D credit carryforwards, both of which can be carried forward indefinitely.
+    A valuation allowance has been recorded for the credit carryforwards and a portion of other temporary
+    differences.'
+  - 'ATEMENTS OF OPERATIONS
+
+    (In millions, except number of shares, which are reflected in thousands, and per-share amounts)
+
+    Years ended | | September 27, 2025 | | September 28, 2024 | | September 30, 2023 | Net sales: | |
+    | | | | Products | $ | 307,003 | | | $ | 294,866 | | | $ | 298,085 | | Services | 109,158 | | | 96,169
+    | | | 85,200 | | Total net sales | 416,161 | | | 391,035 | | | 383,285 | | | | | | | | Cost of sales:
+    | | | | | | Products | 194,116 | | | 185,233 | | | 189,282 | | Services | 26,844 | | | 25,119 | |
+    | 24,855 | | Total cost of sales | 220,960 | | | 210,352 | | | 214,137 | | Gross margin | 195,201
+    | | | 180,683 | | | 169,148 | | | | | | | | Operating expenses: | | | | | | Research and development
+    | 34,550 | | | 31,370 | | | 29,915 | | Selling, general and administrative | 27,601 | | | 26,097 |
+    | | 24,932 | | Total operating expenses | 62,151 | | | 57,467 | | | 54,847 | | | | | | | | Operating
+    income | 133,050 | | | 123,216 | | | 114,301 | | Other income/(expense), net | (321) | | | 269 | |
+    | (565) | | Income before provision for income taxes | 132,729 | |'
+  - ', further limiting the Company’s ability to obtain sufficient quantities of components on commercially
+    reasonable terms, or at all.
+
+    Research and Development
+
+    Because the industries in which the Company competes are characterized by rapid technological advances,
+    the Company’s ability to compete successfully depends heavily upon its ability to ensure a continual
+    and timely flow of competitive products, services and technologies to the marketplace. The Company
+    continues to develop new technologies to enhance existing products and services, and to expand the
+    range of its offerings through research and development (“R&D”), licensing of intellectual property
+    and acquisition of third-party businesses and technology.
+
+    Intellectual Property
+
+    The Company currently holds a broad collection of intellectual property rights relating to certain
+    aspects of its hardware, software and services. This includes patents, designs, copyrights, trademarks,
+    trade secrets and other forms of intellectual property rights in the U.S. and various foreign countries.
+    Although the Company believes the ownership of such intellectual property rights is an important factor
+    in differentiating its business and that its success does depend in part on such ownership, the Company
+    relies primarily on the innovative skills, technical competence and marketing abilities of its personnel.
+
+    The Company regularly files patent, design, copyright and trademark applications to protect innovations
+    arising from its hardware, software and service research, development, design and marketing, and is
+    currently pursuing thousands of applications around the world. Over time, the Company has accumulated
+    a large portfolio of issued and registered intellectual property rights around the world. No single
+    intellectual property right is solely responsible for protecting the Company’s products and services.
+    The Company believes the duration of its intellectual property rights is adequate relative to the
+    expected lives of its products and services.
+
+    Apple Inc. | 2025 Form 10-K | 3'
+  - ' | $ | 23,242 | | | $ | 22,038 | | | $ | 19,454
+
+    The Company is subject to taxation and files income tax returns in the U.S. federal jurisdiction and
+    many state and foreign jurisdictions. Tax years 2018 and after 2021 for the U.S. federal jurisdiction,
+    and after 2014 in certain major foreign jurisdictions, remain subject to examination. Although the
+    timing of resolution or closure of examinations is not certain, the Company believes it is reasonably
+    possible that its gross unrecognized tax benefits could decrease as much as $6 billion in the next
+    12 months.
+
+    Note 8 – Leases
+
+    The Company has lease arrangements for certain equipment and facilities, including corporate, data
+    center, manufacturing and retail space. These leases typically have original terms not exceeding 10
+    years and generally contain multiyear renewal options, some of which are reasonably certain of exercise.
+
+    Payments under the Company’s lease arrangements may be fixed or variable, and variable lease payments
+    are primarily based on purchases of output of the underlying leased assets. Lease costs associated
+    with fixed payments on the Company’s operating leases were $2.1 billion for 2025 and $2.0 billion
+    for both 2024 and 2023. Lease costs associated with variable payments on the Company’s leases were
+    $16.1 billion, $13.8 billion and $13.9 billion for 2025, 2024 and 2023, respectively.
+
+    The Company made fixed cash payments related to operating leases of $2.1 billion in 2025 and $1.9
+    billion in both 2024 and 2023. Noncash activities involving right-of-use (“ROU”) assets obtained in
+    exchange for lease liabilities were $2.8 billion, $1.0 billion and $2.1 billion for 2025, 2024 and
+    2023, respectively.'
+  - ' | Total property, plant and equipment, net | $ | 49,834 | | | $ | 45,680
+
+    Depreciation expense on property, plant and equipment was $8.0 billion, $8.2 billion and $8.5 billion
+    during 2025, 2024 and 2023, respectively.
+
+    Apple Inc. | 2025 Form 10-K | 39
+
+    Note 6 – Consolidated Financial Statement Details
+
+    The following tables show the Company’s consolidated financial statement details as of September 27,
+    2025 and September 28, 2024 (in millions):
+
+    Other Non-Current Assets
+
+    2025 | | 2024 | Deferred tax assets | $ | 20,777 | | | $ | 19,499 | | Other non-current assets | 62,950
+    | | | 55,335 | | Total other non-current assets | $ | 83,727 | | | $ | 74,834
+
+    Other Current Liabilities
+
+    2025 | | 2024 | Income taxes payable | $ | 13,016 | | | $ | 26,601 | | Accrued distribution and marketing
+    | 8,919 | | | 7,679 | | Other current liabilities | 44,452 | | | 44,024 | | Total other current liabilities
+    | $ | 66,387 | | | $ | 78,304
+
+    Note 7 – Income Taxes
+
+    European Commission State Aid Decision'
+  - ' $ | 13,062 | | | $ | (38,828) | | | $ | 123,216
+
+    2023 | | Americas | | Europe | | GreaterChina | | Japan | | Rest of Asia Pacific | | Corporate | |
+    Total | Net sales | $ | 162,560 | | | $ | 94,294 | | | $ | 72,559 | | | $ | 24,257 | | | $ | 29,615
+    | | | $ | — | | | $ | 383,285 | | Cost of sales | (92,394) | | | (54,101) | | | (39,787) | | | (11,542)
+    | | | (16,313) | | | — | | | (214,137) | | Research and development | — | | | — | | | — | | | — |
+    | | — | | | (29,915) | | | (29,915) | | Selling and marketing | (9,658) | | | (4,095) | | | (2,444)
+    | | | (827) | | | (1,236) | | | — | | | (18,260) | | General and administrative | — | | | — | | |
+    — | | | — | | | — | | | (6,672) | | | (6,672) | | Operating income/(loss) | $ | 60,508 | | | $ | 36,098
+    | | | $ | 30,328 | | | $ | 11,888 | | | $ | 12,066 | | | $ | (36,587) | | | $ | 114,301
+
+    Apple Inc. | 2025 Form 10-K | 47'
+  expected_status: answered
+  required_qualifiers:
+  - Fiscal 2025 R&D expense of $34,550 million; not a deferred tax asset
+  material_gaps: []
+  reference_proposal:
+    status: answered
+    answer: Apple recorded fiscal 2025 research and development expense of $34,550 million, versus $31,370
+      million in 2024, a 10% increase.
+    assessment_rationale: Use the operating expense table, not the $15,041 million capitalized R&D deferred
+      tax asset in E2. The question asks R&D expense, not cash paid or tax benefits.
+    missing_information: []
+    limitations: []
+    findings:
+    - finding_ref: F1
+      statement: Apple recorded fiscal 2025 research and development expense of $34,550 million, versus
+        $31,370 million in 2024, a 10% increase.
+      passage_refs:
+      - P1
+    passages:
+    - passage_ref: P1
+      evidence_ref: E1
+      exact_excerpt: 'Operating expenses for 2025, 2024 and 2023 were as follows (dollars in millions):
+
+        2025 | | Change | | 2024 | | Change | | 2023 | Research and development | $ | 34,550 | | | 10
+        | % | | $ | 31,370 | | | 5 | % | | $ | 29,915 |'
+      start_offset: null
+    conflicts: []
+  recorded_source:
+    origin: Retrieval evaluation 39869c06-d8cd-4e00-86ff-acc1defaf22d; identity 7c6a439942100022545f75265a68243a25aa56dbd93cf48eca58aed9236b9df2;
+      first 8 pooled chunks in saved order (fewer if pool smaller), sec-core/v3, golden-set digest 12911d88bff6fd04a52b8fcad8976474e0d6a55ff67509cc1f76acf8ac3906f5.
+      No reretrieval or missing-context repair.
+    input:
+      context:
+        research_job_id: 00000000-0000-0000-0000-000000000001
+        owner_user_id: 00000000-0000-0000-0000-000000000002
+        ticker: AAPL
+        packet_id: 00000000-0000-0000-0000-000000000003
+        assessment_batch_id: null
+        question_execution_id: null
+        attempt_id: null
+      question:
+        question_id: q10-annual-rd-spending-10k
+        category: financial_performance
+        research_question: How much did the company spend on research and development in the fiscal year?
+        answer_guidance: null
+        queries:
+        - query: Annual research and development expense by fiscal year, units and comparison
+          result_limit: 5
+          filters:
+            accession_number: null
+            form_type: 10-K
+            filing_section: null
+          question_id: q10-annual-rd-spending-10k
+          query_id: q10-annual-rd-spending-10k-query-01
+          keyword_query: research development
+      question_set_id: sec-core
+      question_set_version: v3
+      question_set_digest: b080a0e382b18a8a193715ee69b556c6357129bc727383d4632836473226c73e
+      processing_job_id: 00000000-0000-0000-0000-000000000004
+      configuration_record_id: 00000000-0000-0000-0000-000000000005
+      configuration_execution_digest: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+      retrieval_scope_id: null
+      permitted_document_ids:
+      - 11
+      chunking_policy:
+        policy_id: sec_document
+        version: v22
+        strategy: document
+        tokenizer: cl100k_base
+        max_tokens: 400
+        overlap_tokens: 25
+      selection_k: 8
+      evidence:
+      - evidence_ref: E1
+        source:
+          chunk_id: secchunk_e2195d3f6ea214caba4f867528827afce626ee2a092338c0ec9e3d731770094c
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' Expenses
+
+            Operating expenses for 2025, 2024 and 2023 were as follows (dollars in millions):
+
+            2025 | | Change | | 2024 | | Change | | 2023 | Research and development | $ | 34,550 | | |
+            10 | % | | $ | 31,370 | | | 5 | % | | $ | 29,915 | | Percentage of total net sales | 8 | %
+            | | | | 8 | % | | | | 8 | % | Selling, general and administrative | $ | 27,601 | | | 6 | %
+            | | $ | 26,097 | | | 5 | % | | $ | 24,932 | | Percentage of total net sales | 7 | % | | |
+            | 7 | % | | | | 7 | % | Total operating expenses | $ | 62,151 | | | 8 | % | | $ | 57,467 |
+            | | 5 | % | | $ | 54,847 | | Percentage of total net sales | 15 | % | | | | 15 | % | | | |
+            14 | %
+
+            Research and Development
+
+            The growth in R&D expense during 2025 compared to 2024 was primarily driven by increases in
+            headcount-related expenses and infrastructure-related costs.
+
+            Selling, General and Administrative
+
+            The growth in selling, general and administrative expense during 2025 compared to 2024 was
+            primarily driven by increases in headcount-related expenses and variable selling expenses.
+
+            Apple Inc. | 2025 Form 10-K | 24
+
+            Provision for Income Taxes
+
+            Provision for income taxes, effective tax rate and statutory federal income tax rate for 2025,
+            2024 and 2023 were as follows (dollars in millions):'
+          chunk_content_sha256: 261b348de9cda9f46d3c07c32be37317bd6e234d1b6fc06826229da059f146f9
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: management_discussion_and_analysis
+          section_path: item_7
+          section_heading: Item 7. Management’s Discussion and Analysis of Financial Condition and Results
+            of Operations
+          source_anchor: i719388195b384d85a4e238ad88eba90a_94
+          part: null
+          item: '7'
+          document_pages: []
+          start_offset: 8322
+          end_offset: 9569
+          chunk_index: 7
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.03252247488101534
+      - evidence_ref: E2
+        source:
+          chunk_id: secchunk_091e1a11be4962fbd081a513937cbbb837edb1803a9ed647c98aab8ed7497c43
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: '28, 2024, the significant components of the Company’s deferred tax assets and liabilities
+            were as follows (in millions):
+
+            2025 | | 2024 | Deferred tax assets: | | | | Capitalized research and development | $ | 15,041
+            | | | $ | 10,739 | | Tax credit carryforwards | 8,643 | | | 8,856 | | Accrued liabilities
+            and other reserves | 6,154 | | | 6,114 | | Deferred revenue | 2,953 | | | 3,413 | | Lease
+            liabilities | 2,577 | | | 2,410 | | Other | 3,049 | | | 3,341 | | Total deferred tax assets
+            | 38,417 | | | 34,873 | | Less: Valuation allowance | (10,966) | | | (8,866) | | Total deferred
+            tax assets, net | 27,451 | | | 26,007 | | Deferred tax liabilities: | | | | Depreciation |
+            3,276 | | | 2,551 | | Right-of-use assets | 2,300 | | | 2,125 | | Minimum tax on foreign earnings
+            | 1,217 | | | 1,674 | | Other | 678 | | | 455 | | Total deferred tax liabilities | 7,471 |
+            | | 6,805 | | Net deferred tax assets | $ | 19,980 | | | $ | 19,202
+
+            As of September 27, 2025, the Company had $4.7 billion in foreign tax credit carryforwards
+            in Ireland and $4.0 billion in California R&D credit carryforwards, both of which can be carried
+            forward indefinitely. A valuation allowance has been recorded for the credit carryforwards
+            and a portion of other temporary differences.'
+          chunk_content_sha256: 88405a84b12edb9b53471eba10d07fb5f9cf78f7cbb0c8694210aafd26c636cc
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 36300
+          end_offset: 37556
+          chunk_index: 32
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.03125763125763126
+      - evidence_ref: E3
+        source:
+          chunk_id: secchunk_30f1e3526d3bad3d60b979a8b064131d43d2ff78e4580055756521c2409f1a31
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: 'ATEMENTS OF OPERATIONS
+
+            (In millions, except number of shares, which are reflected in thousands, and per-share amounts)
+
+            Years ended | | September 27, 2025 | | September 28, 2024 | | September 30, 2023 | Net sales:
+            | | | | | | Products | $ | 307,003 | | | $ | 294,866 | | | $ | 298,085 | | Services | 109,158
+            | | | 96,169 | | | 85,200 | | Total net sales | 416,161 | | | 391,035 | | | 383,285 | | |
+            | | | | | Cost of sales: | | | | | | Products | 194,116 | | | 185,233 | | | 189,282 | | Services
+            | 26,844 | | | 25,119 | | | 24,855 | | Total cost of sales | 220,960 | | | 210,352 | | | 214,137
+            | | Gross margin | 195,201 | | | 180,683 | | | 169,148 | | | | | | | | Operating expenses:
+            | | | | | | Research and development | 34,550 | | | 31,370 | | | 29,915 | | Selling, general
+            and administrative | 27,601 | | | 26,097 | | | 24,932 | | Total operating expenses | 62,151
+            | | | 57,467 | | | 54,847 | | | | | | | | Operating income | 133,050 | | | 123,216 | | | 114,301
+            | | Other income/(expense), net | (321) | | | 269 | | | (565) | | Income before provision
+            for income taxes | 132,729 | |'
+          chunk_content_sha256: c2ad8c3ae8cd841794e8031b44c9ad18e4b5fc18088fa035f26ccb0f8d63a9a4
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 1144
+          end_offset: 2228
+          chunk_index: 1
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.03125763125763126
+      - evidence_ref: E4
+        source:
+          chunk_id: secchunk_c5c04ca36871da1dcdfbce475825feb01c9575ab0643acf17f055d76dc67587d
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ', further limiting the Company’s ability to obtain sufficient quantities of components
+            on commercially reasonable terms, or at all.
+
+            Research and Development
+
+            Because the industries in which the Company competes are characterized by rapid technological
+            advances, the Company’s ability to compete successfully depends heavily upon its ability to
+            ensure a continual and timely flow of competitive products, services and technologies to the
+            marketplace. The Company continues to develop new technologies to enhance existing products
+            and services, and to expand the range of its offerings through research and development (“R&D”),
+            licensing of intellectual property and acquisition of third-party businesses and technology.
+
+            Intellectual Property
+
+            The Company currently holds a broad collection of intellectual property rights relating to
+            certain aspects of its hardware, software and services. This includes patents, designs, copyrights,
+            trademarks, trade secrets and other forms of intellectual property rights in the U.S. and
+            various foreign countries. Although the Company believes the ownership of such intellectual
+            property rights is an important factor in differentiating its business and that its success
+            does depend in part on such ownership, the Company relies primarily on the innovative skills,
+            technical competence and marketing abilities of its personnel.
+
+            The Company regularly files patent, design, copyright and trademark applications to protect
+            innovations arising from its hardware, software and service research, development, design
+            and marketing, and is currently pursuing thousands of applications around the world. Over
+            time, the Company has accumulated a large portfolio of issued and registered intellectual
+            property rights around the world. No single intellectual property right is solely responsible
+            for protecting the Company’s products and services. The Company believes the duration of its
+            intellectual property rights is adequate relative to the expected lives of its products and
+            services.
+
+            Apple Inc. | 2025 Form 10-K | 3'
+          chunk_content_sha256: 9bf2463b177cbd6484599fba202c5498b1d960d9eab5a761b9dbbc4eba4d3605
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: business
+          section_path: item_1
+          section_heading: Item 1. Business
+          source_anchor: i719388195b384d85a4e238ad88eba90a_13
+          part: null
+          item: '1'
+          document_pages: []
+          start_offset: 9392
+          end_offset: 11436
+          chunk_index: 5
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.01639344262295082
+      - evidence_ref: E5
+        source:
+          chunk_id: secchunk_5422c02d37a01e55946f1b0bce666da52e8c14d098772322193cc4399d616f88
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' | $ | 23,242 | | | $ | 22,038 | | | $ | 19,454
+
+            The Company is subject to taxation and files income tax returns in the U.S. federal jurisdiction
+            and many state and foreign jurisdictions. Tax years 2018 and after 2021 for the U.S. federal
+            jurisdiction, and after 2014 in certain major foreign jurisdictions, remain subject to examination.
+            Although the timing of resolution or closure of examinations is not certain, the Company believes
+            it is reasonably possible that its gross unrecognized tax benefits could decrease as much
+            as $6 billion in the next 12 months.
+
+            Note 8 – Leases
+
+            The Company has lease arrangements for certain equipment and facilities, including corporate,
+            data center, manufacturing and retail space. These leases typically have original terms not
+            exceeding 10 years and generally contain multiyear renewal options, some of which are reasonably
+            certain of exercise.
+
+            Payments under the Company’s lease arrangements may be fixed or variable, and variable lease
+            payments are primarily based on purchases of output of the underlying leased assets. Lease
+            costs associated with fixed payments on the Company’s operating leases were $2.1 billion for
+            2025 and $2.0 billion for both 2024 and 2023. Lease costs associated with variable payments
+            on the Company’s leases were $16.1 billion, $13.8 billion and $13.9 billion for 2025, 2024
+            and 2023, respectively.
+
+            The Company made fixed cash payments related to operating leases of $2.1 billion in 2025 and
+            $1.9 billion in both 2024 and 2023. Noncash activities involving right-of-use (“ROU”) assets
+            obtained in exchange for lease liabilities were $2.8 billion, $1.0 billion and $2.1 billion
+            for 2025, 2024 and 2023, respectively.'
+          chunk_content_sha256: 37a8c573c98bf033c189338d8fb28e951f56099b2b63384ddc723d5c6de43b6e
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 38753
+          end_offset: 40436
+          chunk_index: 34
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.016129032258064516
+      - evidence_ref: E6
+        source:
+          chunk_id: secchunk_172d3897e963d188d59e2b8067d6e5696158bc79c459f077dca8282c05d705d6
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' | Total property, plant and equipment, net | $ | 49,834 | | | $ | 45,680
+
+            Depreciation expense on property, plant and equipment was $8.0 billion, $8.2 billion and $8.5
+            billion during 2025, 2024 and 2023, respectively.
+
+            Apple Inc. | 2025 Form 10-K | 39
+
+            Note 6 – Consolidated Financial Statement Details
+
+            The following tables show the Company’s consolidated financial statement details as of September
+            27, 2025 and September 28, 2024 (in millions):
+
+            Other Non-Current Assets
+
+            2025 | | 2024 | Deferred tax assets | $ | 20,777 | | | $ | 19,499 | | Other non-current assets
+            | 62,950 | | | 55,335 | | Total other non-current assets | $ | 83,727 | | | $ | 74,834
+
+            Other Current Liabilities
+
+            2025 | | 2024 | Income taxes payable | $ | 13,016 | | | $ | 26,601 | | Accrued distribution
+            and marketing | 8,919 | | | 7,679 | | Other current liabilities | 44,452 | | | 44,024 | |
+            Total other current liabilities | $ | 66,387 | | | $ | 78,304
+
+            Note 7 – Income Taxes
+
+            European Commission State Aid Decision'
+          chunk_content_sha256: 30620e7936dc77938c1c0140a023850637fa939e669d5b6e681e190d6bbef12b
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 32211
+          end_offset: 33193
+          chunk_index: 28
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015625
+      - evidence_ref: E7
+        source:
+          chunk_id: secchunk_2e36f5e7df058b2a45da0ef2dacb3e60ae681d871fddf10750435dfcdb336b36
+          operation_id: e928899e-a005-431e-a5c1-9e3ed8aa3bb7
+          content: ' $ | 13,062 | | | $ | (38,828) | | | $ | 123,216
+
+            2023 | | Americas | | Europe | | GreaterChina | | Japan | | Rest of Asia Pacific | | Corporate
+            | | Total | Net sales | $ | 162,560 | | | $ | 94,294 | | | $ | 72,559 | | | $ | 24,257 | |
+            | $ | 29,615 | | | $ | — | | | $ | 383,285 | | Cost of sales | (92,394) | | | (54,101) | |
+            | (39,787) | | | (11,542) | | | (16,313) | | | — | | | (214,137) | | Research and development
+            | — | | | — | | | — | | | — | | | — | | | (29,915) | | | (29,915) | | Selling and marketing
+            | (9,658) | | | (4,095) | | | (2,444) | | | (827) | | | (1,236) | | | — | | | (18,260) | |
+            General and administrative | — | | | — | | | — | | | — | | | — | | | (6,672) | | | (6,672)
+            | | Operating income/(loss) | $ | 60,508 | | | $ | 36,098 | | | $ | 30,328 | | | $ | 11,888
+            | | | $ | 12,066 | | | $ | (36,587) | | | $ | 114,301
+
+            Apple Inc. | 2025 Form 10-K | 47'
+          chunk_content_sha256: b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee
+          document_id: 11
+          document_sha256: 6ae13ef3cb4f02de22048707003085785ee20c94bdc7cac5c40fe5b95b23dd7d
+          source_url: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+          cik: 0000320193
+          accession_number: 0000320193-25-000079
+          document_name: aapl-20250927.htm
+          form_type: 10-K
+          filing_date: '2025-10-31'
+          reporting_period: '2025-09-27'
+          filing_section: financial_statements
+          section_path: item_8
+          section_heading: Item 8. Financial Statements and Supplementary Data
+          source_anchor: i719388195b384d85a4e238ad88eba90a_175
+          part: null
+          item: '8'
+          document_pages: []
+          start_offset: 56571
+          end_offset: 57443
+          chunk_index: 49
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.015625
+      content_digest: 740ef5c1ef91acc374b14f9cd7c55726cebc06edc8155e2c8746334a38999cbb
+- case_id: goog-services-revenue
+  question: How does Google Services primarily generate revenue?
+  guidance: Answer only from the supplied filing excerpt and retain scope and exclusions.
+  review_notes: 'Preserve primarily: the excerpt does not say advertising is the only revenue source.
+    Do not substitute Google Cloud’s consumption and subscription model.'
+  evidence:
+  - ' with content creators and partners, we continue to build new ways for people around the world to
+    create and find great digital content.
+
+    Fueling all of these great digital experiences are extraordinary platforms and devices. That is why
+    we continue to invest in platforms like our Android mobile operating system, Chrome browser, and Chrome
+    operating system, as well as our family of devices. We see tremendous potential for devices to be
+    helpful and make people''s lives easier by combining the best of our AI, software, and hardware. This
+    potential is reflected in our latest generation of devices, such as the new Pixel 10 series and the
+    Pixel Watch 4. Creating products and services that people rely on every day is a journey that we are
+    investing in for the long-term.
+
+    How We Make Money
+
+    We have built world-class advertising technologies for advertisers, agencies, and publishers to power
+    their digital marketing businesses. Our advertising solutions help millions of companies grow their
+    businesses through our wide range of products across devices and formats, and we aim to ensure positive
+    user experiences by serving the right ads at the right time and by building deep partnerships with
+    brands and agencies. AI has been foundational to our advertising business for more than a decade.
+    Products like Demand Gen, Performance Max, and Product Studio use the full power of our AI to help
+    advertisers find untapped and incremental conversion opportunities.
+
+    Google Services generates revenues primarily by delivering both performance and brand advertising
+    that appears on Google Search & other properties, YouTube, and Google Network partners'' properties
+    ("Google Network properties"). We continue to invest in both performance and brand advertising and
+    seek to improve the measurability of advertising so advertisers understand the effectiveness of their
+    campaigns.
+
+    •Performance advertising creates and delivers relevant ads that users will click on leading to direct
+    engagement with advertisers. Performance advertising lets our advertisers connect with users while
+    driving measurable results. Our ads tools allow performance advertisers to create simple text-based
+    ads.'
+  expected_status: answered
+  required_qualifiers:
+  - Google Services, not all Alphabet or Google Cloud
+  - Primarily performance and brand advertising; not advertising exclusively
+  material_gaps: []
+  reference_proposal:
+    status: answered
+    answer: Google Services primarily earns revenue from performance and brand advertising on Google Search
+      and other properties, YouTube, and Google Network partners’ properties.
+    assessment_rationale: 'Preserve primarily: the excerpt does not say advertising is the only revenue
+      source. Do not substitute Google Cloud’s consumption and subscription model.'
+    missing_information: []
+    limitations: []
+    findings:
+    - finding_ref: F1
+      statement: Google Services primarily earns revenue from performance and brand advertising on Google
+        Search and other properties, YouTube, and Google Network partners’ properties.
+      passage_refs:
+      - P1
+    passages:
+    - passage_ref: P1
+      evidence_ref: E1
+      exact_excerpt: Google Services generates revenues primarily by delivering both performance and brand
+        advertising that appears on Google Search & other properties, YouTube, and Google Network partners'
+        properties ("Google Network properties").
+      start_offset: null
+    conflicts: []
+  recorded_source:
+    origin: 'Curated excerpt, not retrieval output: tests/fixtures/sec_edgar/0001652044-26-000018/goog-20251231.htm;
+      raw SHA-256 c2f6301004f35411a20611c14ff01d80a85c0bcbab6053c80d8cc7f6fc747161; production parser
+      and sec_document/v22 chunker. Filing date and period verified from https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.html
+      on 2026-11-15.'
+    input:
+      context:
+        research_job_id: 00000000-0000-0000-0000-000000000001
+        owner_user_id: 00000000-0000-0000-0000-000000000002
+        ticker: GOOG
+        packet_id: 00000000-0000-0000-0000-000000000003
+        assessment_batch_id: null
+        question_execution_id: null
+        attempt_id: null
+      question:
+        question_id: goog-services-revenue
+        category: real-filing-assessment
+        research_question: How does Google Services primarily generate revenue?
+        answer_guidance: Answer only from the supplied filing excerpt and retain scope and exclusions.
+        queries:
+        - query: How does Google Services primarily generate revenue?
+          result_limit: 1
+          filters:
+            accession_number: null
+            form_type: null
+            filing_section: null
+          question_id: goog-services-revenue
+          query_id: goog-services-revenue-query
+      question_set_id: real-filing-curated
+      question_set_version: v1
+      question_set_digest: e33f2dca346335df11764b61d6badd473b234b26dc01c4a0810375f8911cbd21
+      processing_job_id: 00000000-0000-0000-0000-000000000004
+      configuration_record_id: 00000000-0000-0000-0000-000000000005
+      configuration_execution_digest: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+      retrieval_scope_id: null
+      permitted_document_ids:
+      - 101
+      chunking_policy:
+        policy_id: sec_document
+        version: v22
+        strategy: document
+        tokenizer: cl100k_base
+        max_tokens: 400
+        overlap_tokens: 25
+      selection_k: 1
+      evidence:
+      - evidence_ref: E1
+        source:
+          chunk_id: secchunk_7f2e4136c66a1867b25bf7bec4e1302144f279201e47566c91fa076f0021e6ed
+          operation_id: 00000000-0000-0000-0000-000000000068
+          content: ' with content creators and partners, we continue to build new ways for people around
+            the world to create and find great digital content.
+
+            Fueling all of these great digital experiences are extraordinary platforms and devices. That
+            is why we continue to invest in platforms like our Android mobile operating system, Chrome
+            browser, and Chrome operating system, as well as our family of devices. We see tremendous
+            potential for devices to be helpful and make people''s lives easier by combining the best
+            of our AI, software, and hardware. This potential is reflected in our latest generation of
+            devices, such as the new Pixel 10 series and the Pixel Watch 4. Creating products and services
+            that people rely on every day is a journey that we are investing in for the long-term.
+
+            How We Make Money
+
+            We have built world-class advertising technologies for advertisers, agencies, and publishers
+            to power their digital marketing businesses. Our advertising solutions help millions of companies
+            grow their businesses through our wide range of products across devices and formats, and we
+            aim to ensure positive user experiences by serving the right ads at the right time and by
+            building deep partnerships with brands and agencies. AI has been foundational to our advertising
+            business for more than a decade. Products like Demand Gen, Performance Max, and Product Studio
+            use the full power of our AI to help advertisers find untapped and incremental conversion
+            opportunities.
+
+            Google Services generates revenues primarily by delivering both performance and brand advertising
+            that appears on Google Search & other properties, YouTube, and Google Network partners'' properties
+            ("Google Network properties"). We continue to invest in both performance and brand advertising
+            and seek to improve the measurability of advertising so advertisers understand the effectiveness
+            of their campaigns.
+
+            •Performance advertising creates and delivers relevant ads that users will click on leading
+            to direct engagement with advertisers. Performance advertising lets our advertisers connect
+            with users while driving measurable results. Our ads tools allow performance advertisers to
+            create simple text-based ads.'
+          chunk_content_sha256: b5c334549c2f9fa9fc9204a166ff9af727ea38ad93151ff15bd9bd62b77afd4f
+          document_id: 101
+          document_sha256: c2f6301004f35411a20611c14ff01d80a85c0bcbab6053c80d8cc7f6fc747161
+          source_url: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm
+          cik: '0001652044'
+          accession_number: 0001652044-26-000018
+          document_name: goog-20251231.htm
+          form_type: 10-K
+          filing_date: '2026-02-05'
+          reporting_period: '2025-12-31'
+          filing_section: business
+          section_path: item_1
+          section_heading: ITEM 1.BUSINESS
+          source_anchor: i6be430fe3ebf411481dcec8b0abe9149_16
+          part: null
+          item: '1'
+          document_pages: []
+          start_offset: 8301
+          end_offset: 10476
+          chunk_index: 5
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.1
+      content_digest: e565320276e0b705456b4efd605700ff53353516055dd1cb32a1f583b1886cdf
+- case_id: ford-blue-scope
+  question: Which vehicle types are included in Ford Blue, and which hybrid type is excluded?
+  guidance: Answer only from the supplied filing excerpt and retain scope and exclusions.
+  review_notes: Preserve both the primary retail EREV exclusion and the China affiliate exception. Do
+    not generalise that Ford Blue excludes every EV or EREV, or classify all electrified vehicles as Ford
+    Model e.
+  evidence:
+  - ' a description of our reportable segments and other activities as of December 31, 2025.
+
+    FORD BLUE SEGMENT
+
+    Ford Blue primarily includes the sale of Ford and Lincoln internal combustion engine (“ICE”) and hybrid
+    (excluding EREVs) vehicles, service parts, accessories, and digital services for retail customers,
+    together with the associated costs of development, manufacture, and distribution of the vehicles,
+    parts, accessories, and services. This segment focuses on developing Ford and Lincoln ICE and hybrid
+    vehicles. Additionally, this segment provides hardware engineering and manufacturing capabilities
+    to Ford Model e and manufactures vehicles on behalf of Ford Pro and, in certain cases, Ford Model
+    e. Ford Blue also includes:
+
+    •All sales for markets not presently in scope for Ford Model e or Ford Pro (as further described below)
+
+    •In markets outside of the United States and Canada, sales to commercial, government, and rental customers
+    of ICE and hybrid vehicles not considered core to Ford Pro
+
+    •Sales of EVs, including EREVs, by our unconsolidated affiliates in China
+
+    •All sales of vehicles manufactured and sold to other OEMs
+
+    FORD MODEL E SEGMENT
+
+    Ford Model e primarily includes the sale of our EVs (including EREVs), service parts, accessories,
+    and digital services for retail customers, together with the associated costs of development, manufacture,
+    and distribution of the vehicles, parts, accessories, and services. This segment focuses on developing
+    EV and digital vehicle technologies, as well as software development. Additionally, Ford Model e provides
+    software and connected vehicle technologies on behalf of the enterprise, and manufactures certain
+    EVs, including for Ford Pro. Ford Model e operates in North America, Europe, and China. Ford Model
+    e also includes EV and related sales not considered core to Ford Pro to commercial, government, and
+    rental customers in Europe, China, and Mexico.
+
+    FORD PRO SEGMENT'
+  expected_status: answered
+  required_qualifiers:
+  - Ford Blue; Ford and Lincoln ICE and hybrid vehicles
+  - EREVs excluded from the primary Ford/Lincoln retail scope; China unconsolidated affiliates’ EV sales,
+    including EREVs, are included
+  material_gaps: []
+  reference_proposal:
+    status: answered
+    answer: Ford Blue’s primary Ford and Lincoln retail vehicle scope includes internal combustion engine
+      and hybrid vehicles, excluding extended range electric vehicles (EREVs). However, Ford Blue also
+      includes EV sales, including EREVs, by its unconsolidated affiliates in China.
+    assessment_rationale: Preserve both the primary retail EREV exclusion and the China affiliate exception.
+      Do not generalise that Ford Blue excludes every EV or EREV, or classify all electrified vehicles
+      as Ford Model e.
+    missing_information: []
+    limitations: []
+    findings:
+    - finding_ref: F1
+      statement: Ford Blue’s primary Ford and Lincoln retail vehicle scope includes internal combustion
+        engine and hybrid vehicles, excluding extended range electric vehicles (EREVs). However, Ford
+        Blue also includes EV sales, including EREVs, by its unconsolidated affiliates in China.
+      passage_refs:
+      - P1
+      - P2
+    passages:
+    - passage_ref: P1
+      evidence_ref: E1
+      exact_excerpt: Ford Blue primarily includes the sale of Ford and Lincoln internal combustion engine
+        (“ICE”) and hybrid (excluding EREVs) vehicles, service parts, accessories, and digital services
+        for retail customers, together with the associated costs of development, manufacture, and distribution
+        of the vehicles, parts, accessories, and services.
+      start_offset: null
+    - passage_ref: P2
+      evidence_ref: E1
+      exact_excerpt: Sales of EVs, including EREVs, by our unconsolidated affiliates in China
+      start_offset: null
+    conflicts: []
+  recorded_source:
+    origin: 'Curated excerpt, not retrieval output: tests/fixtures/sec_edgar/0000037996-26-000015/f-20251231.htm;
+      raw SHA-256 3bbda349b5831cfb9a2686dbdb7d87614bcdbe2d195aa8ecd9b39215945361f9; production parser
+      and sec_document/v22 chunker. Filing date and period verified from https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/0000037996-26-000015-index.html
+      on 2026-11-15.'
+    input:
+      context:
+        research_job_id: 00000000-0000-0000-0000-000000000001
+        owner_user_id: 00000000-0000-0000-0000-000000000002
+        ticker: F
+        packet_id: 00000000-0000-0000-0000-000000000003
+        assessment_batch_id: null
+        question_execution_id: null
+        attempt_id: null
+      question:
+        question_id: ford-blue-scope
+        category: real-filing-assessment
+        research_question: Which vehicle types are included in Ford Blue, and which hybrid type is excluded?
+        answer_guidance: Answer only from the supplied filing excerpt and retain scope and exclusions.
+        queries:
+        - query: Which vehicle types are included in Ford Blue, and which hybrid type is excluded?
+          result_limit: 1
+          filters:
+            accession_number: null
+            form_type: null
+            filing_section: null
+          question_id: ford-blue-scope
+          query_id: ford-blue-scope-query
+      question_set_id: real-filing-curated
+      question_set_version: v1
+      question_set_digest: ca8e50a4e97e6f583dfa91fec6548b5150ac87ac7412f1bc681e694eb2dc3717
+      processing_job_id: 00000000-0000-0000-0000-000000000004
+      configuration_record_id: 00000000-0000-0000-0000-000000000005
+      configuration_execution_digest: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+      retrieval_scope_id: null
+      permitted_document_ids:
+      - 102
+      chunking_policy:
+        policy_id: sec_document
+        version: v22
+        strategy: document
+        tokenizer: cl100k_base
+        max_tokens: 400
+        overlap_tokens: 25
+      selection_k: 1
+      evidence:
+      - evidence_ref: E1
+        source:
+          chunk_id: secchunk_a6b5ea1a3faa8fd46120b5580790d800ab56e28d271ba497dba275ae355137b7
+          operation_id: 00000000-0000-0000-0000-000000000069
+          content: ' a description of our reportable segments and other activities as of December 31,
+            2025.
+
+            FORD BLUE SEGMENT
+
+            Ford Blue primarily includes the sale of Ford and Lincoln internal combustion engine (“ICE”)
+            and hybrid (excluding EREVs) vehicles, service parts, accessories, and digital services for
+            retail customers, together with the associated costs of development, manufacture, and distribution
+            of the vehicles, parts, accessories, and services. This segment focuses on developing Ford
+            and Lincoln ICE and hybrid vehicles. Additionally, this segment provides hardware engineering
+            and manufacturing capabilities to Ford Model e and manufactures vehicles on behalf of Ford
+            Pro and, in certain cases, Ford Model e. Ford Blue also includes:
+
+            •All sales for markets not presently in scope for Ford Model e or Ford Pro (as further described
+            below)
+
+            •In markets outside of the United States and Canada, sales to commercial, government, and
+            rental customers of ICE and hybrid vehicles not considered core to Ford Pro
+
+            •Sales of EVs, including EREVs, by our unconsolidated affiliates in China
+
+            •All sales of vehicles manufactured and sold to other OEMs
+
+            FORD MODEL E SEGMENT
+
+            Ford Model e primarily includes the sale of our EVs (including EREVs), service parts, accessories,
+            and digital services for retail customers, together with the associated costs of development,
+            manufacture, and distribution of the vehicles, parts, accessories, and services. This segment
+            focuses on developing EV and digital vehicle technologies, as well as software development.
+            Additionally, Ford Model e provides software and connected vehicle technologies on behalf
+            of the enterprise, and manufactures certain EVs, including for Ford Pro. Ford Model e operates
+            in North America, Europe, and China. Ford Model e also includes EV and related sales not considered
+            core to Ford Pro to commercial, government, and rental customers in Europe, China, and Mexico.
+
+            FORD PRO SEGMENT'
+          chunk_content_sha256: b13a131cc98e51f25226480f7a3086dac42356fb6e1446fa81c14e1acbe97d82
+          document_id: 102
+          document_sha256: 3bbda349b5831cfb9a2686dbdb7d87614bcdbe2d195aa8ecd9b39215945361f9
+          source_url: https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm
+          cik: 0000037996
+          accession_number: 0000037996-26-000015
+          document_name: f-20251231.htm
+          form_type: 10-K
+          filing_date: '2026-02-11'
+          reporting_period: '2025-12-31'
+          filing_section: business
+          section_path: item_1
+          section_heading: ITEM 1. Business.
+          source_anchor: ib41f1dc2c635492388ea657c970beb02_16
+          part: null
+          item: '1'
+          document_pages: []
+          start_offset: 3601
+          end_offset: 5532
+          chunk_index: 2
+          chunking_policy:
+            policy_id: sec_document
+            version: v22
+            strategy: document
+            tokenizer: cl100k_base
+            max_tokens: 400
+            overlap_tokens: 25
+          coordinate_space: section_text_unicode_code_points
+        rrf_score: 0.1
+      content_digest: 560259c427b6a55224de03d2c190aa00d339865d10749822ec97e0af55a6a39d

@@ -1,0 +1,37 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: calc(100vh - 64px - 74px);
+  padding: 96px 0;
+}
+.kicker {
+  color: var(--muted);
+  font: 400 14px/1.4 var(--sans);
+}
+.main h1 {
+  max-width: 11.5em;
+  margin-top: 18px;
+  font: 600 clamp(2.75rem, 4.8vw, 4.125rem)/1 var(--sans);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.lede {
+  margin-top: 26px;
+  color: var(--soft);
+  font: 400 18px/1.5 var(--sans);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+@media (max-width: 760px) {
+  .main {
+    min-height: 0;
+    padding: 64px 0;
+  }
+}

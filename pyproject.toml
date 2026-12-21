@@ -1,0 +1,223 @@
+[project]
+name = "investment-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.19.1",
+    "botocore>=1.42.91",
+    "click>=8.3.1",
+    "fastapi>=0.135.1",
+    "fsspec>=2026.2.0",
+    "hishel>=1.2.1",
+    "httpx>=0.28.1",
+    "pgvector>=0.5.0",
+    "psycopg[binary]>=3.2.5",
+    "pwdlib[argon2]>=0.3.0",
+    "pydantic-ai-slim[openai]>=1.84,<2",
+    "pydantic-settings>=2.13.1",
+    "pyjwt>=2.11.0",
+    "pytest-asyncio>=0.25.3",
+    "pytest>=9.0.2",
+    "ruff>=0.15.4",
+    "s3fs>=2026.2.0",
+    "sentence-transformers>=5,<6",
+    "sqlalchemy[asyncio]>=2.0.48",
+    "taskiq-redis>=1.2.2",
+    "taskiq>=0.12.2",
+    "tenacity>=9.1.4",
+    "testcontainers>=4.14.2",
+    "tiktoken>=0.12.0",
+    "numpy<2",
+    "torch==2.2.2",
+    "transformers==4.56.2",
+    "ty>=0.0.78",
+    "pyyaml>=6.0.3",
+    "python-multipart>=0.0.32",
+    "redis>=5,<8",
+    # Pydantic AI 1.x silently loses token usage with genai-prices 0.1.x.
+    "genai-prices>=0.0.73,<0.1",
+    "uvicorn>=0.54.0",
+    "markdown-it-py>=4.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+markers = [
+    "integration: requires the Testcontainers PostgreSQL service",
+]
+
+[dependency-groups]
+dev = [
+    "aiosqlite>=0.22.1",
+    "fakeredis[lua]>=2.34,<3",
+    "import-linter>=2.18",
+    "pre-commit>=4.6.2",
+    "pytest>=9.0.2",
+    "pytest-asyncio>=1.3.0",
+    "testcontainers[postgres]>=4.14.2",
+]
+
+# Keep the ordinary Linux build on PyPI while allowing CPU-only CI and production
+# image installs.
+[project.optional-dependencies]
+ci-cpu = ["torch==2.2.2+cpu; sys_platform == 'linux' and platform_machine == 'x86_64'"]
+cuda = ["torch; sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[tool.uv]
+conflicts = [[{ extra = "ci-cpu" }, { extra = "cuda" }]]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", extra = "ci-cpu", marker = "sys_platform == 'linux' and platform_machine == 'x86_64'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+# Package dependency direction; the rule and ignore-list policy are in
+# docs/database-design.md#package-dependency-direction. Ignored edges are
+# current debt: remove an entry when its import goes, never add one.
+[tool.importlinter]
+root_packages = ["app", "database", "evaluation"]
+exclude_type_checking_imports = true
+
+[[tool.importlinter.contracts]]
+name = "database does not import app outside config and domain"
+type = "forbidden"
+source_modules = ["database"]
+forbidden_modules = ["app"]
+ignored_imports = [
+    # Settings and DB-free domain types are below database.
+    "database.** -> app.config.**",
+    "database.** -> app.domain.**",
+    # Document repositories persist filing policy identities.
+    "database.crud.documents.regulatory_filing_chunk_embeddings -> app.services.documents.regulatory_filings.policies",
+    "database.crud.documents.regulatory_filing_chunking_operations -> app.services.documents.regulatory_filings.policies",
+    "database.crud.documents.regulatory_filing_chunks -> app.services.documents.regulatory_filings.policies",
+    "database.crud.documents.sec_filing_processing_jobs -> app.services.documents.regulatory_filings.policies",
+    "database.crud.documents.sec_question_inputs -> app.services.documents.regulatory_filings.policies",
+    # The processing-job repository stores the selected acquisition document.
+    "database.crud.documents.sec_filing_processing_jobs -> app.external_apis.adapters.sec_edgar.acquisition",
+    # SEC evidence repositories persist retrieval contracts.
+    "database.crud.documents.sec_evidence_packets -> app.services.documents.regulatory_filings.policies",
+    "database.crud.documents.sec_evidence_packets -> app.services.research_jobs.sec_evidence.questions",
+    "database.crud.documents.sec_evidence_packets -> app.services.research_jobs.sec_evidence.retrieval",
+    "database.crud.documents.sec_evidence_packets -> app.services.research_jobs.sec_evidence.retrieval_configuration",
+    "database.crud.documents.sec_retrieval_configurations -> app.services.research_jobs.sec_evidence.retrieval_configuration",
+    "database.crud.documents.sec_retrieval_scopes -> app.services.research_jobs.sec_evidence.retrieval_configuration",
+    "database.crud.documents.sec_retrieval_scopes -> app.services.research_jobs.sec_evidence.retrieval_scope",
+    # Question assessment repositories persist assessment contracts.
+    "database.crud.documents.sec_question_inputs -> app.services.research_jobs.question_assessment.inputs",
+    "database.crud.question_assessment.question_assessment_sets -> app.services.research_jobs.question_assessment.contracts",
+    "database.crud.question_assessment.question_assessments -> app.services.research_jobs.question_assessment.citations",
+    "database.crud.question_assessment.question_assessments -> app.services.research_jobs.question_assessment.configuration",
+    "database.crud.question_assessment.question_assessments -> app.services.research_jobs.question_assessment.contracts",
+    "database.crud.question_assessment.question_assessments -> app.services.research_jobs.question_assessment.inputs",
+    "database.crud.question_assessment.question_assessments -> app.services.research_jobs.question_assessment.execution_records",
+    "database.crud.question_assessment.question_assessments -> app.services.research_jobs.sec_evidence.questions",
+    # Research memo repositories persist and map memo contracts.
+    "database.crud.research_memo.research_memos -> app.services.research_jobs.research_memo.configuration",
+    "database.crud.research_memo.research_memos -> app.services.research_jobs.research_memo.inputs",
+    "database.crud.research_memo.research_memos -> app.services.research_jobs.research_memo.output",
+    "database.crud.research_memo.research_memos -> app.services.research_jobs.research_memo.runs",
+]
+
+[[tool.importlinter.contracts]]
+name = "app and database do not import evaluation"
+type = "forbidden"
+source_modules = ["app", "database"]
+forbidden_modules = ["evaluation"]
+
+[[tool.importlinter.contracts]]
+name = "shared evaluation code does not import an evaluation"
+type = "forbidden"
+source_modules = ["evaluation.common"]
+forbidden_modules = [
+    "evaluation.chunk_time_benchmarking",
+    "evaluation.research_memo",
+    "evaluation.sec_extraction",
+    "evaluation.sec_parser",
+    "evaluation.sec_retrieval",
+]
+
+[[tool.importlinter.contracts]]
+name = "documents does not import research_jobs"
+type = "forbidden"
+source_modules = ["app.services.documents"]
+forbidden_modules = ["app.services.research_jobs"]
+# Document processing still reaches research_jobs contracts through shared
+# repositories. Those database edges are the first contract's debt; this
+# contract catches every path that does not pass through database.
+ignored_imports = ["database.** -> app.services.research_jobs.**"]
+
+# Research job stage public surfaces. Code outside a stage imports only the
+# stage's public modules; every other stage module is protected. Protected
+# contracts check direct imports, so public modules may still use internals.
+# database persists stage contracts and evaluation drives stage internals, so
+# both are allowed importers. A new stage module is public until listed here.
+#
+# Public modules:
+#   question_assessment: assessment_set, citations, contracts, inputs
+#   research_memo: delivery, charts, inputs, output, runs
+#   sec_evidence: packets, admission, questions, retrieval, retrieval_configuration
+#   financial_evidence: preparation
+[[tool.importlinter.contracts]]
+name = "question_assessment public surface"
+type = "protected"
+protected_modules = [
+    "app.services.research_jobs.question_assessment.agent",
+    "app.services.research_jobs.question_assessment.configuration",
+    "app.services.research_jobs.question_assessment.execution_records",
+    "app.services.research_jobs.question_assessment.model_call",
+    "app.services.research_jobs.question_assessment.provider_capacity",
+    "app.services.research_jobs.question_assessment.span_manifest",
+    "app.services.research_jobs.question_assessment.span_preparation",
+    "app.services.research_jobs.question_assessment.store",
+    "app.services.research_jobs.question_assessment.visible_request",
+]
+allowed_importers = ["app.services.research_jobs.question_assessment", "database", "evaluation"]
+
+[[tool.importlinter.contracts]]
+name = "research_memo public surface"
+type = "protected"
+protected_modules = [
+    "app.services.research_jobs.research_memo.configuration",
+    "app.services.research_jobs.research_memo.configuration_defaults",
+    "app.services.research_jobs.research_memo.evidence_coverage",
+    "app.services.research_jobs.research_memo.execution_limits",
+    "app.services.research_jobs.research_memo.request",
+    "app.services.research_jobs.research_memo.runner",
+    "app.services.research_jobs.research_memo.writer",
+]
+allowed_importers = ["app.services.research_jobs.research_memo", "database", "evaluation"]
+
+[[tool.importlinter.contracts]]
+name = "sec_evidence public surface"
+type = "protected"
+protected_modules = ["app.services.research_jobs.sec_evidence.retrieval_scope"]
+allowed_importers = ["app.services.research_jobs.sec_evidence", "database", "evaluation"]
+
+[[tool.importlinter.contracts]]
+name = "financial_evidence public surface"
+type = "protected"
+protected_modules = ["app.services.research_jobs.financial_evidence.acquisition_sync"]
+allowed_importers = ["app.services.research_jobs.financial_evidence", "database", "evaluation"]
+
+[[tool.importlinter.contracts]]
+name = "app layers"
+type = "layers"
+# Higher layers may import lower ones. The API enqueues worker tasks, so the
+# task queue sits below the API and CLI entry points.
+layers = [
+    "app.api | app.cli",
+    "app.task_queue",
+    "app.services",
+    "app.agents | app.external_apis",
+    "app.config",
+    "app.domain",
+]

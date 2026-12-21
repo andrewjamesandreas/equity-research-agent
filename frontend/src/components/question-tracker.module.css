@@ -1,0 +1,134 @@
+.tracker {
+  container: tracker / inline-size;
+  min-width: 0;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-bottom: 20px;
+}
+.summary {
+  font: 600 clamp(24px, 2.2vw, 28px)/1.2 var(--sans);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.hint {
+  color: var(--muted);
+  font: 400 14px/1.4 var(--sans);
+}
+.row {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr) 48px;
+  gap: 8px 20px;
+  align-items: center;
+  padding: 6px 0;
+}
+.label {
+  color: var(--ink);
+  font: 400 14px/1.4 var(--sans);
+}
+.squares {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.score {
+  color: var(--muted);
+  font: 400 14px/1.4 var(--sans);
+  text-align: right;
+}
+.square {
+  flex: none;
+  width: 13px;
+  height: 13px;
+  border: 1px solid var(--muted);
+  border-radius: 1px;
+}
+.square[data-status="answered"] {
+  border-color: var(--cobalt);
+  background: var(--cobalt);
+}
+.square[data-status="partial"] {
+  border-color: var(--cobalt-dim);
+  background: var(--cobalt-dim);
+}
+.square[data-status="conflicting_evidence"] {
+  border-color: var(--signal);
+  background: var(--signal);
+}
+.square:hover {
+  outline: 1px solid var(--ink);
+  outline-offset: 1px;
+}
+.square[aria-current] {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+.square:focus-visible {
+  outline: 2px solid var(--cobalt);
+  outline-offset: 2px;
+}
+
+.tracker[data-size="compact"] .head {
+  display: block;
+  margin-bottom: 16px;
+}
+.figure {
+  color: var(--muted);
+  font: 400 20px/1.2 var(--sans);
+}
+.figure strong {
+  color: var(--ink);
+  font: 600 40px/1.1 var(--sans);
+  letter-spacing: -0.02em;
+}
+.tracker[data-size="compact"] .hint {
+  margin-top: 8px;
+  color: var(--soft);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18px, 1fr));
+  gap: 5px;
+}
+.grid .square {
+  width: auto;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@container tracker (max-width: 600px) {
+  .row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 8px 0;
+  }
+  .squares {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .square {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+@media (max-width: 760px) {
+  .legend {
+    justify-content: flex-start;
+    gap: 8px 20px;
+  }
+}

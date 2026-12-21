@@ -1,0 +1,59 @@
+{
+  "description": "Require documentation review and quality checks before Codex finishes a task.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "command": "\"$(git rev-parse --show-toplevel)/.agents/hooks/documentation_review.sh\"",
+            "statusMessage": "Checking documentation before staging",
+            "timeout": 10,
+            "type": "command"
+          }
+        ],
+        "matcher": "^Bash$"
+      },
+      {
+        "hooks": [
+          {
+            "command": "\"$(git rev-parse --show-toplevel)/.agents/hooks/secret_file_policy.sh\"",
+            "statusMessage": "Protecting secret files",
+            "timeout": 10,
+            "type": "command"
+          }
+        ],
+        "matcher": "^(Bash|apply_patch|Edit|Write)$"
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "command": "\"$(git rev-parse --show-toplevel)/.agents/hooks/documentation_review.sh\"",
+            "statusMessage": "Checking documentation coverage",
+            "timeout": 10,
+            "type": "command"
+          },
+          {
+            "command": "uv run python \"$(git rev-parse --show-toplevel)/.agents/hooks/quality_gate.py\"",
+            "statusMessage": "Running quality checks",
+            "timeout": 180,
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "command": "\"$(git rev-parse --show-toplevel)/.agents/hooks/documentation_review.sh\"",
+            "statusMessage": "Recording documentation review",
+            "timeout": 10,
+            "type": "command"
+          }
+        ]
+      }
+    ]
+  }
+}

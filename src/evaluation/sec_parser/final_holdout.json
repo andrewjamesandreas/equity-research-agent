@@ -1,0 +1,3108 @@
+[
+  {
+    "cik": "0001915328",
+    "accession": "0001410578-25-000601",
+    "document": "isrlu-20241231x10k.htm",
+    "issuer": "Israel Acquisitions Corp",
+    "ticker": "ISRLF",
+    "form": "10-K",
+    "filing_date": "2025-03-31",
+    "sha256": "74674c08461722eaa1097af150834e04c79eba501892c6f52cc5925b4519ab64",
+    "split": "final",
+    "assets_usd": 9670631,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001410578-25-001749",
+    "asset_band": "small",
+    "sic": "6770",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0001915328",
+    "accession": "0001104659-25-112458",
+    "document": "isrlu-20250930x10q.htm",
+    "issuer": "Israel Acquisitions Corp",
+    "ticker": "ISRLF",
+    "form": "10-Q",
+    "filing_date": "2025-11-14",
+    "sha256": "9ff5bf5ea511dd61d5b2e9183263f7652887c22be6dbd2fde4b4dd620fa71fdd",
+    "split": "final",
+    "assets_usd": 9670631,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001410578-25-001749",
+    "asset_band": "small",
+    "sic": "6770",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0001915328",
+    "accession": "0001104659-25-117788",
+    "document": "tm2532580d1_8k.htm",
+    "issuer": "Israel Acquisitions Corp",
+    "ticker": "ISRLF",
+    "form": "8-K",
+    "filing_date": "2025-12-02",
+    "sha256": "3cf355b7412ceec9eefe569d0774c9f6e70c2379032f6c1e0dbf8e08ff911fec",
+    "split": "final",
+    "assets_usd": 9670631,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001410578-25-001749",
+    "asset_band": "small",
+    "sic": "6770",
+    "declared_items": [
+      "3.01"
+    ],
+    "sections": {
+      "item_3.01": [
+        "As previously disclosed, on May 28, 2025, Israel Acquisitions Corp. (the “Company”) received a"
+      ]
+    }
+  },
+  {
+    "cik": "0001834105",
+    "accession": "0001641172-25-001199",
+    "document": "form10-k.htm",
+    "issuer": "IMPACT BIOMEDICAL INC.",
+    "ticker": "IBO",
+    "form": "10-K",
+    "filing_date": "2025-03-28",
+    "sha256": "3e0b21bad0de2732d5b4db0887aae033d4e7d8819fe4c2d5045bf0aa70f2ffdb",
+    "split": "final",
+    "assets_usd": 19060000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001641172-25-023809",
+    "asset_band": "small",
+    "sic": "2834",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0001834105",
+    "accession": "0001493152-25-021286",
+    "document": "form10-q.htm",
+    "issuer": "IMPACT BIOMEDICAL INC.",
+    "ticker": "IBO",
+    "form": "10-Q",
+    "filing_date": "2025-11-07",
+    "sha256": "d0871b2ee1a2ebb768ee8b1260f3cbbb27ab1fab1ed787acde5b8705f466e328",
+    "split": "final",
+    "assets_usd": 19060000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001641172-25-023809",
+    "asset_band": "small",
+    "sic": "2834",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "Certain statements contained herein this report constitute “forward-looking statements” within the meaning of the Private Securities"
+      ]
+    }
+  },
+  {
+    "cik": "0001834105",
+    "accession": "0001493152-25-021066",
+    "document": "form8-k.htm",
+    "issuer": "IMPACT BIOMEDICAL INC.",
+    "ticker": "IBO",
+    "form": "8-K",
+    "filing_date": "2025-11-06",
+    "sha256": "ddb8e46dd24c4cb448026cd6e637331d81aa9ca4edaae742a05e02b4fb9b6f3a",
+    "split": "final",
+    "assets_usd": 19060000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001641172-25-023809",
+    "asset_band": "small",
+    "sic": "2834",
+    "declared_items": [
+      "5.07"
+    ],
+    "sections": {
+      "item_5.07": [
+        "On November 5, 2025, Impact Biomedical Inc. (the “Company”) held its 2025 annual meeting"
+      ]
+    }
+  },
+  {
+    "cik": "0001553788",
+    "accession": "0001731122-25-000964",
+    "document": "e6689_10-k.htm",
+    "issuer": "Endovia Health Sciences, Inc.",
+    "ticker": "EDVA",
+    "form": "10-K",
+    "filing_date": "2025-07-11",
+    "sha256": "3aaa2dbea5873d1173a26df30bf37425d565a996bcc43fcfe05033961bf5ea8a",
+    "split": "final",
+    "assets_usd": 22236889,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001731122-25-001134",
+    "asset_band": "small",
+    "sic": "2080",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "You should carefully consider the risks described below as well as other information provided to you"
+      ]
+    }
+  },
+  {
+    "cik": "0001553788",
+    "accession": "0001731122-25-001571",
+    "document": "e7014_10q.htm",
+    "issuer": "Endovia Health Sciences, Inc.",
+    "ticker": "EDVA",
+    "form": "10-Q",
+    "filing_date": "2025-11-19",
+    "sha256": "0f6293354d0bdeda1fbdc7cb0e80c4f1e237778ebd990aa916ab862669f14216",
+    "split": "final",
+    "assets_usd": 22236889,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001731122-25-001134",
+    "asset_band": "small",
+    "sic": "2080",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "This report contains “forward-looking statements” within the meaning of Section 27A of the Securities Act of"
+      ]
+    }
+  },
+  {
+    "cik": "0001553788",
+    "accession": "0001731122-25-001683",
+    "document": "e7139_8-k.htm",
+    "issuer": "Endovia Health Sciences, Inc.",
+    "ticker": "EDVA",
+    "form": "8-K",
+    "filing_date": "2025-12-17",
+    "sha256": "8f0ad81846a618b796490ebce32de5547876c073807125dca9f361e59d4b5d06",
+    "split": "final",
+    "assets_usd": 22236889,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001731122-25-001134",
+    "asset_band": "small",
+    "sic": "2080",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ]
+  },
+  {
+    "cik": "0001861107",
+    "accession": "0000950170-25-026773",
+    "document": "cbll-20241231.htm",
+    "issuer": "Ceribell, Inc.",
+    "ticker": "CBLL",
+    "form": "10-K",
+    "filing_date": "2025-02-25",
+    "sha256": "2021648026efdd59ae386102863e481b35ae19e6d3a8632474890279868346eb",
+    "split": "final",
+    "assets_usd": 207689000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-103142",
+    "asset_band": "small",
+    "sic": "3845",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "Investing in our common stock involves a high degree of risk. You should carefully consider the"
+      ]
+    }
+  },
+  {
+    "cik": "0001861107",
+    "accession": "0001193125-25-264882",
+    "document": "cbll-20250930.htm",
+    "issuer": "Ceribell, Inc.",
+    "ticker": "CBLL",
+    "form": "10-Q",
+    "filing_date": "2025-11-04",
+    "sha256": "5e3ba15bc0fbd585a284a50b8f4ed5a43014a3ad24bbc91880736bfa751c8c5d",
+    "split": "final",
+    "assets_usd": 207689000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-103142",
+    "asset_band": "small",
+    "sic": "3845",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "The following discussion and analysis of our financial condition and results of operations should be read"
+      ]
+    }
+  },
+  {
+    "cik": "0001861107",
+    "accession": "0001193125-25-317295",
+    "document": "cbll-20251211.htm",
+    "issuer": "Ceribell, Inc.",
+    "ticker": "CBLL",
+    "form": "8-K",
+    "filing_date": "2025-12-12",
+    "sha256": "e0716bc2bb36a2ec0806dcc8de31dee49d8b020bbad1ff9f5e4f3ae55e5c0859",
+    "split": "final",
+    "assets_usd": 207689000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-103142",
+    "asset_band": "small",
+    "sic": "3845",
+    "declared_items": [
+      "1.01",
+      "9.01"
+    ],
+    "sections": {
+      "item_1.01": [
+        "On December 11, 2025, Ceribell, Inc. (the “Company”) and George Yagmourian and Josefa Yagmourian,"
+      ],
+      "item_9.01": [
+        "Second Amendment to Standard Industrial/Commercial Multi-Tenant Lease, effective December 4, 2025, by and between"
+      ]
+    }
+  },
+  {
+    "cik": "0001760233",
+    "accession": "0001641172-25-001500",
+    "document": "form10-k.htm",
+    "issuer": "GIFTIFY, INC.",
+    "ticker": "GIFT",
+    "form": "10-K",
+    "filing_date": "2025-03-31",
+    "sha256": "282647caeadac91715e1551626d8a227727337caa493da8dcf9fd91813c7a1cb",
+    "split": "final",
+    "assets_usd": 31502630,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001641172-25-023338",
+    "asset_band": "small",
+    "sic": "5961",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0001760233",
+    "accession": "0001493152-25-021421",
+    "document": "form10-q.htm",
+    "issuer": "GIFTIFY, INC.",
+    "ticker": "GIFT",
+    "form": "10-Q",
+    "filing_date": "2025-11-10",
+    "sha256": "7b1953c625cdbdae54ca7b357fdd799174598cbdca711074bbbf9f8ee1f80f85",
+    "split": "final",
+    "assets_usd": 31502630,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001641172-25-023338",
+    "asset_band": "small",
+    "sic": "5961",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0001760233",
+    "accession": "0001493152-25-018639",
+    "document": "form8-k.htm",
+    "issuer": "GIFTIFY, INC.",
+    "ticker": "GIFT",
+    "form": "8-K",
+    "filing_date": "2025-10-20",
+    "sha256": "dc205fcdf57030c5a8a70d54f9ec36c96de59eb134a35ab1e0c0bcca63ee8e36",
+    "split": "final",
+    "assets_usd": 31502630,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001641172-25-023338",
+    "asset_band": "small",
+    "sic": "5961",
+    "declared_items": [
+      "5.07",
+      "9.01"
+    ],
+    "sections": {
+      "item_5.07": [
+        "Our 2025 annual meeting of stockholders was held virtually on October 17, 2025. At"
+      ],
+      "item_9.01": [
+        "Cover Page Interactive Data File (embedded within the Inline XBRL document)"
+      ]
+    }
+  },
+  {
+    "cik": "0001409375",
+    "accession": "0000950170-25-090385",
+    "document": "oesx-20250331.htm",
+    "issuer": "ORION ENERGY SYSTEMS, INC.",
+    "ticker": "OESX",
+    "form": "10-K",
+    "filing_date": "2025-06-26",
+    "sha256": "8e6d54a4a5ac5e7581ac816c911802bd6bae15a4454cacb8882f4aef4b4fd4b9",
+    "split": "final",
+    "assets_usd": 49017000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-104003",
+    "asset_band": "small",
+    "sic": "3640",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0001409375",
+    "accession": "0001193125-25-266990",
+    "document": "oesx-20250930.htm",
+    "issuer": "ORION ENERGY SYSTEMS, INC.",
+    "ticker": "OESX",
+    "form": "10-Q",
+    "filing_date": "2025-11-05",
+    "sha256": "097323114216b2b7e0d95066d2cddc91594ecbdbf58037a009fee22fb5b0c264",
+    "split": "final",
+    "assets_usd": 49017000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-104003",
+    "asset_band": "small",
+    "sic": "3640",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "The following discussion and analysis of our financial condition and results of operations should be read"
+      ]
+    }
+  },
+  {
+    "cik": "0001409375",
+    "accession": "0001193125-25-283067",
+    "document": "d817284d8k.htm",
+    "issuer": "ORION ENERGY SYSTEMS, INC.",
+    "ticker": "OESX",
+    "form": "8-K",
+    "filing_date": "2025-11-14",
+    "sha256": "cfea76b113056b44a68290f3f696351ee5106b579fed38d73fec9c574fe38fd0",
+    "split": "final",
+    "assets_usd": 49017000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-104003",
+    "asset_band": "small",
+    "sic": "3640",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ],
+    "sections": {
+      "item_5.02": [
+        "Orion Energy Systems, Inc. (the “Company”) previously announced that, in connection with the appointment"
+      ],
+      "item_9.01": [
+        "Executive Employment and Severance Agreement, dated April 14, 2025, by and between Orion Energy"
+      ]
+    }
+  },
+  {
+    "cik": "0000766792",
+    "accession": "0001493152-25-010917",
+    "document": "form10-k.htm",
+    "issuer": "CVD EQUIPMENT CORP",
+    "ticker": "CVV",
+    "form": "10-K",
+    "filing_date": "2025-03-19",
+    "sha256": "816d84ceba9f0b12b5985e9ec3a8aadd6b16459edd5e56221eec6fe3582ec674",
+    "split": "final",
+    "assets_usd": 29945000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001641172-25-023180",
+    "asset_band": "small",
+    "sic": "3559",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15"
+    ]
+  },
+  {
+    "cik": "0000766792",
+    "accession": "0001493152-25-021504",
+    "document": "form10-q.htm",
+    "issuer": "CVD EQUIPMENT CORP",
+    "ticker": "CVV",
+    "form": "10-Q",
+    "filing_date": "2025-11-10",
+    "sha256": "59e4341c00ac32cf34128349b6ff8389e45b4acbf5980b4da6b4db32187b0715",
+    "split": "final",
+    "assets_usd": 29945000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001641172-25-023180",
+    "asset_band": "small",
+    "sic": "3559",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0000766792",
+    "accession": "0001493152-25-021501",
+    "document": "form8-k.htm",
+    "issuer": "CVD EQUIPMENT CORP",
+    "ticker": "CVV",
+    "form": "8-K",
+    "filing_date": "2025-11-10",
+    "sha256": "71ea0130502cf79ba7deb6a76af9dc519ec4994b3b8a7cd7fd05b99d90930782",
+    "split": "final",
+    "assets_usd": 29945000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001641172-25-023180",
+    "asset_band": "small",
+    "sic": "3559",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ],
+    "sections": {
+      "item_2.02": [
+        "On November 10, 2025, the Company issued a press release announcing its results of"
+      ],
+      "item_9.01": [
+        "Cover Page Interactive Data File (embedded within the Inline XBRL document)"
+      ]
+    }
+  },
+  {
+    "cik": "0000885307",
+    "accession": "0001553350-25-000164",
+    "document": "jctc_10k-083125.htm",
+    "issuer": "JEWETT CAMERON TRADING CO LTD",
+    "ticker": "JCTC",
+    "form": "10-K",
+    "filing_date": "2025-12-01",
+    "sha256": "8c351eec2fe1abb975e611c569c99e46a510544794bf79aae782621933cb60ef",
+    "split": "final",
+    "assets_usd": 29238886,
+    "asset_date": "2025-05-31",
+    "asset_accession": "0001079973-25-001140",
+    "asset_band": "small",
+    "sic": "5211",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "Investors should carefully consider the following risk factors and all other information contained in this Annual"
+      ]
+    }
+  },
+  {
+    "cik": "0000885307",
+    "accession": "0001079973-25-001140",
+    "document": "jcjtc_10q-053125.htm",
+    "issuer": "JEWETT CAMERON TRADING CO LTD",
+    "ticker": "JCTC",
+    "form": "10-Q",
+    "filing_date": "2025-07-14",
+    "sha256": "2f364dc3d3fd9f76950e714b436715f69e52c2aa8ec25819e401f01d99fc5d66",
+    "split": "final",
+    "assets_usd": 29238886,
+    "asset_date": "2025-05-31",
+    "asset_accession": "0001079973-25-001140",
+    "asset_band": "small",
+    "sic": "5211",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "These unaudited financial statements are those of the Company and its wholly owned subsidiaries. In the"
+      ]
+    }
+  },
+  {
+    "cik": "0000885307",
+    "accession": "0001079973-25-001631",
+    "document": "jctc_8k.htm",
+    "issuer": "JEWETT CAMERON TRADING CO LTD",
+    "ticker": "JCTC",
+    "form": "8-K",
+    "filing_date": "2025-10-21",
+    "sha256": "7cf098d3fd4198fdccd4bb617ee43d70b732564a3cdc8b4ab660e4dd8f0d2b3e",
+    "split": "final",
+    "assets_usd": 29238886,
+    "asset_date": "2025-05-31",
+    "asset_accession": "0001079973-25-001140",
+    "asset_band": "small",
+    "sic": "5211",
+    "declared_items": [
+      "1.05",
+      "9.01"
+    ],
+    "sections": {
+      "item_1.05": [
+        "On October 15, 2025, Jewett-Cameron Trading Co. Ltd. (the “Company”) learned that a threat"
+      ],
+      "item_9.01": [
+        "Cover Page Interactive Data File (formatted as Inline XBRL and contained in Exhibit 101)"
+      ]
+    }
+  },
+  {
+    "cik": "0001495231",
+    "accession": "0001495231-25-000050",
+    "document": "izea-20241231.htm",
+    "issuer": "IZEA Worldwide, Inc.",
+    "ticker": "IZEA",
+    "form": "10-K",
+    "filing_date": "2025-03-27",
+    "sha256": "fc8a1090f2e012516c0d92391290519d637e63f97c954526ab7639164ab5ccfd",
+    "split": "final",
+    "assets_usd": 59630190,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001495231-25-000156",
+    "asset_band": "small",
+    "sic": "7310",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0001495231",
+    "accession": "0001495231-25-000185",
+    "document": "izea-20250930.htm",
+    "issuer": "IZEA Worldwide, Inc.",
+    "ticker": "IZEA",
+    "form": "10-Q",
+    "filing_date": "2025-11-12",
+    "sha256": "ebdf1481e3e2e6babefdd141821c043f5793a0f9e49fab78d21689b37ccff7ad",
+    "split": "final",
+    "assets_usd": 59630190,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001495231-25-000156",
+    "asset_band": "small",
+    "sic": "7310",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0001495231",
+    "accession": "0001495231-25-000189",
+    "document": "izea-20251210.htm",
+    "issuer": "IZEA Worldwide, Inc.",
+    "ticker": "IZEA",
+    "form": "8-K",
+    "filing_date": "2025-12-11",
+    "sha256": "5c3bb5f38fde6eebba435336038d863c4a4dc34b36379f12086fc59f6e970b4e",
+    "split": "final",
+    "assets_usd": 59630190,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001495231-25-000156",
+    "asset_band": "small",
+    "sic": "7310",
+    "declared_items": [
+      "5.07"
+    ],
+    "sections": {
+      "item_5.07": [
+        "At the December 10, 2025 Annual Meeting of Stockholders, holders of common stock were"
+      ]
+    }
+  },
+  {
+    "cik": "0001877939",
+    "accession": "0001877939-25-000021",
+    "document": "ctm-20241231.htm",
+    "issuer": "Castellum, Inc.",
+    "ticker": "CTM",
+    "form": "10-K",
+    "filing_date": "2025-03-11",
+    "sha256": "f708690f324c2f5c6d4954db72a23a96830ff38c1f9668a269f90ed5c29134d2",
+    "split": "final",
+    "assets_usd": 43445614,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001877939-25-000082",
+    "asset_band": "small",
+    "sic": "8742",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "A description of some of the most important risks and uncertainties associated with our business is"
+      ]
+    }
+  },
+  {
+    "cik": "0001877939",
+    "accession": "0001877939-25-000115",
+    "document": "ctm-20250930.htm",
+    "issuer": "Castellum, Inc.",
+    "ticker": "CTM",
+    "form": "10-Q",
+    "filing_date": "2025-11-07",
+    "sha256": "4ff10774b18b42e5169d9781670ea16ae998d99ee831615dfb32aa2aec2e3e55",
+    "split": "final",
+    "assets_usd": 43445614,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001877939-25-000082",
+    "asset_band": "small",
+    "sic": "8742",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0001877939",
+    "accession": "0001877939-25-000126",
+    "document": "ctm-20251208.htm",
+    "issuer": "Castellum, Inc.",
+    "ticker": "CTM",
+    "form": "8-K",
+    "filing_date": "2025-12-09",
+    "sha256": "9487ec583c674b5e0c371f9390aae960c3c8db28307830d994272f5d4966e2c7",
+    "split": "final",
+    "assets_usd": 43445614,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001877939-25-000082",
+    "asset_band": "small",
+    "sic": "8742",
+    "declared_items": [
+      "5.02",
+      "8.01",
+      "9.01"
+    ],
+    "sections": {
+      "item_5.02": [
+        "Jay O. Wright resigned his positions as Executive Vice-President Strategy, General Counsel, and Secretary,"
+      ],
+      "item_8.01": [
+        "On December 8, 2025, the Company issued a press release announcing the award of"
+      ],
+      "item_9.01": [
+        "Cover Page Interactive Data File (embedded within the Inline XBRL document)."
+      ]
+    }
+  },
+  {
+    "cik": "0001612720",
+    "accession": "0001628280-25-008841",
+    "document": "next-20241231.htm",
+    "issuer": "NextDecade Corp",
+    "ticker": "NEXT",
+    "form": "10-K",
+    "filing_date": "2025-02-28",
+    "sha256": "ae3bfaf9999f7429805dff7367fd4635989ff6af6af16f29bef985cdf868b386",
+    "split": "final",
+    "assets_usd": 7864850000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001612720-25-000009",
+    "asset_band": "mid",
+    "sic": "4923",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0001612720",
+    "accession": "0001612720-25-000030",
+    "document": "next-20250930.htm",
+    "issuer": "NextDecade Corp",
+    "ticker": "NEXT",
+    "form": "10-Q",
+    "filing_date": "2025-10-30",
+    "sha256": "182fa137eb4143a68e7f0bcc01d65707fbe838faecd91f21d57b591dc47df32e",
+    "split": "final",
+    "assets_usd": 7864850000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001612720-25-000009",
+    "asset_band": "mid",
+    "sic": "4923",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0001612720",
+    "accession": "0001612720-25-000034",
+    "document": "next-20251117.htm",
+    "issuer": "NextDecade Corp",
+    "ticker": "NEXT",
+    "form": "8-K",
+    "filing_date": "2025-11-18",
+    "sha256": "b3a905a2722863bd7eb1e4256d784798184a336a1f7e997393cbcd0000c72ff1",
+    "split": "final",
+    "assets_usd": 7864850000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001612720-25-000009",
+    "asset_band": "mid",
+    "sic": "4923",
+    "declared_items": [
+      "1.01",
+      "2.03",
+      "3.02"
+    ],
+    "sections": {
+      "item_1.01": [
+        "On November 17, 2025 (the “Closing Date”), Rio Grande LNG Super Holdings, LLC (“Super"
+      ],
+      "item_2.03": [
+        "The information included in Item 1.01 of this Current Report is incorporated by reference"
+      ],
+      "item_3.02": [
+        "The information included in Item 1.01 of this Current Report regarding the Exchange Shares"
+      ]
+    }
+  },
+  {
+    "cik": "0001332551",
+    "accession": "0000950170-25-039661",
+    "document": "acr-20241231.htm",
+    "issuer": "ACRES Commercial Realty Corp.",
+    "ticker": "ACR",
+    "form": "10-K",
+    "filing_date": "2025-03-17",
+    "sha256": "7cc3650a79d371059c6ed035f3261ddc52a25e34ced9f3deeea859ab3344a3c1",
+    "split": "final",
+    "assets_usd": 1818308000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-102890",
+    "asset_band": "mid",
+    "sic": "6798",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "This section describes material risks affecting our business. In connection with the forward-looking statements that appear"
+      ]
+    }
+  },
+  {
+    "cik": "0001332551",
+    "accession": "0001193125-25-269208",
+    "document": "acr-20250930.htm",
+    "issuer": "ACRES Commercial Realty Corp.",
+    "ticker": "ACR",
+    "form": "10-Q",
+    "filing_date": "2025-11-06",
+    "sha256": "6f911278031b0dbc54c40013da59faf4469ec2c60938464d7f0e9a32b3a68782",
+    "split": "final",
+    "assets_usd": 1818308000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-102890",
+    "asset_band": "mid",
+    "sic": "6798",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "References in this quarterly report to \"we,\" \"us\" or the \"Company\" refer to ACRES Commercial Realty"
+      ]
+    }
+  },
+  {
+    "cik": "0001332551",
+    "accession": "0001193125-25-256351",
+    "document": "acr-20251029.htm",
+    "issuer": "ACRES Commercial Realty Corp.",
+    "ticker": "ACR",
+    "form": "8-K",
+    "filing_date": "2025-10-29",
+    "sha256": "fce54e960016455185182f3d1672affcee0564888477e91dcb3607935d76dc58",
+    "split": "final",
+    "assets_usd": 1818308000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-102890",
+    "asset_band": "mid",
+    "sic": "6798",
+    "declared_items": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ],
+    "sections": {
+      "item_2.02": [
+        "On October 29, 2025, ACRES Commercial Realty Corp. (the “Company”) issued a press release"
+      ],
+      "item_7.01": [
+        "The information provided in Item 2.02 above is incorporated by reference into this Item"
+      ],
+      "item_9.01": [
+        "Cover Page Interactive Data File (embedded within the Inline XBRL document)."
+      ]
+    }
+  },
+  {
+    "cik": "0000924805",
+    "accession": "0000924805-25-000012",
+    "document": "frhc-20250331.htm",
+    "issuer": "Freedom Holding Corp.",
+    "ticker": "FRHC",
+    "form": "10-K",
+    "filing_date": "2025-06-13",
+    "sha256": "1ac343e6810ebdddef400c29aad60336e187e1cbefc4ed3bf69f376de3b7eb90",
+    "split": "final",
+    "assets_usd": 9689753000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000924805-25-000031",
+    "asset_band": "mid",
+    "sic": "6211",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "The risks and uncertainties described in the risk factors below are those that we currently consider"
+      ]
+    }
+  },
+  {
+    "cik": "0000924805",
+    "accession": "0000924805-25-000041",
+    "document": "frhc-20250930.htm",
+    "issuer": "Freedom Holding Corp.",
+    "ticker": "FRHC",
+    "form": "10-Q",
+    "filing_date": "2025-11-07",
+    "sha256": "1265647cfd445f69459bd40bcb88b4381530281ea5e4bfb6023f64474c6481af",
+    "split": "final",
+    "assets_usd": 9689753000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000924805-25-000031",
+    "asset_band": "mid",
+    "sic": "6211",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "The following discussion and analysis presents management’s perspective on the financial condition and results of operations"
+      ]
+    }
+  },
+  {
+    "cik": "0000924805",
+    "accession": "0000924805-25-000038",
+    "document": "frhc-20250929.htm",
+    "issuer": "Freedom Holding Corp.",
+    "ticker": "FRHC",
+    "form": "8-K",
+    "filing_date": "2025-10-01",
+    "sha256": "62fbfeb53134fc5ab75473742bccaa2c3240b5e72cc3dd678441ea3dbfe6125d",
+    "split": "final",
+    "assets_usd": 9689753000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000924805-25-000031",
+    "asset_band": "mid",
+    "sic": "6211",
+    "declared_items": [
+      "5.07"
+    ],
+    "sections": {
+      "item_5.07": [
+        "On September 29, 2025, Freedom Holding Corp. (the \"Company\") held its 2025 annual meeting"
+      ]
+    }
+  },
+  {
+    "cik": "0001037646",
+    "accession": "0001037646-25-000012",
+    "document": "mtd-20241231.htm",
+    "issuer": "METTLER TOLEDO INTERNATIONAL INC/",
+    "ticker": "MTD",
+    "form": "10-K",
+    "filing_date": "2025-02-07",
+    "sha256": "4b959f5a6eec5b97eb148ba67ee8f49d2484a4ac2299442a5cc3ba2cf74f216d",
+    "split": "final",
+    "assets_usd": 3400465000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001037646-26-000051",
+    "asset_band": "mid",
+    "sic": "3826",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "We sell primarily to companies in developed countries. An economic downturn in these countries could hurt"
+      ]
+    }
+  },
+  {
+    "cik": "0001037646",
+    "accession": "0001037646-25-000058",
+    "document": "mtd-20250930.htm",
+    "issuer": "METTLER TOLEDO INTERNATIONAL INC/",
+    "ticker": "MTD",
+    "form": "10-Q",
+    "filing_date": "2025-11-07",
+    "sha256": "737c729bf447605eda5945b240af1c57ed07cadc64c07610af015faafc3e5fb7",
+    "split": "final",
+    "assets_usd": 3400465000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001037646-26-000051",
+    "asset_band": "mid",
+    "sic": "3826",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "The following discussion and analysis of our financial condition and results of operations should be read"
+      ]
+    }
+  },
+  {
+    "cik": "0001037646",
+    "accession": "0001037646-25-000056",
+    "document": "mtd-20251106.htm",
+    "issuer": "METTLER TOLEDO INTERNATIONAL INC/",
+    "ticker": "MTD",
+    "form": "8-K",
+    "filing_date": "2025-11-06",
+    "sha256": "c32a0ad06f13e73d2fbb2dbef46ef44a094c14a88191f2cdec839dcb28c8a32a",
+    "split": "final",
+    "assets_usd": 3400465000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001037646-26-000051",
+    "asset_band": "mid",
+    "sic": "3826",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ],
+    "sections": {
+      "item_2.02": [
+        "The following information is furnished pursuant to Item 2.02, “Results of Operations and Financial"
+      ],
+      "item_9.01": [
+        "Press release, dated November 6, 2025, issued by Mettler-Toledo International Inc."
+      ]
+    }
+  },
+  {
+    "cik": "0000074303",
+    "accession": "0000074303-25-000023",
+    "document": "oln-20241231.htm",
+    "issuer": "OLIN Corp",
+    "ticker": "OLN",
+    "form": "10-K",
+    "filing_date": "2025-02-20",
+    "sha256": "674f54a6c1edca24de38db6714b963c848fcf65c120bafdb2848a238f1e1285f",
+    "split": "final",
+    "assets_usd": 7667900000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000074303-26-000077",
+    "asset_band": "mid",
+    "sic": "2800",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0000074303",
+    "accession": "0000074303-25-000134",
+    "document": "oln-20250930.htm",
+    "issuer": "OLIN Corp",
+    "ticker": "OLN",
+    "form": "10-Q",
+    "filing_date": "2025-10-28",
+    "sha256": "c81205fdf8b0ee9ab017c9078b071d37cf6ed43ca9f32f2bb62c70be229a2dd7",
+    "split": "final",
+    "assets_usd": 7667900000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000074303-26-000077",
+    "asset_band": "mid",
+    "sic": "2800",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0000074303",
+    "accession": "0000074303-25-000137",
+    "document": "oln-20251112.htm",
+    "issuer": "OLIN Corp",
+    "ticker": "OLN",
+    "form": "8-K",
+    "filing_date": "2025-11-12",
+    "sha256": "bd24f58f1e0c142dd4f69fc297e167f4de13694e04b96b2c850e07957bc11453",
+    "split": "final",
+    "assets_usd": 7667900000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000074303-26-000077",
+    "asset_band": "mid",
+    "sic": "2800",
+    "declared_items": [
+      "7.01",
+      "9.01"
+    ],
+    "sections": {
+      "item_7.01": [
+        "On November 12, 2025, Olin’s Board declared a quarterly dividend of $0.20 on each"
+      ],
+      "item_9.01": [
+        "Cover Page Interactive Data File (embedded within the Inline XBRL document)"
+      ]
+    }
+  },
+  {
+    "cik": "0001606163",
+    "accession": "0001628280-25-011745",
+    "document": "lmb-20241231.htm",
+    "issuer": "Limbach Holdings, Inc.",
+    "ticker": "LMB",
+    "form": "10-K",
+    "filing_date": "2025-03-10",
+    "sha256": "58ae35d8d71ed854b9a76dabe1385621424fc15d8157df080a2b63bd43a58776",
+    "split": "final",
+    "assets_usd": 342980000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001628280-25-037922",
+    "asset_band": "mid",
+    "sic": "1700",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "You should carefully consider the following risk factors, together with all of the other information included"
+      ]
+    }
+  },
+  {
+    "cik": "0001606163",
+    "accession": "0001628280-25-049021",
+    "document": "lmb-20250930.htm",
+    "issuer": "Limbach Holdings, Inc.",
+    "ticker": "LMB",
+    "form": "10-Q",
+    "filing_date": "2025-11-04",
+    "sha256": "c4ad38b05d5db21cc65d7404274ea644842267a0176f9e0199fb5659e4e2d10b",
+    "split": "final",
+    "assets_usd": 342980000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001628280-25-037922",
+    "asset_band": "mid",
+    "sic": "1700",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "The following discussion should be read in conjunction with the condensed consolidated financial statements and related"
+      ]
+    }
+  },
+  {
+    "cik": "0001606163",
+    "accession": "0001628280-25-056884",
+    "document": "lmb-20251215.htm",
+    "issuer": "Limbach Holdings, Inc.",
+    "ticker": "LMB",
+    "form": "8-K",
+    "filing_date": "2025-12-15",
+    "sha256": "64228a35db29faf4d5246cd5572be1309fc1ebb36f6e85ab066141fcb6f4d483",
+    "split": "final",
+    "assets_usd": 342980000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001628280-25-037922",
+    "asset_band": "mid",
+    "sic": "1700",
+    "declared_items": [
+      "8.01",
+      "9.01"
+    ],
+    "sections": {
+      "item_8.01": [
+        "On December 15, 2025, Limbach Holdings, Inc. (the “Company”) announced that its board of"
+      ],
+      "item_9.01": [
+        "Cover Page Interactive Data File (the cover page XBRL tags are embedded within the"
+      ]
+    }
+  },
+  {
+    "cik": "0000880117",
+    "accession": "0000950170-25-110463",
+    "document": "jbss-20250626.htm",
+    "issuer": "SANFILIPPO JOHN B & SON INC",
+    "ticker": "JBSS",
+    "form": "10-K",
+    "filing_date": "2025-08-20",
+    "sha256": "7bdf8e35942011a3aa7b517f41fd810926b019e50e47c376d9df3d6f1fb91a74",
+    "split": "final",
+    "assets_usd": 597603000,
+    "asset_date": "2025-06-26",
+    "asset_accession": "0001193125-26-356919",
+    "asset_band": "mid",
+    "sic": "2060",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0000880117",
+    "accession": "0001193125-25-256406",
+    "document": "jbss-20250925.htm",
+    "issuer": "SANFILIPPO JOHN B & SON INC",
+    "ticker": "JBSS",
+    "form": "10-Q",
+    "filing_date": "2025-10-29",
+    "sha256": "85f2099ef394d7536400843a5a03d7d4c106955c6322cd6242bab4e3f5203003",
+    "split": "final",
+    "assets_usd": 597603000,
+    "asset_date": "2025-06-26",
+    "asset_accession": "0001193125-26-356919",
+    "asset_band": "mid",
+    "sic": "2060",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0000880117",
+    "accession": "0001193125-25-258566",
+    "document": "jbss-20251029.htm",
+    "issuer": "SANFILIPPO JOHN B & SON INC",
+    "ticker": "JBSS",
+    "form": "8-K",
+    "filing_date": "2025-10-30",
+    "sha256": "f300260cdb7db7e74a61e6070c6cae6e178b62984bfb3d97e660629966540809",
+    "split": "final",
+    "assets_usd": 597603000,
+    "asset_date": "2025-06-26",
+    "asset_accession": "0001193125-26-356919",
+    "asset_band": "mid",
+    "sic": "2060",
+    "declared_items": [
+      "5.07"
+    ],
+    "sections": {
+      "item_5.07": [
+        "On October 29, 2025, the Registrant held its 2025 Annual Meeting of Stockholders (the"
+      ]
+    }
+  },
+  {
+    "cik": "0001617640",
+    "accession": "0001617640-25-000016",
+    "document": "z-20241231.htm",
+    "issuer": "ZILLOW GROUP, INC.",
+    "ticker": "ZG",
+    "form": "10-K",
+    "filing_date": "2025-02-11",
+    "sha256": "051d5f7eb36c2452d5ab5230e5e05af7d29ff0f9b40c167b9d9e57ed5458893f",
+    "split": "final",
+    "assets_usd": 5416000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001617640-25-000094",
+    "asset_band": "mid",
+    "sic": "7389",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "Below is a summary of the principal factors that we believe make an investment in Zillow"
+      ]
+    }
+  },
+  {
+    "cik": "0001617640",
+    "accession": "0001617640-25-000150",
+    "document": "z-20250930.htm",
+    "issuer": "ZILLOW GROUP, INC.",
+    "ticker": "ZG",
+    "form": "10-Q",
+    "filing_date": "2025-10-30",
+    "sha256": "5a6e21ba1f7818fd59ebed11954f5dee212d7704b09208f53a49d158e82ca6e8",
+    "split": "final",
+    "assets_usd": 5416000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001617640-25-000094",
+    "asset_band": "mid",
+    "sic": "7389",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "The following discussion of our financial condition and results of operations should be read in conjunction"
+      ]
+    }
+  },
+  {
+    "cik": "0001617640",
+    "accession": "0001617640-25-000149",
+    "document": "z-20251030.htm",
+    "issuer": "ZILLOW GROUP, INC.",
+    "ticker": "ZG",
+    "form": "8-K",
+    "filing_date": "2025-10-30",
+    "sha256": "446bd8ef8ca24a93649426cf8cbda503090587eb6d2fc3721c1505b8bc02e640",
+    "split": "final",
+    "assets_usd": 5416000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001617640-25-000094",
+    "asset_band": "mid",
+    "sic": "7389",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ],
+    "sections": {
+      "item_2.02": [
+        "Zillow Group, Inc. today issued a press release and a shareholder letter announcing its"
+      ],
+      "item_9.01": [
+        "Press release dated October 30, 2025 entitled “Zillow Group Reports Third-Quarter 2025 Financial Results”"
+      ]
+    }
+  },
+  {
+    "cik": "0000102729",
+    "accession": "0000102729-25-000009",
+    "document": "vmi-20241228x10k.htm",
+    "issuer": "VALMONT INDUSTRIES INC",
+    "ticker": "VMI",
+    "form": "10-K",
+    "filing_date": "2025-02-25",
+    "sha256": "92245f0b929ca9120f4dfe6975e5e98df2bf3d89e7b38f56f975e8f19962b302",
+    "split": "final",
+    "assets_usd": 3345384000,
+    "asset_date": "2025-06-28",
+    "asset_accession": "0000102729-25-000039",
+    "asset_band": "mid",
+    "sic": "3440",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "The ultimate consumers of our products operate in cyclical industries, which have experienced significant downturns that"
+      ]
+    }
+  },
+  {
+    "cik": "0000102729",
+    "accession": "0000102729-25-000053",
+    "document": "vmi-20250927x10q.htm",
+    "issuer": "VALMONT INDUSTRIES INC",
+    "ticker": "VMI",
+    "form": "10-Q",
+    "filing_date": "2025-10-28",
+    "sha256": "2d36c2b1e9afdb735956a362ffdba805d58231b046d76dcc472e2895b106f257",
+    "split": "final",
+    "assets_usd": 3345384000,
+    "asset_date": "2025-06-28",
+    "asset_accession": "0000102729-25-000039",
+    "asset_band": "mid",
+    "sic": "3440",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0000102729",
+    "accession": "0000102729-25-000050",
+    "document": "vmi-20251020x8k.htm",
+    "issuer": "VALMONT INDUSTRIES INC",
+    "ticker": "VMI",
+    "form": "8-K",
+    "filing_date": "2025-10-24",
+    "sha256": "60bd2d1d4765f6ff90870970eeb8df8d7c2b163f33af69c512dd01e01df2eede",
+    "split": "final",
+    "assets_usd": 3345384000,
+    "asset_date": "2025-06-28",
+    "asset_accession": "0000102729-25-000039",
+    "asset_band": "mid",
+    "sic": "3440",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ],
+    "sections": {
+      "item_5.02": [
+        "(c) On October 20, 2025, Valmont Industries, Inc. appointed William E. Johnson as Chief"
+      ],
+      "item_9.01": [
+        "Cover Page Interactive File (the cover page XBRL tags are embedded in the Inline"
+      ]
+    }
+  },
+  {
+    "cik": "0000832428",
+    "accession": "0000832428-25-000012",
+    "document": "ssp-20241231.htm",
+    "issuer": "E.W. SCRIPPS Co",
+    "ticker": "SSP",
+    "form": "10-K",
+    "filing_date": "2025-03-12",
+    "sha256": "53f2d57c6d2331b25e1bd946be3a8dfa5fcbceec8ff18726e42821aaf7a68976",
+    "split": "final",
+    "assets_usd": 5087737000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000832428-25-000048",
+    "asset_band": "mid",
+    "sic": "4833",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0000832428",
+    "accession": "0000832428-25-000058",
+    "document": "ssp-20250930.htm",
+    "issuer": "E.W. SCRIPPS Co",
+    "ticker": "SSP",
+    "form": "10-Q",
+    "filing_date": "2025-11-07",
+    "sha256": "1573442ec22b0158c4eff8e11653f330d5dd9697cda8e4b1bc80e2bb2fa3a5ad",
+    "split": "final",
+    "assets_usd": 5087737000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000832428-25-000048",
+    "asset_band": "mid",
+    "sic": "4833",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0000832428",
+    "accession": "0001193125-25-300329",
+    "document": "d21191d8k.htm",
+    "issuer": "E.W. SCRIPPS Co",
+    "ticker": "SSP",
+    "form": "8-K",
+    "filing_date": "2025-11-26",
+    "sha256": "7042a330eefb6784637194d833ae25425391e705e67dec32625c094171a138b5",
+    "split": "final",
+    "assets_usd": 5087737000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000832428-25-000048",
+    "asset_band": "mid",
+    "sic": "4833",
+    "declared_items": [
+      "1.01",
+      "3.03",
+      "8.01",
+      "9.01"
+    ],
+    "sections": {
+      "item_1.01": [
+        "On November 25, 2025, the board of directors (the “Board of Directors”) of The"
+      ],
+      "item_3.03": [
+        "The information set forth under Item 1.01 of this Current Report on Form 8-K"
+      ],
+      "item_8.01": [
+        "On November 26, 2025, the Company issued a press release announcing the adoption of"
+      ],
+      "item_9.01": [
+        "Rights Agreement, dated as of November 26, 2025, by and between The E.W. Scripps"
+      ]
+    }
+  },
+  {
+    "cik": "0001512673",
+    "accession": "0001628280-25-007376",
+    "document": "sq-20241231.htm",
+    "issuer": "Block, Inc.",
+    "ticker": "XYZ",
+    "form": "10-K",
+    "filing_date": "2025-02-24",
+    "sha256": "d479530820a01de40c42d38a1b2f406cf4710ceec3c7266e6933a075e1325eda",
+    "split": "final",
+    "assets_usd": 36858391000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001628280-25-038920",
+    "asset_band": "large",
+    "sic": "7372",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "Investing in our securities involves a high degree of risk. You should carefully consider the risks"
+      ]
+    }
+  },
+  {
+    "cik": "0001512673",
+    "accession": "0001628280-25-050234",
+    "document": "sq-20250930.htm",
+    "issuer": "Block, Inc.",
+    "ticker": "XYZ",
+    "form": "10-Q",
+    "filing_date": "2025-11-06",
+    "sha256": "68f663d9156a0f30fbd27e6573de03cf922a73751303a6e170de53b37843d2ad",
+    "split": "final",
+    "assets_usd": 36858391000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001628280-25-038920",
+    "asset_band": "large",
+    "sic": "7372",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0001512673",
+    "accession": "0001193125-25-287114",
+    "document": "d34021d8k.htm",
+    "issuer": "Block, Inc.",
+    "ticker": "XYZ",
+    "form": "8-K",
+    "filing_date": "2025-11-19",
+    "sha256": "009c13eec84d39eaf8d5a53178c902bf78431ef7a95866562bec96ba5ce704b4",
+    "split": "final",
+    "assets_usd": 36858391000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001628280-25-038920",
+    "asset_band": "large",
+    "sic": "7372",
+    "declared_items": [
+      "8.01"
+    ],
+    "sections": {
+      "item_8.01": [
+        "On November 19, 2025, Block, Inc. (the “Company”) announced that its board of directors"
+      ]
+    }
+  },
+  {
+    "cik": "0000101829",
+    "accession": "0000101829-25-000005",
+    "document": "rtx-20241231.htm",
+    "issuer": "RTX Corp",
+    "ticker": "RTX",
+    "form": "10-K",
+    "filing_date": "2025-02-03",
+    "sha256": "433d39955bb65c092028e3cddd4ae610fbca2055ae874150eb18aeafb53b7c7f",
+    "split": "final",
+    "assets_usd": 167139000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000101829-25-000032",
+    "asset_band": "large",
+    "sic": "3724",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "Our business, operating results, financial condition, and liquidity can be impacted by the factors set forth"
+      ]
+    }
+  },
+  {
+    "cik": "0000101829",
+    "accession": "0000101829-25-000042",
+    "document": "rtx-20250930.htm",
+    "issuer": "RTX Corp",
+    "ticker": "RTX",
+    "form": "10-Q",
+    "filing_date": "2025-10-21",
+    "sha256": "f3936f0412202e753c03555551acc0f2205e9e354c1acc3758ed65a1b9ecdaf5",
+    "split": "final",
+    "assets_usd": 167139000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000101829-25-000032",
+    "asset_band": "large",
+    "sic": "3724",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0000101829",
+    "accession": "0000101829-25-000044",
+    "document": "rtx-20251113.htm",
+    "issuer": "RTX Corp",
+    "ticker": "RTX",
+    "form": "8-K",
+    "filing_date": "2025-11-13",
+    "sha256": "dc69e6db2c0b24d10e3a8f12d6e09c206e44f2d34e45bd401224c15785a973c1",
+    "split": "final",
+    "assets_usd": 167139000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000101829-25-000032",
+    "asset_band": "large",
+    "sic": "3724",
+    "declared_items": [
+      "8.01"
+    ],
+    "sections": {
+      "item_8.01": [
+        "On November 7, 2025, RTX Corporation (the “Company”) initiated a buy-out conversion of a"
+      ]
+    }
+  },
+  {
+    "cik": "0001108109",
+    "accession": "0000950170-25-023242",
+    "document": "cyh-20241231.htm",
+    "issuer": "COMMUNITY HEALTH SYSTEMS INC",
+    "ticker": "CYH",
+    "form": "10-K",
+    "filing_date": "2025-02-19",
+    "sha256": "812eb34dc8b23ead0aca5510d90920cd7b63fb513e4ddb394f59e6f6facd4529",
+    "split": "final",
+    "assets_usd": 13641000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-098357",
+    "asset_band": "large",
+    "sic": "8062",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "Our business faces a variety of risks. If any of the events or circumstances described in"
+      ]
+    }
+  },
+  {
+    "cik": "0001108109",
+    "accession": "0001193125-25-250030",
+    "document": "cyh-20250930.htm",
+    "issuer": "COMMUNITY HEALTH SYSTEMS INC",
+    "ticker": "CYH",
+    "form": "10-Q",
+    "filing_date": "2025-10-24",
+    "sha256": "2e9c346c3b8da6431359a8f9e6798e80ac780044da3ceb0efab89ec6316a6337",
+    "split": "final",
+    "assets_usd": 13641000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-098357",
+    "asset_band": "large",
+    "sic": "8062",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "You should read this discussion together with our condensed consolidated financial statements and the accompanying notes"
+      ]
+    }
+  },
+  {
+    "cik": "0001108109",
+    "accession": "0001193125-25-314292",
+    "document": "cyh-20251210.htm",
+    "issuer": "COMMUNITY HEALTH SYSTEMS INC",
+    "ticker": "CYH",
+    "form": "8-K",
+    "filing_date": "2025-12-10",
+    "sha256": "e963661c4ecaeb08fd610f3d1c3b3f86011d247b5eebf10e06d9c23af8b80270",
+    "split": "final",
+    "assets_usd": 13641000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-098357",
+    "asset_band": "large",
+    "sic": "8062",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ],
+    "sections": {
+      "item_5.02": [
+        "On December 10, 2025, the Board of Directors (the “Board”) of Community Health Systems,"
+      ],
+      "item_9.01": [
+        "Community Health Systems, Inc. Press Release dated December 10, 2025"
+      ]
+    }
+  },
+  {
+    "cik": "0001637459",
+    "accession": "0001637459-25-000011",
+    "document": "khc-20241228.htm",
+    "issuer": "Kraft Heinz Co",
+    "ticker": "KHC",
+    "form": "10-K",
+    "filing_date": "2025-02-13",
+    "sha256": "5a8ad14854e44b857318ffd5f97fd2aa7f3b626037b9637dc4543663d3b7dead",
+    "split": "final",
+    "assets_usd": 81581000000,
+    "asset_date": "2025-06-28",
+    "asset_accession": "0001637459-25-000152",
+    "asset_band": "large",
+    "sic": "2030",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0001637459",
+    "accession": "0001637459-25-000166",
+    "document": "khc-20250927.htm",
+    "issuer": "Kraft Heinz Co",
+    "ticker": "KHC",
+    "form": "10-Q",
+    "filing_date": "2025-10-29",
+    "sha256": "d991799d70d59e1ab41c119027caa8a6f2455b32741025df335e0373accd27e7",
+    "split": "final",
+    "assets_usd": 81581000000,
+    "asset_date": "2025-06-28",
+    "asset_accession": "0001637459-25-000152",
+    "asset_band": "large",
+    "sic": "2030",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0001637459",
+    "accession": "0001193125-25-319938",
+    "document": "d95367d8k.htm",
+    "issuer": "Kraft Heinz Co",
+    "ticker": "KHC",
+    "form": "8-K",
+    "filing_date": "2025-12-16",
+    "sha256": "20bef515990b56d467b09cf561da3eb13d5debe05ebf7de4e8d2477f106864f8",
+    "split": "final",
+    "assets_usd": 81581000000,
+    "asset_date": "2025-06-28",
+    "asset_accession": "0001637459-25-000152",
+    "asset_band": "large",
+    "sic": "2030",
+    "declared_items": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "sections": {
+      "item_5.02": [
+        "On December 15, 2025, the Board of Directors (the “Board”) of The Kraft Heinz"
+      ],
+      "item_7.01": [
+        "On December 16, 2025, the Company issued a press release announcing the executive leadership"
+      ],
+      "item_9.01": [
+        "(d) The following exhibits are furnished with this Current Report on Form 8-K."
+      ]
+    }
+  },
+  {
+    "cik": "0000726728",
+    "accession": "0000726728-25-000055",
+    "document": "o-20241231.htm",
+    "issuer": "REALTY INCOME CORP",
+    "ticker": "O",
+    "form": "10-K",
+    "filing_date": "2025-02-25",
+    "sha256": "c3ffa31374d2f812576c5ef7294b4ec19af2578c35dfb52d9af220769bca26ee",
+    "split": "final",
+    "assets_usd": 71424073000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000726728-25-000131",
+    "asset_band": "large",
+    "sic": "6798",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "This “Risk Factors” section contains references to our “capital stock” and to our “stockholders.” Unless expressly"
+      ]
+    }
+  },
+  {
+    "cik": "0000726728",
+    "accession": "0000726728-25-000148",
+    "document": "o-20250930.htm",
+    "issuer": "REALTY INCOME CORP",
+    "ticker": "O",
+    "form": "10-Q",
+    "filing_date": "2025-11-04",
+    "sha256": "0e4087c64b9eca8b082d41392e2b47b9dbcb5f2bf78997167d13dc65acf2b0cb",
+    "split": "final",
+    "assets_usd": 71424073000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000726728-25-000131",
+    "asset_band": "large",
+    "sic": "6798",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "This Quarterly Report on Form 10-Q, including the documents incorporated by reference, contains forward-looking statements within"
+      ]
+    }
+  },
+  {
+    "cik": "0000726728",
+    "accession": "0000726728-25-000155",
+    "document": "o-20251229.htm",
+    "issuer": "REALTY INCOME CORP",
+    "ticker": "O",
+    "form": "8-K",
+    "filing_date": "2025-12-29",
+    "sha256": "6457519841e5cd3909770475df85ad94bef120c91decfdaa225cfab631875ffb",
+    "split": "final",
+    "assets_usd": 71424073000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000726728-25-000131",
+    "asset_band": "large",
+    "sic": "6798",
+    "declared_items": [
+      "7.01"
+    ],
+    "sections": {
+      "item_7.01": [
+        "On December 29, 2025, Realty Income Corporation (the “Company”) announced that it has closed"
+      ]
+    }
+  },
+  {
+    "cik": "0000004281",
+    "accession": "0000004281-25-000011",
+    "document": "hwm-20241231.htm",
+    "issuer": "Howmet Aerospace Inc.",
+    "ticker": "HWM",
+    "form": "10-K",
+    "filing_date": "2025-02-14",
+    "sha256": "c588dad3b1a5d896acce466f864bc2ab75bb7932de82a00e81d7b007cd4243d2",
+    "split": "final",
+    "assets_usd": 11046000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000004281-25-000033",
+    "asset_band": "large",
+    "sic": "3350",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "Howmet’s business, financial condition, and results of operations may be impacted by a number of factors."
+      ]
+    }
+  },
+  {
+    "cik": "0000004281",
+    "accession": "0001628280-25-047584",
+    "document": "hwm-20250930.htm",
+    "issuer": "Howmet Aerospace Inc.",
+    "ticker": "HWM",
+    "form": "10-Q",
+    "filing_date": "2025-10-30",
+    "sha256": "e9658fe621308062155ebf4ee9883522909fc97044dc748a9339c9ded19195e6",
+    "split": "final",
+    "assets_usd": 11046000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000004281-25-000033",
+    "asset_band": "large",
+    "sic": "3350",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "The following Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”) is intended"
+      ]
+    }
+  },
+  {
+    "cik": "0000004281",
+    "accession": "0001104659-25-123518",
+    "document": "tm2534069d1_8k.htm",
+    "issuer": "Howmet Aerospace Inc.",
+    "ticker": "HWM",
+    "form": "8-K",
+    "filing_date": "2025-12-22",
+    "sha256": "fbf557e578290362b3a4f7ebf9c53437f7950acb11440452f32cbf216000c290",
+    "split": "final",
+    "assets_usd": 11046000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000004281-25-000033",
+    "asset_band": "large",
+    "sic": "3350",
+    "declared_items": [
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "sections": {
+      "item_7.01": [
+        "On December 22, 2025, Howmet Aerospace Inc., a Delaware corporation (the “Company” or “Howmet"
+      ],
+      "item_8.01": [
+        "On December 22, 2025, Howmet Aerospace entered into a Purchase Agreement with Stanley Black"
+      ],
+      "item_9.01": [
+        "Howmet Aerospace Inc. press release dated December 22, 2025 (furnished pursuant to Item 7.01"
+      ]
+    }
+  },
+  {
+    "cik": "0001037976",
+    "accession": "0001037976-25-000006",
+    "document": "jll-20241231.htm",
+    "issuer": "JONES LANG LASALLE INC",
+    "ticker": "JLL",
+    "form": "10-K",
+    "filing_date": "2025-02-19",
+    "sha256": "8374d652972e8f1641663b8e95b8ea318cf9ebeeb20b256fa273bc2fa3d70b42",
+    "split": "final",
+    "assets_usd": 17340500000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001037976-25-000045",
+    "asset_band": "large",
+    "sic": "6531",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "In addition to other information set forth in this report, you should carefully consider the following"
+      ]
+    }
+  },
+  {
+    "cik": "0001037976",
+    "accession": "0001037976-25-000071",
+    "document": "jll-20250930.htm",
+    "issuer": "JONES LANG LASALLE INC",
+    "ticker": "JLL",
+    "form": "10-Q",
+    "filing_date": "2025-11-05",
+    "sha256": "b183b1e4ad0bab0d9b289831d73605a4c0c2a5564dd470043007a748dfa29439",
+    "split": "final",
+    "assets_usd": 17340500000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001037976-25-000045",
+    "asset_band": "large",
+    "sic": "6531",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ],
+    "sampled_passages": {
+      "part_i_item_2": [
+        "The following discussion and analysis should be read in conjunction with the Consolidated Financial Statements, including"
+      ]
+    }
+  },
+  {
+    "cik": "0001037976",
+    "accession": "0001037976-25-000069",
+    "document": "jll-20251105.htm",
+    "issuer": "JONES LANG LASALLE INC",
+    "ticker": "JLL",
+    "form": "8-K",
+    "filing_date": "2025-11-05",
+    "sha256": "a2dd643684b6d1030feac45eb1cd092f4671e96fbc0ca0325bf3cd7636c9b47e",
+    "split": "final",
+    "assets_usd": 17340500000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001037976-25-000045",
+    "asset_band": "large",
+    "sic": "6531",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ],
+    "sections": {
+      "item_2.02": [
+        "On November 5, 2025, Jones Lang LaSalle Incorporated issued a news release announcing its"
+      ],
+      "item_9.01": [
+        "News release issued by Jones Lang LaSalle Incorporated on November 5, 2025 announcing its"
+      ]
+    }
+  },
+  {
+    "cik": "0000036029",
+    "accession": "0000950170-25-024666",
+    "document": "ffin-20241231.htm",
+    "issuer": "FIRST FINANCIAL BANKSHARES INC",
+    "ticker": "FFIN",
+    "form": "10-K",
+    "filing_date": "2025-02-21",
+    "sha256": "b9095280afc85cde47358ee45aec4b065a3789524ea28202a7be5a65e5a901de",
+    "split": "final",
+    "assets_usd": 14376841000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-101314",
+    "asset_band": "large",
+    "sic": "6022",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0000036029",
+    "accession": "0001193125-25-272373",
+    "document": "ffin-20250930.htm",
+    "issuer": "FIRST FINANCIAL BANKSHARES INC",
+    "ticker": "FFIN",
+    "form": "10-Q",
+    "filing_date": "2025-11-07",
+    "sha256": "3ab41864c79733444becd67dcb4c73e122cc60be3c43b1aa5aef5e4e011c2e4d",
+    "split": "final",
+    "assets_usd": 14376841000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-101314",
+    "asset_band": "large",
+    "sic": "6022",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_3",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0000036029",
+    "accession": "0001193125-25-249803",
+    "document": "ffin-20251023.htm",
+    "issuer": "FIRST FINANCIAL BANKSHARES INC",
+    "ticker": "FFIN",
+    "form": "8-K",
+    "filing_date": "2025-10-24",
+    "sha256": "dfea95c00ec6e2a9f64a4feedfdec6d434dd2083f2da20a8df02eb89493c0010",
+    "split": "final",
+    "assets_usd": 14376841000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0000950170-25-101314",
+    "asset_band": "large",
+    "sic": "6022",
+    "declared_items": [
+      "2.02",
+      "9.01"
+    ],
+    "sections": {
+      "item_2.02": [
+        "Attached as an exhibit to this Form 8-K is the earnings release for the"
+      ],
+      "item_9.01": [
+        "104 Cover Page Interactive Data File (embedded within Inline XBRL document)"
+      ]
+    }
+  },
+  {
+    "cik": "0000002488",
+    "accession": "0000002488-25-000012",
+    "document": "amd-20241228.htm",
+    "issuer": "ADVANCED MICRO DEVICES INC",
+    "ticker": "AMD",
+    "form": "10-K",
+    "filing_date": "2025-02-05",
+    "sha256": "aa6a00226bc025459890687047781b8d6480cb9f84cb582e8a9ca73e3caad950",
+    "split": "final",
+    "assets_usd": 74820000000,
+    "asset_date": "2025-06-28",
+    "asset_accession": "0000002488-25-000108",
+    "asset_band": "large",
+    "sic": "3674",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ],
+    "sampled_passages": {
+      "item_1a": [
+        "The risks and uncertainties described below are not the only ones we face. If any of"
+      ]
+    }
+  },
+  {
+    "cik": "0000002488",
+    "accession": "0000002488-25-000166",
+    "document": "amd-20250927.htm",
+    "issuer": "ADVANCED MICRO DEVICES INC",
+    "ticker": "AMD",
+    "form": "10-Q",
+    "filing_date": "2025-11-05",
+    "sha256": "bedc42c3338da48dcfd3333c784e216ede327e56eaa2d4853435e04e2ccaf8dd",
+    "split": "final",
+    "assets_usd": 74820000000,
+    "asset_date": "2025-06-28",
+    "asset_accession": "0000002488-25-000108",
+    "asset_band": "large",
+    "sic": "3674",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0000002488",
+    "accession": "0000002488-25-000182",
+    "document": "amd-20251212.htm",
+    "issuer": "ADVANCED MICRO DEVICES INC",
+    "ticker": "AMD",
+    "form": "8-K",
+    "filing_date": "2025-12-15",
+    "sha256": "c4a4d396b550fa7a4c5df2f8c4f31a527bc5f62d7feb8f51539b76dddfc9169c",
+    "split": "final",
+    "assets_usd": 74820000000,
+    "asset_date": "2025-06-28",
+    "asset_accession": "0000002488-25-000108",
+    "asset_band": "large",
+    "sic": "3674",
+    "declared_items": [
+      "5.02",
+      "9.01"
+    ],
+    "sections": {
+      "item_5.02": [
+        "On December 12, 2025, the Board of Directors of Advanced Micro Devices, Inc. (\"AMD\")"
+      ],
+      "item_9.01": [
+        "Offer Letter dated November 12, 2025, by and between Advanced Micro Devices, Inc. and"
+      ]
+    }
+  },
+  {
+    "cik": "0001408075",
+    "accession": "0001408075-25-000007",
+    "document": "gpk-20241231.htm",
+    "issuer": "GRAPHIC PACKAGING HOLDING CO",
+    "ticker": "GPK",
+    "form": "10-K",
+    "filing_date": "2025-02-12",
+    "sha256": "775d2def3c472f4e88fffe4216d6dd7407c7317aa2faf8eeac7f0a37a2b0daeb",
+    "split": "final",
+    "assets_usd": 11795000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001408075-25-000022",
+    "asset_band": "large",
+    "sic": "2650",
+    "declared_items": [],
+    "index_paths": [
+      "item_1",
+      "item_1a",
+      "item_1b",
+      "item_1c",
+      "item_2",
+      "item_3",
+      "item_4",
+      "item_5",
+      "item_6",
+      "item_7",
+      "item_7a",
+      "item_8",
+      "item_9",
+      "item_9a",
+      "item_9b",
+      "item_9c",
+      "item_10",
+      "item_11",
+      "item_12",
+      "item_13",
+      "item_14",
+      "item_15",
+      "item_16"
+    ]
+  },
+  {
+    "cik": "0001408075",
+    "accession": "0001408075-25-000029",
+    "document": "gpk-20250930.htm",
+    "issuer": "GRAPHIC PACKAGING HOLDING CO",
+    "ticker": "GPK",
+    "form": "10-Q",
+    "filing_date": "2025-11-04",
+    "sha256": "de65c9d393efa1d7dc36005823a71ced56352cea58fba5229138b587bbd1da48",
+    "split": "final",
+    "assets_usd": 11795000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001408075-25-000022",
+    "asset_band": "large",
+    "sic": "2650",
+    "declared_items": [],
+    "index_paths": [
+      "part_i_item_1",
+      "part_i_item_2",
+      "part_i_item_3",
+      "part_i_item_4",
+      "part_ii_item_1",
+      "part_ii_item_1a",
+      "part_ii_item_2",
+      "part_ii_item_4",
+      "part_ii_item_5",
+      "part_ii_item_6"
+    ]
+  },
+  {
+    "cik": "0001408075",
+    "accession": "0001193125-25-330273",
+    "document": "d62237d8k.htm",
+    "issuer": "GRAPHIC PACKAGING HOLDING CO",
+    "ticker": "GPK",
+    "form": "8-K",
+    "filing_date": "2025-12-23",
+    "sha256": "b65944ad29f2510456d679482bd55d3de7e42e5e0406edec97abadc494ddf45b",
+    "split": "final",
+    "assets_usd": 11795000000,
+    "asset_date": "2025-06-30",
+    "asset_accession": "0001408075-25-000022",
+    "asset_band": "large",
+    "sic": "2650",
+    "declared_items": [
+      "1.01",
+      "9.01"
+    ],
+    "sections": {
+      "item_1.01": [
+        "On December 19, 2025, the Compensation and Management Committee of the Board of Directors"
+      ],
+      "item_9.01": [
+        "Retention Bonus Agreement dated as of December 22, 2025 between GPI and Joseph P."
+      ]
+    }
+  }
+]

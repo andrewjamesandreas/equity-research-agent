@@ -1,0 +1,288 @@
+.research-desk {
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+}
+:where(.research-desk) {
+  .desk-width {
+    width: min(1240px, calc(100% - 64px));
+    margin-inline: auto;
+  }
+  .desk-kicker {
+    color: var(--muted);
+    margin: 0 0 12px;
+  }
+  .public-tabs {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background: var(--paper);
+    display: flex;
+    gap: 32px;
+    align-items: stretch;
+    border-bottom: 1px solid var(--line);
+  }
+  .public-tabs a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 52px;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    margin-bottom: -1px;
+    font-weight: 500;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .public-tabs a[aria-current] {
+    color: var(--ink);
+    border-bottom-color: var(--ink);
+  }
+  .public-tabs small {
+    color: var(--muted);
+    font: 400 15px/1.4 var(--sans);
+  }
+  .public-reading {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: clamp(30px, 5vw, 72px);
+    padding: 32px 0 60px;
+    align-items: start;
+  }
+  .desk-content,
+  .public-questions,
+  .public-memo {
+    min-width: 0;
+  }
+  .desk-rail {
+    position: sticky;
+    top: 65px;
+    max-height: calc(100dvh - 80px);
+    overflow: auto;
+    border-right: 1px solid var(--line);
+    padding: 4px 17px 20px 0;
+  }
+  .desk-rail .desk-kicker {
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .desk-rail nav a {
+    display: block;
+    border-left: 1px solid transparent;
+    padding: 7px 12px;
+    font: 400 14px/1.35 var(--sans);
+    text-decoration: none;
+    color: var(--muted);
+  }
+  .desk-rail nav a[aria-current],
+  .desk-rail nav a:hover {
+    border-left-color: var(--ink);
+    color: var(--ink);
+  }
+  .desk-sources {
+    margin-top: 24px;
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+  }
+  .desk-sources a {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    padding: 10px 12px;
+    margin: 8px 0;
+    text-decoration: none;
+  }
+  .desk-sources strong,
+  .desk-sources span {
+    display: block;
+  }
+  .desk-sources strong {
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .desk-sources span {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+  .public-memo,
+  .public-questions {
+    max-width: 790px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .public-memo .memo-prose {
+    max-width: none;
+    font: 400 17px/1.7 var(--sans);
+    color: var(--soft);
+  }
+  .public-memo .memo-prose h2,
+  .public-questions > h2 {
+    font: 600 clamp(26px, 2.6vw, 34px)/1.15 var(--sans);
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin: 40px 0 16px;
+  }
+  .public-memo .memo-prose > h2:first-child,
+  .public-questions > h2 {
+    font-size: clamp(32px, 3.15vw, 46px);
+    line-height: 1.13;
+    margin: 0 0 18px;
+  }
+  .public-memo .memo-prose > p:first-of-type {
+    font: 400 20px/1.6 var(--sans);
+    color: var(--ink);
+  }
+  .company-profile {
+    margin: 18px 0;
+    color: var(--muted);
+    font: 400 15px/1.6 var(--sans);
+  }
+  .company-profile summary {
+    width: fit-content;
+    cursor: pointer;
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .public-memo .memo-prose h3 {
+    font-size: 22px;
+  }
+  .public-memo [id^="memo/"],
+  .public-question-list li {
+    scroll-margin-top: 66px;
+  }
+  .public-memo .memo-table-scroll {
+    border-top: 1px solid var(--line-strong);
+    background: transparent;
+    padding: 0;
+  }
+  .public-memo table,
+  .public-memo th,
+  .public-memo td {
+    background: transparent;
+    border-color: var(--line);
+    font-family: var(--sans);
+    color: var(--ink);
+  }
+  & .citation-workspace > .evidence-panel {
+    top: 65px;
+    max-height: calc(100dvh - 80px);
+  }
+  & .evidence-panel {
+    background: var(--surface);
+    border-color: var(--line-strong);
+  }
+  .assessment-source-link {
+    display: block;
+    color: var(--accent);
+    font-size: 14px;
+    margin: 12px 0;
+  }
+  @media (min-width: 761px) and (max-width: 1150px) {
+    .public-reading:has(.evidence-panel) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .public-reading:has(.evidence-panel) .desk-rail {
+      display: none;
+    }
+  }
+  @media (max-width: 760px) {
+    .desk-width {
+      width: calc(100% - 32px);
+    }
+    .public-reading {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+      padding: 20px 0 32px;
+    }
+    .desk-rail {
+      position: static;
+      max-height: none;
+      border-right: 0;
+      border-bottom: 1px solid var(--line);
+      padding: 0 0 10px;
+    }
+    .desk-rail nav {
+      display: flex;
+      align-items: center;
+      overflow-x: auto;
+      gap: 3px;
+    }
+    .desk-rail nav .desk-kicker {
+      display: none;
+    }
+    .desk-rail nav a {
+      white-space: nowrap;
+      padding: 6px 8px;
+      font-size: 13px;
+    }
+    .desk-sources {
+      display: flex;
+      gap: 9px;
+      align-items: center;
+      flex-wrap: wrap;
+      border: 0;
+      padding: 0;
+      margin: 7px 0 0;
+    }
+    .desk-sources .desk-kicker {
+      font-size: 12px;
+      margin: 0;
+    }
+    .desk-sources a {
+      margin: 0;
+      padding: 2px 5px;
+      font-size: 12px;
+    }
+    .desk-sources a span {
+      display: none;
+    }
+    .public-memo .memo-prose > p:first-of-type {
+      font-size: 16px;
+    }
+  }
+  & {
+    display: flex;
+    flex-direction: column;
+  }
+  & > main {
+    flex: 1;
+  }
+  .desk-workspace {
+    padding-bottom: 52px;
+  }
+  @media (max-width: 760px) {
+    .workspace-summary,
+    .public-memo > .desk-kicker {
+      display: none;
+    }
+  }
+  .desk-workspace .history-empty p,
+  .desk-workspace .history-empty .eyebrow {
+    color: var(--muted);
+  }
+  .desk-workspace .history-empty {
+    background: var(--paper);
+    border-color: var(--line);
+  }
+  .desk-job {
+    padding: 20px 0 38px;
+  }
+  & .back-link {
+    color: var(--accent);
+  }
+  .desk-rail nav a {
+    overflow-wrap: anywhere;
+  }
+  .public-memo .memo-prose > h2:first-child {
+    margin-top: 0;
+  }
+  & .memo-supplement {
+    border-color: var(--line);
+  }
+  .desk-kicker {
+    font: 500 14px/1.5 var(--sans);
+  }
+}

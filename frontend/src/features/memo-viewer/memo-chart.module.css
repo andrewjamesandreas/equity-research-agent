@@ -1,0 +1,75 @@
+.chart {
+  margin: 2rem 0;
+  padding: 1.1rem 0 0.85rem;
+  border-block: 1px solid var(--line);
+  break-inside: avoid;
+}
+.chart figcaption {
+  margin: 0 0 0.8rem;
+  font: 600 1.15rem/1.5 var(--sans);
+}
+.legend,
+.units,
+.data {
+  font-family: var(--sans);
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.15rem;
+  font-size: 0.84rem;
+}
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.legend i {
+  width: 0.72rem;
+  height: 0.34rem;
+}
+.units {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.77rem;
+}
+.plot {
+  overflow-x: auto;
+}
+.plot svg {
+  display: block;
+  width: 100%;
+}
+.plot text {
+  fill: var(--muted);
+  font: 12px var(--sans);
+}
+.grid {
+  stroke: var(--line);
+}
+.baseline {
+  stroke: var(--muted);
+}
+.data {
+  font-size: 0.85rem;
+}
+.data summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+.data time {
+  display: block;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.source {
+  color: var(--accent);
+  background: transparent;
+  border: 0;
+  padding: 0.25rem 0;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

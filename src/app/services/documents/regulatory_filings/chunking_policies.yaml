@@ -1,0 +1,28 @@
+# Immutable historical embedding definitions. SEC_PARSER_RELEASES in
+# policies.py reserves the sec_document chunking policies; list private
+# chunking policies under `policies`.
+embedding_policies:
+  - policy_id: sentence_transformers
+    version: v1
+    model: all-MiniLM-L6-v2
+    model_revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+    embedding_dimension: 384
+    normalization: true
+    query_prefix: ''
+    batch_size: 100
+  - policy_id: sentence_transformers
+    version: v2
+    model: BAAI/bge-base-en-v1.5
+    model_revision: a5beb1e3e68b9ab74eb54cfd186867f64f240e1a
+    embedding_dimension: 768
+    normalization: true
+    query_prefix: 'Represent this sentence for searching relevant passages: '
+    batch_size: 32
+  - policy_id: sentence_transformers
+    version: v3
+    model: BAAI/bge-base-en-v1.5
+    model_revision: a5beb1e3e68b9ab74eb54cfd186867f64f240e1a
+    embedding_dimension: 768
+    normalization: true
+    query_prefix: ''
+    batch_size: 32

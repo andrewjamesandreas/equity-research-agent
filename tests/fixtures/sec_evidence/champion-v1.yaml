@@ -1,0 +1,38 @@
+configuration_id: sec-retrieval-champion
+version: v1
+execution_digest: 4d002439318d970dcdbfcce55e08ddd2b04e6073612574bc06195a532e96ab96
+provenance:
+  source_eval_run_id: 39869c06-d8cd-4e00-86ff-acc1defaf22d
+execution_settings:
+  chunking_policy:
+    policy_id: sec_document
+    version: v27
+    strategy: document
+    tokenizer: cl100k_base
+    max_tokens: 400
+    overlap_tokens: 25
+  embedding_policy:
+    policy_id: sentence_transformers
+    version: v2
+    model: BAAI/bge-base-en-v1.5
+    model_revision: a5beb1e3e68b9ab74eb54cfd186867f64f240e1a
+    embedding_dimension: 768
+    normalization: true
+    query_prefix: 'Represent this sentence for searching relevant passages: '
+    batch_size: 32
+  question_set:
+    path: sec-core-v3.yaml
+  query_policy:
+    policy_id: fixed
+    version: v1
+  retrieval_policy:
+    policy_id: rrf
+    version: v1
+    rrf_k: 60
+  keyword_policy:
+    policy_id: postgres_fts
+    version: v1
+    enabled: true
+    text_search_config: english
+  evidence_selection:
+    k: 8

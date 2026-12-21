@@ -1,0 +1,5 @@
+model: gpt-6-luna
+input_per_million: 0.1
+output_per_million: 0.5
+source: https://developers.openai.com/api/docs/models/gpt-6-luna
+checked_on: '2026-11-16'

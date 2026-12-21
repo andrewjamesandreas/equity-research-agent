@@ -1,0 +1,43 @@
+default_stages: [pre-commit]
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-merge-conflict
+      - id: check-yaml
+      # These fix the working tree, so run them on commit only. At push they
+      # would edit checkout files that the pushed commits may not contain.
+      - id: end-of-file-fixer
+        stages: [pre-commit]
+      - id: trailing-whitespace
+        stages: [pre-commit]
+
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.18.4
+    hooks:
+      - id: gitleaks
+
+  - repo: local
+    hooks:
+      - id: docs-check
+        name: documentation references and recipes
+        entry: just docs-check
+        language: system
+        files: '(\.md$|^Justfile$|^scripts/check_docs\.py$)'
+        pass_filenames: false
+      - id: format-check
+        name: format check
+        entry: just format-check
+        language: system
+        pass_filenames: false
+      - id: lint
+        name: lint
+        entry: just lint
+        language: system
+        pass_filenames: false
+      - id: typecheck
+        name: type check
+        entry: just typecheck
+        language: system
+        pass_filenames: false

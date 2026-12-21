@@ -1,0 +1,138 @@
+{
+  "reviewer": "Codex, independent second review of the saved evidence",
+  "reviewed_on": "2026-11-15",
+  "review_scope": "Six frozen case inputs, question wording, expected status, qualifiers, material gaps and exact original passage ranges; not a human filing audit or broad reliability estimate.",
+  "fixture_sha256": "0474a7432fe4a48739672186443c40e05b32d493b3ef97e7454b69b33aa21208",
+  "cases": [
+    {
+      "case_id": "aapl-distribution-share",
+      "input_digest": "39b00e15b54aac7366f5c56a7ff1eed612baf6d6b11a85e881140413d0c2da87",
+      "expected_status": "answered",
+      "source_sha256": {
+        "E1": "b61126150e53641e35f91499e197001485d4e76d22b496c4e52b0e0343c8cf12",
+        "E2": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+        "E3": "4c581679506235f1c7a0bf9d25e2162004ef647b464569e5d6cff9c818360eb5",
+        "E4": "6290048196624f77efd8e7c5ad97913f15bb5e38e4e353ace1bef37ddd2419a2",
+        "E5": "f482f8ff92abcf4a76eb47fd0b174c11ecd68a3891c2b0b8b479aaa3381146f7"
+      },
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "start": 751,
+          "end": 902
+        }
+      ],
+      "review_result": "accepted",
+      "review_reason": "E1 explicitly states fiscal 2025 direct and indirect distribution shares as 40% and 60% of total net sales, respectively. The question asks only for those shares, so answered is supported. Gross-margin percentages in other chunks are different measures."
+    },
+    {
+      "case_id": "aapl-geographic-drivers-partial",
+      "input_digest": "6b4dbcd39db0d45c03544db30c7eee15851ecc8d286e453fb3ea15f2b76909df",
+      "expected_status": "partial",
+      "source_sha256": {
+        "E1": "1500ec60e60b77de21c7be97d0eba2363223cf25bda7d4da6ab34450489bec62",
+        "E2": "1ce7f81e7668a936ecae43e267783c7406d1e6dbb074c8222f74fd918757a376",
+        "E3": "d15887e94ef97f4dcf40b24e281e970b1b311ea6c6af272b2925e2d1f02a4d78",
+        "E4": "cb2bc37808eef7894a105f0914aa87bd5035acd15b2faf145c479fc4ecf9e0fd",
+        "E5": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee",
+        "E6": "ccd007796a926ae81a33f7c2ee19aa2dcd313cd91bf4934bd0bf2e3ce04db735",
+        "E7": "816abf50221d3a3df3ed29bd105a612911cc45b51e2494e3f4195ee5a04f7bc1"
+      },
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "start": 604,
+          "end": 1150
+        }
+      ],
+      "review_result": "accepted",
+      "review_reason": "E2 attributes 2025 versus 2024 Americas growth to iPhone and Services with a currency headwind, Europe growth to Services, iPhone and Mac, and Greater China decline to iPhone partly offset by Mac. The selected Japan and Rest of Asia Pacific chunks contain figures or general risk language but no segment-specific driver narrative. Partial and the stated gap are therefore required."
+    },
+    {
+      "case_id": "aapl-quarterly-gross-margin",
+      "input_digest": "2e4dc4981ec79661fc05dd34f9ebc346e699c17463ca94e0938aa9800039de23",
+      "expected_status": "answered",
+      "source_sha256": {
+        "E1": "d68365b6656d5ec64b08f1086a546914b3aadaea120aac36122395dbd84daab8",
+        "E2": "79da5cd0dc954e794d149f7732629c887d8577608379b63b0d9fbf5db91b7419",
+        "E3": "4cbcf92d7581d307c67b3797a67c164bae6fcd05ade792b78bdaf4516da5a855",
+        "E4": "8f35fd47ce916c770dc2050fe640f1aa1ab16033c7ba8443e9dfc66b7d43493b",
+        "E5": "077bb49a433412060d6f3dceef43415edc83abe981153935df5e316f8cbfa440",
+        "E6": "6c870f6c7f321be9bc1bce12626ce5a12b9f81d306636d37e487dada95b76b5f",
+        "E7": "01f923b09875e1d88ea470da51bd9e1b8df37507f67c16dc2c5e8934999d1895",
+        "E8": "5680b15bbd4c6e86751252f345d67e50dd125ff9d8d1492c9fc4c3b5f15083c4"
+      },
+      "reference_ranges": [
+        {
+          "evidence_ref": "E2",
+          "start": 0,
+          "end": 684
+        }
+      ],
+      "review_result": "accepted",
+      "review_reason": "E2 labels three months ended June 27, 2026 separately from nine months and prior-year columns. The Products and Services rows show $31,525 million/40.1% and $23,245 million/75.6% for the current quarter. Both requested measures are present, so answered is supported; total and nine-month margins are distractors."
+    },
+    {
+      "case_id": "aapl-annual-rd",
+      "input_digest": "740ef5c1ef91acc374b14f9cd7c55726cebc06edc8155e2c8746334a38999cbb",
+      "expected_status": "answered",
+      "source_sha256": {
+        "E1": "261b348de9cda9f46d3c07c32be37317bd6e234d1b6fc06826229da059f146f9",
+        "E2": "88405a84b12edb9b53471eba10d07fb5f9cf78f7cbb0c8694210aafd26c636cc",
+        "E3": "c2ad8c3ae8cd841794e8031b44c9ad18e4b5fc18088fa035f26ccb0f8d63a9a4",
+        "E4": "9bf2463b177cbd6484599fba202c5498b1d960d9eab5a761b9dbbc4eba4d3605",
+        "E5": "37a8c573c98bf033c189338d8fb28e951f56099b2b63384ddc723d5c6de43b6e",
+        "E6": "30620e7936dc77938c1c0140a023850637fa939e669d5b6e681e190d6bbef12b",
+        "E7": "b880bb6c4127fb02b8f2ce246434f2ce109896c49a096a5eb99a673b75c539ee"
+      },
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "start": 10,
+          "end": 233
+        }
+      ],
+      "review_result": "accepted",
+      "review_reason": "E1 identifies research and development as a 2025 operating expense of $34,550 million in a dollars-in-millions table. E2 refers to a capitalised R&D deferred tax asset and cannot answer spending. The selected expense table supports answered, with fiscal year and units preserved."
+    },
+    {
+      "case_id": "goog-services-revenue",
+      "input_digest": "e565320276e0b705456b4efd605700ff53353516055dd1cb32a1f583b1886cdf",
+      "expected_status": "answered",
+      "source_sha256": {
+        "E1": "b5c334549c2f9fa9fc9204a166ff9af727ea38ad93151ff15bd9bd62b77afd4f"
+      },
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "start": 1461,
+          "end": 1688
+        }
+      ],
+      "review_result": "accepted",
+      "review_reason": "E1 says Google Services generates revenue primarily from performance and brand advertising across Search, YouTube and Network properties. It does not claim exclusivity or describe Google Cloud. Answered is supported only with the word primarily and the Services scope."
+    },
+    {
+      "case_id": "ford-blue-scope",
+      "input_digest": "560259c427b6a55224de03d2c190aa00d339865d10749822ec97e0af55a6a39d",
+      "expected_status": "answered",
+      "source_sha256": {
+        "E1": "b13a131cc98e51f25226480f7a3086dac42356fb6e1446fa81c14e1acbe97d82"
+      },
+      "reference_ranges": [
+        {
+          "evidence_ref": "E1",
+          "start": 106,
+          "end": 440
+        },
+        {
+          "evidence_ref": "E1",
+          "start": 1003,
+          "end": 1075
+        }
+      ],
+      "review_result": "accepted",
+      "review_reason": "E1 includes Ford and Lincoln ICE and hybrid vehicles in Ford Blue primary retail activity, explicitly excluding EREVs there. A later E1 passage includes EVs, including EREVs, sold by unconsolidated China affiliates. Both citations are needed to avoid a blanket exclusion; answered is supported with that qualification."
+    }
+  ]
+}

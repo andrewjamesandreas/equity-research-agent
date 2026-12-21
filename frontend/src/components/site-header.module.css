@@ -1,0 +1,168 @@
+.header {
+  position: relative;
+  z-index: 5;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  min-height: 64px;
+}
+.brand {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  font: 600 17px/1 var(--sans);
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.mark {
+  display: grid;
+  grid-template-columns: repeat(3, 3px);
+  align-items: end;
+  gap: 2px;
+  width: 18px;
+  height: 18px;
+  padding: 3px 3px 3px 3px;
+  border: 1px solid var(--ink);
+}
+.mark i {
+  display: block;
+  height: 4px;
+  background: var(--ink);
+}
+.mark i:nth-child(2) {
+  height: 7px;
+}
+.mark i:last-child {
+  height: 10px;
+}
+.links {
+  display: flex;
+  gap: 28px;
+}
+.links a {
+  color: var(--muted);
+  font: 400 14px/1.4 var(--sans);
+  text-decoration: none;
+}
+.links a:hover,
+.links a[aria-current] {
+  color: var(--ink);
+}
+.action {
+  margin-left: auto;
+  border: 0;
+  border-radius: 2px;
+  padding: 11px 18px;
+  background: var(--primary);
+  color: var(--primary-ink);
+  font: 500 14px/1.15 var(--sans);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.action:hover {
+  background: var(--primary-hover);
+}
+.menuButton {
+  display: none;
+}
+.menu {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 36px;
+  min-width: 0;
+}
+.account {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-left: auto;
+  min-width: 0;
+  color: var(--muted);
+  font: 400 14px/1.4 var(--sans);
+}
+.allowance {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.user {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  font-size: 13px;
+}
+.signOut {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--muted);
+  font: 400 14px/1.4 var(--sans);
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 4px;
+  white-space: nowrap;
+}
+.signOut:hover {
+  color: var(--ink);
+}
+
+@media (max-width: 760px) {
+  .inner {
+    min-height: 56px;
+    gap: 16px;
+  }
+  /* The memo's own tabs sit below the hero on narrow screens. */
+  .inner > .links {
+    display: none;
+  }
+  .action {
+    padding: 8px 12px;
+  }
+  .menuButton {
+    display: block;
+  }
+  .menu {
+    display: none;
+    position: absolute;
+    inset: 100% 0 auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 16px;
+    border-bottom: 1px solid var(--line);
+    background: var(--surface);
+  }
+  .menu[data-open] {
+    display: flex;
+  }
+  .menu .links {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .menu .links a {
+    font-size: 16px;
+  }
+  .account {
+    flex-wrap: wrap;
+    margin-left: 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+  }
+}

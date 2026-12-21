@@ -1,0 +1,3 @@
+Use the scoped passage markers alongside the exact filing excerpts in the request. Cite the filing in the memo body and cite each material factual claim or inference using the passage that supports it. Place the marker immediately after the sentence or supported table cell. Use more than one marker where the cited passages support the same statement. Split claims that depend on different evidence into separately cited sentences.
+
+For example, “Handset sales rose 21%. [[passage:Q1.E4-S2]]” shows how to place a marker. Use only the markers from the supplied assessments. Explain the evidence gap where an available passage cannot support a conclusion. Submit the complete structured memo in this single request.

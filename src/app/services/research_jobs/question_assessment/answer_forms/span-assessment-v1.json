@@ -1,0 +1,153 @@
+{
+  "type": "object",
+  "$defs": {
+    "ProposedFinding": {
+      "type": "object",
+      "title": "ProposedFinding",
+      "required": [
+        "finding_ref",
+        "statement",
+        "passage_refs"
+      ],
+      "properties": {
+        "statement": {
+          "type": "string"
+        },
+        "finding_ref": {
+          "type": "string"
+        },
+        "passage_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      },
+      "description": "One factual statement with local supporting passage references.",
+      "additionalProperties": false
+    },
+    "ProposedConflict": {
+      "type": "object",
+      "title": "ProposedConflict",
+      "required": [
+        "description",
+        "passage_refs",
+        "resolved",
+        "explanation"
+      ],
+      "properties": {
+        "resolved": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "passage_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        }
+      },
+      "description": "Material contradiction and the agent's judgment of its resolution.",
+      "additionalProperties": false
+    },
+    "ProposedSpanPassage": {
+      "type": "object",
+      "title": "ProposedSpanPassage",
+      "required": [
+        "passage_ref",
+        "evidence_ref",
+        "span_ids"
+      ],
+      "properties": {
+        "span_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "passage_ref": {
+          "type": "string"
+        },
+        "evidence_ref": {
+          "type": "string"
+        }
+      },
+      "description": "One local passage selection; source ranges are supplied by the manifest.",
+      "additionalProperties": false
+    }
+  },
+  "title": "ProposedSpanQuestionAssessment",
+  "required": [
+    "status",
+    "answer",
+    "assessment_rationale",
+    "missing_information",
+    "limitations",
+    "findings",
+    "passages",
+    "conflicts"
+  ],
+  "properties": {
+    "answer": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "status": {
+      "enum": [
+        "answered",
+        "partial",
+        "insufficient_evidence",
+        "conflicting_evidence"
+      ],
+      "type": "string"
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ProposedFinding"
+      }
+    },
+    "passages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ProposedSpanPassage"
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ProposedConflict"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "assessment_rationale": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

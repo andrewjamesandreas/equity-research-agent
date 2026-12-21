@@ -1,0 +1,43 @@
+# Copy to a private configuration file and pass it explicitly with --env-file.
+SITE_ADDRESS=research.example.com
+BROWSER_ORIGIN=https://research.example.com
+HTTP_PORT=80
+HTTPS_PORT=443
+
+# Absolute path to the tracked policy catalog in the deployment checkout.
+POLICY_CATALOG_PATH=/absolute/path/to/chunking_policies.yaml
+
+# Use URL-encoded credentials in URLs and matching raw values in DB_* settings.
+DB_USER=research
+DB_PASSWORD=replace-database-password
+DB_NAME=research
+DATABASE_URL=postgresql+psycopg://research:replace-database-password@db:5432/research
+REDIS_PASSWORD=replace-redis-password
+BROKER_URL=redis://:replace-redis-password@redis:6379/0
+
+STORAGE_ENDPOINT=http://storage:9000
+STORAGE_BUCKET=research
+STORAGE_KEY=replace-storage-access-key
+STORAGE_SECRET=replace-storage-secret
+STORAGE_USE_SSL=false
+
+# At least 32 bytes; generate with python -c "import secrets; print(secrets.token_urlsafe(48))"
+SECRET_KEY=replace-with-a-long-random-jwt-signing-key
+LITELLM_BASE_URL=http://litellm:4000
+LITELLM_MASTER_KEY=sk-replace-gateway-master-key
+GATEWAY_DB_USER=litellm
+GATEWAY_DB_PASSWORD=replace-gateway-database-password
+GATEWAY_DB_NAME=litellm
+LITELLM_DATABASE_URL=postgresql://litellm:replace-gateway-database-password@litellm_db:5432/litellm
+GATEWAY_UI_USERNAME=operator
+GATEWAY_UI_PASSWORD=replace-gateway-ui-password
+OPENAI_API_KEY=TEST
+GEMINI_API_KEY=TEST
+FMP_API_KEY=TEST
+SEC_USER_AGENT=Investment Agent replace-contact@example.com
+
+# Shared provider allocation: keep these values consistent across every worker.
+QUESTION_PROVIDER_CAPACITY_SCOPE=sec-question-provider
+QUESTION_PROVIDER_CAPACITY_POLICY_ID=sec-question-provider/v1
+QUESTION_PROVIDER_REQUESTS_PER_MINUTE=60
+QUESTION_PROVIDER_TOKENS_PER_MINUTE=120000
